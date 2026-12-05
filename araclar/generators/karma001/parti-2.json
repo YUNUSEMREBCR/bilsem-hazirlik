@@ -1,0 +1,261 @@
+[
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "left",
+      "examples": [
+        "ACSH",
+        "DXTE"
+      ],
+      "target": "SLDP"
+    },
+    "yonerge": "Önce ve sonra kartlarını karşılaştır. Aynı hareketi alttaki şeride uygula.",
+    "dusun": "Üst sıradaki ilk şekli takip et, sonra onun arkasındaki üç şekli birlikte oku. İkinci şeritte bu üçlü kendi sırasını koruyor mu, yoksa ters mi dönüyor?",
+    "ipucu": "İlk şeridin yıldızını son kutulara kadar gözünle takip et. Sonra ilk kutuya hangi komşusunun geldiğini kontrol et.",
+    "cozum": "En soldaki şekil sona taşınır. Kare sondadır ve diğerleri hilal, baklava, beşgen sırasını korur.",
+    "taktik": "Yer değiştiren tek öğeyi diğerlerinden ayır.",
+    "kural": "Döngüsel olarak sola bir konum kaydır."
+  },
+  {
+    "aile": "oruntu",
+    "zorluk": "orta",
+    "model": {
+      "op": "ramp",
+      "start": 2,
+      "step": 2,
+      "length": 6,
+      "missing": 3,
+      "wrong": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "count": 6
+    },
+    "yonerge": "Artışlar her adımda bir büyüyor. Şeritteki boş kutuya hangi sayı gelir?",
+    "dusun": "Önce iki ile dört arasına kaç eklenmiş, onu bul. Ardından eklenen miktarların kendisini bir sıra olarak düşün. Boş yerin iki yanını da aynı kuralla kontrol et.",
+    "ipucu": "Dört ile yedi arasında eklenen miktarı söyle. Bir sonraki adımda bu miktar büyüyünce yediden ne kadar ilerlersin?",
+    "cozum": "Artışlar 2, 3, 4, 5, 6. Yediden dört ilerleyince 11 olur, bir sonraki artış 16’ya ulaşır.",
+    "taktik": "Bir sonucun hem öncesine hem sonrasına uyduğunu sınamayı öğren.",
+    "kural": "Ardışık artışların artışı her adımda birdir.",
+    "ses": "Artışlar her adımda bir büyüyor. Şeritte iki, dört, yedi, boş kutu, on altı ve yirmi iki var. Boş kutuya hangi sayı gelir?"
+  },
+  {
+    "aile": "dikkat",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "motif",
+      "goal": "SHE",
+      "options": [
+        "HSXEC",
+        "TSHED",
+        "CTSEH",
+        "CHSET",
+        "XESHD",
+        "CSXHE"
+      ],
+      "count": 6
+    },
+    "yonerge": "Örnekteki üç şekli kesintisiz ve aynı sırada içeren şerit hangisi?",
+    "dusun": "Üçlü parçanın ilk karesini arayarak başla. İlk şekli bir şeritte görünce hemen sağındaki iki şekli arada bir boşluk veya başka şekil olmadan karşılaştır.",
+    "ipucu": "Bir şeritte kare ile altıgen yan yana olabilir. Sonra gelen şeklin örnekteki halka olup olmadığına bak.",
+    "cozum": "Kare, altıgen, halka yan yana ve bu sırayla yalnız üçgenle başlayıp baklavayla biten şeritte bulunur.",
+    "taktik": "Bir parçayı ararken sırayı ve komşuluğu birlikte kontrol et.",
+    "kural": "Üç öğe, seçenek içinde ardışık bir alt dizi olmalı."
+  },
+  {
+    "aile": "donusum",
+    "zorluk": "orta",
+    "model": {
+      "op": "vertical",
+      "size": 4,
+      "tile": "000T0E00H00000S0"
+    },
+    "yonerge": "Kartı ortasındaki dikey çizgiden aynala. Her şeklin yeni yeri hangisinde doğru?",
+    "dusun": "Dikey ayna soldaki yerleri sağa, sağdaki yerleri sola taşır. Şekillerin kaçıncı sırada olduğunu aklında tut. Her yeni yerin çizgiye uzaklığını eski yeriyle karşılaştır.",
+    "ipucu": "Halka soldan ikinci sütunda. Aynaya uzaklığı değişmeden diğer taraftaki sütunu bulmaya çalış.",
+    "cozum": "Sağ üstteki üçgen sol üste, halka ikinci sırada sağdan ikinciye, altıgen sağ kenara, kare altta soldan ikinciye geçer.",
+    "taktik": "Aynalama sırasında satırı koru ve uzaklığı say.",
+    "kural": "Dikey eksene göre sütun konumu yansıtılır, simetrik simgeler korunur."
+  },
+  {
+    "aile": "sayi",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "groups",
+      "numbers": [
+        6,
+        3
+      ],
+      "labels": [
+        "Kutu",
+        "Kutuda jeton"
+      ],
+      "wrong": [
+        9,
+        12,
+        15,
+        16,
+        21
+      ],
+      "count": 6
+    },
+    "yonerge": "6 kutunun her birinde 3 jeton var. Bütün kutularda toplam kaç jeton var?",
+    "dusun": "Bir kutudaki üç jetonu bir grup say. Altı kutu için aynı grubu altı kez düşün. Kutularla jetonları karıştırmamak için her grubun sonunda bir kutuyu ayır.",
+    "ipucu": "Üçer saymaya başla. Kaç kutu saydığını elinde işaretleyerek bir kutuyu iki defa saymaktan kaçın.",
+    "cozum": "Üçü altı kez toplarsan 18 jeton eder.",
+    "taktik": "Eş grupları tekrar toplamak toplamı buldurur.",
+    "kural": "Altı küme, her kümede üç ayrı jeton."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "ileri",
+    "model": {
+      "op": "one",
+      "examples": [
+        [
+          "110010",
+          "011110"
+        ],
+        [
+          "001101",
+          "101011"
+        ]
+      ],
+      "target": [
+        "101110",
+        "010111"
+      ],
+      "count": 6
+    },
+    "yonerge": "Her satırda iki kart, bir sonuç üretir. Altta hangi sonuç oluşur?",
+    "dusun": "Kartları hücre hücre incele ve üç durum seç. İki kartta birden işaret varsa, yalnız birinde varsa ve ikisi de boşsa sonuçta ne olduğunu örneklerden çıkar.",
+    "ipucu": "İlk örnekte üst orta hücre iki kartta da dolu. Üst sol hücrede yalnız tek işaret var. Sonuçta ikisi aynı mı?",
+    "cozum": "Yalnız bir kartta işaret bulunan hücreler kalır. Alt sonuçta üç üst hücre ve alt sağ hücre işaretlenir.",
+    "taktik": "Önce sınanabilir birkaç durum oluştur, sonra kuralı bütün hücrelere uygula.",
+    "kural": "Tam olarak bir giriş hücresi işaretliyse sonuç işaretlenir."
+  },
+  {
+    "aile": "mantik",
+    "zorluk": "orta",
+    "model": {
+      "symbols": "ADEX",
+      "clues": [
+        [
+          "A",
+          "at",
+          1
+        ],
+        [
+          "D",
+          "right",
+          "A"
+        ],
+        [
+          "X",
+          "before",
+          "E"
+        ]
+      ],
+      "position": 3,
+      "wrong": [
+        "A",
+        "D",
+        "E"
+      ]
+    },
+    "yonerge": "Kartlar dört yere dizilecek. Yıldız birinci, baklava hemen sağında. Artı halkadan önce. Üçüncü yere ne gelir?",
+    "dusun": "Soldaki ilk iki yeri verilen bilgiyle doldur. Şimdi yalnız son iki yer boş. Artı ile halkanın hangisinin boş yerlerden önce geleceğini son cümleden çıkar.",
+    "ipucu": "Birinci ve ikinci yer doluyken halkayı üçüncüye koymayı dene. Artı ondan önce gelebiliyor mu?",
+    "cozum": "Yıldız birinci, baklava ikinci. Kalan ikilide artı halkadan önce olduğu için üçüncü yere artı gelir.",
+    "taktik": "Önce kesin yerleri yazıp boş yerleri say.",
+    "kural": "Yerler ve önce gelme kısıtları altında üçüncü öğeyi ara."
+  },
+  {
+    "aile": "katlama",
+    "zorluk": "ileri",
+    "model": {
+      "size": 4,
+      "axes": [
+        "x"
+      ],
+      "holes": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "wrong": [
+        "1100000011000000",
+        "0110000010010000",
+        "1001000010010000",
+        "1000000001000000",
+        "1001000011000000"
+      ],
+      "count": 6
+    },
+    "yonerge": "Sağ yarı sola katlandı. Katlı kâğıt iki yerden delindi. Açınca delikler nerede görünür?",
+    "dusun": "Sol yarıda görünen delikleri ilk izler olarak düşün. Her deliğin çizgiye uzaklığını, kâğıt açılınca sağ yarıda aynı uzaklıkta bir iz bulacak şekilde ayrı ayrı takip et.",
+    "ipucu": "İki delikten biri kat çizgisine daha yakın. Açılmış kâğıtta karşı taraftaki iki yansımadan hangisi de çizgiye yakın olmalı?",
+    "cozum": "Üst delik en dış sütunlarda, üçüncü sıradaki delik orta sütunlarda çift olarak görünür.",
+    "taktik": "Her deliği kendi satırında kat çizgisine göre yansıt.",
+    "kural": "Sağ yarı dikey eksene göre sol yarının üstüne gelir.",
+    "ses": "Dört çarpı dört bir kâğıt. Sağ yarı sola katlandı. Katlı kâğıtta birinci sıranın birinci hücresinde ve üçüncü sıranın ikinci hücresinde birer delik var. Açınca delikler nerede görünür?"
+  },
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "odd",
+      "examples": [
+        "TDXAC",
+        "EASLH"
+      ],
+      "target": "SDPXT",
+      "wrong": [
+        "SDP",
+        "DPT",
+        "DXT",
+        "TPS",
+        "PXT"
+      ]
+    },
+    "yonerge": "Şeritlerde bazı şekiller seçilmiş. Son satırda kalan şekilleri bul.",
+    "dusun": "İlk şeritte sağa alınan şekilleri yer numaralarıyla bul. Silinenlerle kalanlar sıra boyunca nasıl ilerliyor? Aynı adımları son şeritte baştan başlamadan dene.",
+    "ipucu": "İlk örnekte soldaki üçgen kalıyor. Hemen yanındaki baklava kaldı mı, yoksa bir sonraki şekle mi geçildi?",
+    "cozum": "Birinci, üçüncü ve beşinci işaret tutulur. Alt şeritte kare, beşgen ve üçgen kalır.",
+    "taktik": "Seçilen yerleri konum numaralarıyla takip et.",
+    "kural": "Şeritteki tek numaralı konumları sırayla tut."
+  },
+  {
+    "aile": "yon",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "absolute",
+      "start": [
+        3,
+        0
+      ],
+      "commands": "URRUR",
+      "map": "--T----CH-----D-",
+      "wrong": [
+        "T",
+        "H",
+        "D"
+      ]
+    },
+    "yonerge": "B’den başla. Her ok bir kare: yukarı, sağ, sağ, yukarı, sağ. Hangi şekle varırsın?",
+    "dusun": "B işaretini başlangıç kabul et ve ilk oku uygularken komşu kareye ilerle. Bir adım bitince parmağını bulunduğun yerde tut. Yalnız son okun ardından şekle bak.",
+    "ipucu": "İki sağ adımı arka arkaya attıktan sonra bir kez yukarı git. Ondan sonra bir ok daha kaldığını unutma.",
+    "cozum": "B’den yukarı, iki sağ, bir yukarı ve bir sağ gidince ikinci sıranın sağ ucundaki daireye ulaşılır.",
+    "taktik": "Başlangıç karesini bir adım olarak sayma.",
+    "kural": "Sabit ızgara yönlerinde beş komşu hareketi izle."
+  }
+]

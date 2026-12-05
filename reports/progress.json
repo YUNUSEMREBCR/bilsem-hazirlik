@@ -127,5 +127,37 @@
       "bozuk indirme sonrası önceki sürüm",
       "yeni sürüm çevrimdışı"
     ]
+  },
+  "sinav001": {
+    "durum": "hazir",
+    "soru_sayisi": 50,
+    "programatik": 50,
+    "partiler": [
+      {
+        "ilk": 1,
+        "son": 10,
+        "durum": "doğrulandı ve görsel incelemesi tamamlandı"
+      },
+      {
+        "ilk": 11,
+        "son": 20,
+        "durum": "doğrulandı ve görsel incelemesi tamamlandı"
+      },
+      {
+        "ilk": 21,
+        "son": 30,
+        "durum": "doğrulandı ve görsel incelemesi tamamlandı"
+      },
+      {
+        "ilk": 31,
+        "son": 40,
+        "durum": "doğrulandı ve görsel incelemesi tamamlandı"
+      },
+      {
+        "ilk": 41,
+        "son": 50,
+        "durum": "doğrulandı ve görsel incelemesi tamamlandı"
+      }
+    ]
   }
 }

@@ -12,3 +12,5 @@
 .review-row img { background: var(--surface); }
 .review-row details p { margin: 4px 0 12px; }
 .review-row summary { cursor: pointer; min-height: 44px; align-content: center; }
+.review-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.review-options figure { margin: 0; text-align: center; border: 1px solid var(--border); border-radius: 8px; padding: 4px; }

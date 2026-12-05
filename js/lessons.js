@@ -1,6 +1,7 @@
 const base = new URL('../', import.meta.url);
 const manifest = new URL('dersler/dersler.json', base);
 const local = new URL('dersler/yerel.json', base);
+const generatedManifest = new URL('olusturulan-sinavlar/sinavlar.json', base);
 const loaded = new Map();
 
 async function json(url, options) {
@@ -27,6 +28,17 @@ export async function catalog() {
   return [...byId.values()].sort((a, b) => a.id.localeCompare(b.id, 'tr', {numeric: true}));
 }
 
+export async function examCatalog() {
+  const rows = await json(generatedManifest, {cache: 'no-cache'});
+  return rows.filter(entry => entry.yayin_durumu === 'hazir').map(entry => {
+    if (!/^sinav\d{3,}$/.test(entry.id) || !Number.isInteger(entry.icerik_surumu) ||
+        !entry.sinav_dosyasi?.startsWith('olusturulan-sinavlar/' + entry.id + '/')) {
+      throw new Error('Oluşturulan sınav listesi geçersiz.');
+    }
+    return {...entry, ders_dosyasi: entry.sinav_dosyasi, icerik_turu: 'olusturulan_sinav'};
+  }).sort((a,b) => a.id.localeCompare(b.id, 'tr', {numeric: true}));
+}
+
 export async function loadLesson(entry) {
   const key = entry.ders_dosyasi;
   if (!loaded.has(key)) {
@@ -36,6 +48,7 @@ export async function loadLesson(entry) {
       const metadata = await json(metadataUrl);
       const questionUrl = contentUrl(metadata.soru_dosyasi, folder);
       const records = await json(questionUrl);
+      const generated = entry.icerik_turu === 'olusturulan_sinav';
       if (metadata.id !== entry.id || metadata.icerik_surumu !== entry.icerik_surumu ||
           !Array.isArray(records) || records.length !== entry.soru_sayisi || records.length !== metadata.soru_sayisi) {
         throw new Error('Bu dersin dosyaları aynı sürüme ait değil.');
@@ -43,8 +56,10 @@ export async function loadLesson(entry) {
       const questions = records.map((question, index) => {
         if (question.id !== entry.id + '-s' + String(question.orijinal_soru_no).padStart(3, '0') ||
             question.orijinal_soru_no <= (records[index - 1]?.orijinal_soru_no ?? 0) ||
-            question.icerik_surumu !== entry.icerik_surumu || question.ders_id !== entry.id ||
-            !Array.isArray(question.siklar) || question.siklar.length < 2) throw new Error('Soru içeriği geçersiz.');
+            question.icerik_surumu !== entry.icerik_surumu ||
+            (generated ? question.sinav_id : question.ders_id) !== entry.id ||
+            !Array.isArray(question.siklar) || question.siklar.length < 2 ||
+            (generated && (question.icerik_turu !== entry.icerik_turu || !scorable(question)))) throw new Error('Soru içeriği geçersiz.');
         return {
           ...question,
           image: contentUrl(question.gorsel, folder).href,
@@ -52,7 +67,8 @@ export async function loadLesson(entry) {
           siklar: question.siklar.map(option => ({...option, image: option.gorsel ? contentUrl(option.gorsel, folder).href : null}))
         };
       });
-      return {...entry, ...metadata, questions, resources: [metadataUrl.href, questionUrl.href, ...questions.flatMap(q => [q.image, q.body, ...q.siklar.map(s => s.image)]).filter(Boolean)]};
+      return {...entry, ...metadata, yayin_durumu: entry.yayin_durumu, questions,
+        resources: [metadataUrl.href, questionUrl.href, ...questions.flatMap(q => [q.image, q.body, ...q.siklar.map(s => s.image)]).filter(Boolean)]};
     })();
     loaded.set(key, request);
     request.catch(() => loaded.delete(key));
@@ -66,6 +82,7 @@ export function sets(questions, size = 10) {
 }
 
 export function scorable(question) {
-  return ['kaynak_anahtar', 'veli_onayli'].includes(question.dogrulama_durumu) &&
+  const states = question.icerik_turu === 'olusturulan_sinav' ? ['programatik_onayli', 'ayri_inceleme'] : ['kaynak_anahtar', 'veli_onayli'];
+  return states.includes(question.dogrulama_durumu) &&
     Boolean(question.cozum?.trim()) && question.siklar.some(option => option.harf === question.dogru);
 }

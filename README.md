@@ -62,3 +62,17 @@ python tests/browser_checks.py
 ```
 
 Tarayıcı testi mevcut bir Chromium ile `--chrome` seçeneğini de kabul eder. Yerel üç dersin mevcut olması gerekir. Ekran görüntüleri ve kaynak kırpım sayfaları Git dışında `reports/local/` altında tutulur.
+
+## Oluşturulan Sınavlar
+
+Ana menüdeki **Oluşturulan Sınavlar** bölümünden Karma Deneme 1'i aç. Beş setin her biri 10 sorudur. Veli panelindeki ve inceleme ekranındaki içerik türü filtresi, denemelerle PDF derslerinin kayıtlarını ayrı gösterir. Önceki ilerleme dosyaları içe aktarılırken yeni şemaya dönüştürülür.
+
+Araştırma kaydı `olusturulan-sinavlar/research.md`, sınav listesi `olusturulan-sinavlar/sinavlar.json` içindedir. Sorular, pasif SVG çizimleri ve doğrulama raporu `sinav001/v1/` altında saklanır. Üretim kaynakları `araclar/generators/` içindedir. Yeni bir deneme için önce yeni bağımsız soru bankasını hazırla ve sıradaki kimliği kullan. Araştırmayı yalnız açık bir güncelleme talebinde yenile.
+
+```powershell
+python araclar/generate_exam.py --id sinav002 --bank karma002 --version 1 --date YYYY-AA-GG
+python araclar/validate_exam.py sinav002
+python tests/generated_checks.py --chrome "C:\Program Files\Google\Chrome\Application\chrome.exe"
+```
+
+Üretici taslak oluşturur. Her şıkkın bağımsız doğrulaması, görsel ve öğretmen incelemesi, tarayıcı testleri ve kalite raporu tamamlandığında sürümün JSON kaydını ve manifestoyu `hazir` yap. HTML veya JavaScript değiştirmeden yeni hazır sınav listelenir. Yayınlamadan önce Git staging alanındaki dosyaları kontrol et ve yalnız yetkilendirilen sürümü push et.

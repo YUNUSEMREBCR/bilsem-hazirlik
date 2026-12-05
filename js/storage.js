@@ -1,8 +1,7 @@
 const KEY = 'bilsem-studio';
-const empty = () => ({schema: 1, settings: {name: '', rate: 0.9}, questions: {}, resume: {}, exams: []});
+const emptyGroup = () => ({questions: {}, resume: {}, exams: []});
+const empty = () => ({schema: 2, settings: {name: '', rate: 0.9}, ...emptyGroup(), generated: emptyGroup()});
 const object = value => value && typeof value === 'object' && !Array.isArray(value);
-const lessonId = /^ders\d{3,}$/;
-const questionId = /^ders\d{3,}-s\d{3,}$/;
 const nonnegative = value => Number.isFinite(value) && value >= 0;
 
 function validateAttempt(value) {
@@ -12,11 +11,12 @@ function validateAttempt(value) {
     ['practice', 'exam'].includes(value.mode) && Number.isInteger(value.version) && value.version > 0;
 }
 
-function normalize(value) {
-  if (!object(value) || value.schema !== 1 || !object(value.settings) || !object(value.questions) ||
-      !object(value.resume) || !Array.isArray(value.exams)) throw new Error('İlerleme dosyası geçersiz veya bu sürümle uyumlu değil.');
-  if (typeof value.settings.name !== 'string' || value.settings.name.length > 40 ||
-      !nonnegative(value.settings.rate) || value.settings.rate < 0.65 || value.settings.rate > 1.2) throw new Error('Ayarlar geçersiz.');
+function validateGroup(value, scope) {
+  if (!object(value) || !object(value.questions) || !object(value.resume) || !Array.isArray(value.exams)) {
+    throw new Error('İlerleme dosyası geçersiz veya bu sürümle uyumlu değil.');
+  }
+  const lessonId = new RegExp('^' + scope + '\\d{3,}$');
+  const questionId = new RegExp('^' + scope + '\\d{3,}-s\\d{3,}$');
   for (const [id, record] of Object.entries(value.questions)) {
     if (!questionId.test(id) || !object(record) || !Array.isArray(record.attempts) ||
         !record.attempts.every(validateAttempt) ||
@@ -32,6 +32,17 @@ function normalize(value) {
         !nonnegative(exam.at) || ![exam.correct, exam.scored, exam.total].every(Number.isInteger) ||
         !(0 <= exam.correct && exam.correct <= exam.scored && exam.scored <= exam.total)) throw new Error('Sınav kaydı geçersiz.');
   }
+}
+
+function normalize(value) {
+  if (!object(value) || ![1, 2].includes(value.schema) || !object(value.settings)) {
+    throw new Error('İlerleme dosyası geçersiz veya bu sürümle uyumlu değil.');
+  }
+  if (typeof value.settings.name !== 'string' || value.settings.name.length > 40 ||
+      !nonnegative(value.settings.rate) || value.settings.rate < 0.65 || value.settings.rate > 1.2) throw new Error('Ayarlar geçersiz.');
+  validateGroup(value, 'ders');
+  if (value.schema === 1) return {...value, schema: 2, generated: emptyGroup()};
+  validateGroup(value.generated, 'sinav');
   return value;
 }
 
@@ -44,6 +55,9 @@ try {
 }
 
 export function getData() { return data; }
+export function progressGroup(content, data = getData()) {
+  return content.icerik_turu === 'olusturulan_sinav' ? data.generated : data;
+}
 
 export function change(update) {
   const draft = structuredClone(data);
@@ -59,9 +73,7 @@ export function change(update) {
   return true;
 }
 
-export function mergeProgress(incoming) {
-  const source = normalize(incoming);
-  return change(target => {
+function mergeGroup(target, source) {
     for (const [id, item] of Object.entries(source.questions)) {
       const previous = target.questions[id];
       if (!previous) { target.questions[id] = item; continue; }
@@ -77,6 +89,13 @@ export function mergeProgress(incoming) {
     }
     const known = new Set(target.exams.map(exam => exam.id));
     target.exams.push(...source.exams.filter(exam => !known.has(exam.id)));
+}
+
+export function mergeProgress(incoming) {
+  const source = normalize(incoming);
+  return change(target => {
+    mergeGroup(target, source);
+    mergeGroup(target.generated, source.generated);
   });
 }
 

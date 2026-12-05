@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'bilsem:' + scope + ':';
-const shellName = prefix + 'shell-v3';
+const shellName = prefix + 'shell-v4';
 const indexName = prefix + 'lesson-index-v1';
 const at = path => new URL(path, scope).href;
 const shell = [
@@ -11,6 +11,7 @@ const shell = [
 ].map(at);
 const publishedManifest = at('dersler/dersler.json');
 const privateManifest = at('dersler/yerel.json');
+const generatedManifest = at('olusturulan-sinavlar/sinavlar.json');
 const pending = new Map();
 
 self.addEventListener('install', event => {
@@ -29,23 +30,28 @@ async function current(id) {
   const cache = await caches.open(indexName);
   return (await cache.match(pointer(id)))?.json();
 }
-async function offlineCatalog(local) {
+function manifestFor(entry) {
+  if (entry.icerik_turu === 'olusturulan_sinav') return generatedManifest;
+  return entry.yayin_durumu === 'yerel' ? privateManifest : publishedManifest;
+}
+
+async function offlineCatalog(manifest) {
   const index = await caches.open(indexName);
   const rows = await Promise.all((await index.keys()).map(async request => (await index.match(request)).json()));
   const available = [];
   for (const row of rows) {
-    if ((row.entry.yayin_durumu === 'yerel') === local && await caches.has(row.cacheName)) available.push(row.entry);
+    if (manifestFor(row.entry) === manifest && await caches.has(row.cacheName)) available.push(row.entry);
   }
   return Response.json(available);
 }
 
-async function manifestResponse(request) {
+async function manifestResponse(request, manifest) {
   try {
     const response = await fetch(request, {cache: 'no-cache'});
     if (response.status >= 500) throw new Error('Ders listesi açılamadı.');
     return response;
   }
-  catch { return offlineCatalog(request.url === privateManifest); }
+  catch { return offlineCatalog(manifest); }
 }
 
 async function lessonAsset(request, id) {
@@ -65,12 +71,12 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(scope)) return;
   const parsed = new URL(request.url);
   const documentUrl = parsed.origin + parsed.pathname;
-  if (documentUrl === publishedManifest || documentUrl === privateManifest) {
-    event.respondWith(manifestResponse(request));
+  if ([publishedManifest, privateManifest, generatedManifest].includes(documentUrl)) {
+    event.respondWith(manifestResponse(request, documentUrl));
     return;
   }
   const relative = request.url.slice(scope.length);
-  const lessonId = /^dersler\/(ders\d{3,})\//.exec(relative)?.[1];
+  const lessonId = /^(?:dersler\/(ders\d{3,})|olusturulan-sinavlar\/(sinav\d{3,}))\//.exec(relative)?.slice(1).find(Boolean);
   if (lessonId) { event.respondWith(lessonAsset(request, lessonId)); return; }
   const target = request.mode === 'navigate' ?
     (documentUrl === scope ? at('index.html') : documentUrl) : request.url;
@@ -83,9 +89,11 @@ self.addEventListener('fetch', event => {
 });
 
 async function cacheLesson(entry, resources) {
-  if (!/^ders\d{3,}$/.test(entry?.id) || !Number.isInteger(entry.icerik_surumu) ||
+  const scopeDirectory = entry?.icerik_turu === 'olusturulan_sinav' ? 'olusturulan-sinavlar/' : 'dersler/';
+  const validId = scopeDirectory === 'dersler/' ? /^ders\d{3,}$/ : /^sinav\d{3,}$/;
+  if (!validId.test(entry?.id) || !Number.isInteger(entry.icerik_surumu) ||
       !Array.isArray(resources) || !resources.includes(at(entry.ders_dosyasi)) ||
-      resources.some(url => !url.startsWith(at('dersler/' + entry.id + '/')))) {
+      resources.some(url => !url.startsWith(at(scopeDirectory + entry.id + '/')))) {
     throw new Error('Ders dosyası listesi geçersiz.');
   }
   const name = prefix + 'lesson-' + entry.id + '-v' + entry.icerik_surumu + '-' + crypto.randomUUID();
@@ -102,8 +110,13 @@ async function cacheLesson(entry, resources) {
       }
       if (url.endsWith('.json')) await response.clone().json();
       if (mime.startsWith('image/')) {
-        const bitmap = await createImageBitmap(await response.clone().blob());
-        bitmap.close();
+        if (mime.startsWith('image/svg+xml')) {
+          const svg = await response.clone().text();
+          if (!svg.startsWith('<svg ') || !svg.trimEnd().endsWith('</svg>')) throw new Error('Bir sınav çizimi geçersiz.');
+        } else {
+          const bitmap = await createImageBitmap(await response.clone().blob());
+          bitmap.close();
+        }
       }
       await cache.put(url, response);
     }

@@ -1,7 +1,7 @@
-import {catalog, loadLesson, sets} from './lessons.js';
+import {catalog, examCatalog, loadLesson, sets} from './lessons.js';
 import {node, button, link, meter} from './ui.js';
 import {route, listen, sessionUrl} from './router.js';
-import {getData} from './storage.js';
+import {getData, progressGroup} from './storage.js';
 import {completion, mapStatus, reviewNeeded} from './progress.js';
 import {mountSession} from './questions.js';
 import {stopSpeech} from './speech.js';
@@ -16,6 +16,7 @@ let cleanup = () => {};
 let revision = 0;
 let entries = [];
 let haveCatalog = false;
+let examEntries;
 
 function connectivity() { network.hidden = navigator.onLine; }
 addEventListener('online', connectivity);
@@ -66,10 +67,11 @@ function dashboard(lessons) {
 }
 
 function detail(lesson) {
+  const generated = lesson.icerik_turu === 'olusturulan_sinav';
   const total = lesson.questions.length;
   const done = completion(lesson.questions);
   const groups = sets(lesson.questions);
-  const resume = lesson.questions.find(question => question.id === getData().resume[lesson.id]?.question);
+  const resume = lesson.questions.find(question => question.id === progressGroup(lesson).resume[lesson.id]?.question);
   const firstSet = Math.max(0, groups.findIndex(group => completion(group) < group.length)) + 1;
   const repeat = lesson.questions.filter(reviewNeeded).length;
   const timer = node('select', {}, [0,30,45,60,90,120].map(seconds =>
@@ -95,14 +97,14 @@ function detail(lesson) {
     }
   }).catch(() => {});
   return node('article', {class: 'stack'},
-    node('div', {class: 'actions'}, link('Tüm dersler', '#/')),
-    node('section', {class: 'card lesson-intro'}, node('p', {class: 'eyebrow'}, 'Ders ' + Number(lesson.id.slice(4))),
-      node('h1', {}, lesson.ad), node('p', {class: 'muted'}, lesson.kaynak_pdf),
+    node('div', {class: 'actions'}, link(generated ? 'Oluşturulan Sınavlar' : 'Tüm dersler', generated ? '#/sinavlar' : '#/')),
+    node('section', {class: 'card lesson-intro'}, node('p', {class: 'eyebrow'}, generated ? 'Özgün karma deneme' : 'Ders ' + Number(lesson.id.slice(4))),
+      node('h1', {}, lesson.ad), node('p', {class: 'muted'}, generated ? examDescription(lesson) : lesson.kaynak_pdf),
       node('p', {}, done + ' / ' + total + ' soru tamamlandı'), meter(done, total, 'Ders ilerlemesi'),
       node('div', {class: 'actions'}, resume ? link('Kaldığım yerden devam et', sessionUrl(lesson.id, {question: resume.orijinal_soru_no}), true) :
         link('Alıştırmaya başla', sessionUrl(lesson.id, {set: firstSet}), true),
         repeat ? link('Soruları tekrar et · ' + repeat, sessionUrl(lesson.id, {repeat: 1})) : null,
-        link('Tüm dersi çöz', sessionUrl(lesson.id, {all: 1})))),
+        link(generated ? 'Tüm denemeyi çöz' : 'Tüm dersi çöz', sessionUrl(lesson.id, {all: 1})))),
     node('section', {class: 'card stack'}, node('h2', {}, 'Çalışma setleri'), node('div', {class: 'sets'},
       groups.map((group, index) => node('a', {class: 'button', href: sessionUrl(lesson.id, {set: index + 1})},
         'Set ' + (index + 1) + ' · ' + group[0].orijinal_soru_no + '–' + group.at(-1).orijinal_soru_no,
@@ -120,6 +122,27 @@ function detail(lesson) {
           location.hash = sessionUrl(lesson.id, {...scope, mode: 'exam', sec: timer.value});
         }))),
     node('section', {class: 'card stack'}, node('h2', {}, 'Çevrimdışı çalışma'), cache, status));
+}
+
+function examDescription(exam) {
+  const date = new Intl.DateTimeFormat('tr-TR', {dateStyle: 'medium', timeZone: 'UTC'}).format(new Date(exam.eklenme_tarihi));
+  const count = exam.zorluk;
+  return exam.soru_sayisi + ' soru · ' + count.baslangic + ' başlangıç, ' + count.orta + ' orta, ' + count.ileri + ' ileri · ' + date;
+}
+
+function examsPage(exams) {
+  return node('section', {class: 'stack'}, node('h1', {}, 'Oluşturulan Sınavlar'),
+    node('p', {class: 'muted'}, 'Özgün sorularla farklı düşünme yollarını çalış. Bir set seçebilir veya tüm denemeyi çözebilirsin.'),
+    exams.length ? exams.map(exam => {
+      const solved = completion(exam.questions);
+      const resume = exam.questions.find(question => question.id === progressGroup(exam).resume[exam.id]?.question);
+      return node('article', {class: 'card stack exam-card'}, node('h2', {}, exam.ad),
+        node('p', {class: 'muted'}, examDescription(exam)),
+        node('div', {class: 'stack'}, node('small', {}, solved + '/' + exam.soru_sayisi + ' tamamlandı'),
+          meter(solved, exam.soru_sayisi, exam.ad + ' ilerlemesi')),
+        node('div', {class: 'actions'}, link('Denemeyi aç', '#/sinav/' + exam.id, !resume),
+          resume ? link('Devam et', sessionUrl(exam.id, {question: resume.orijinal_soru_no}), true) : null));
+    }) : node('p', {}, 'Hazır denemeler burada görünecek.'));
 }
 
 function chooseSequence(lesson, query) {
@@ -140,43 +163,54 @@ async function render() {
   cleanup = () => {};
   const {parts, query} = route();
   const [page, id] = parts;
+  const generated = page === 'sinavlar' || page === 'sinav' || (page === 'calis' && /^sinav/.test(id));
   shell.classList.toggle('is-session', page === 'calis');
   for (const nav of document.querySelectorAll('.navigation a')) {
-    if (nav.hash === (page === 'veli' || page === 'ayarlar' ? '#/' + page : '#/')) nav.setAttribute('aria-current', 'page');
+    if (nav.hash === (page === 'veli' || page === 'ayarlar' ? '#/' + page : generated ? '#/sinavlar' : '#/')) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
   app.setAttribute('aria-busy', 'true');
   app.replaceChildren(node('p', {role: 'status'}, 'Çalışma alanı yükleniyor…'));
   try {
     if (page === 'ayarlar') { app.replaceChildren(settings(render)); return; }
-    if (!haveCatalog) {
+    if (generated || page === 'veli') {
+      examEntries ??= await examCatalog().catch(error => {
+        if (generated) throw error;
+        return [];
+      });
+    }
+    if (!generated && !haveCatalog) {
       entries = await catalog();
       haveCatalog = true;
     }
     if (current !== revision) return;
-    if (page === 'ders' || page === 'calis') {
-      const entry = entries.find(item => item.id === id);
+    if (page === 'ders' || page === 'sinav' || page === 'calis') {
+      const entry = (generated ? examEntries : entries).find(item => item.id === id);
       if (!entry) throw new Error('Bu ders listede bulunamadı.');
       const lesson = await loadLesson(entry);
       if (current !== revision) return;
-      if (page === 'ders') app.replaceChildren(detail(lesson));
+      if (page !== 'calis') app.replaceChildren(detail(lesson));
       else {
         const {sequence, index, set} = chooseSequence(lesson, query);
         if (!sequence.length) throw new Error('Bu grupta çalışılacak soru yok.');
         cleanup = mountSession(app, lesson, sequence, {index, set, mode: query.get('mode'), seconds: Number(query.get('sec'))});
       }
-    } else if (!page || page === 'veli') {
-      const results = await Promise.allSettled(entries.map(loadLesson));
+    } else if (!page || page === 'veli' || page === 'sinavlar') {
+      const results = await Promise.allSettled((generated ? examEntries : entries).map(loadLesson));
       if (current !== revision) return;
       const lessons = results.filter(item => item.status === 'fulfilled').map(item => item.value);
-      app.replaceChildren(page === 'veli' ? analytics(lessons) : dashboard(lessons));
+      if (page === 'veli') {
+        const generatedResults = await Promise.allSettled(examEntries.map(loadLesson));
+        if (current !== revision) return;
+        app.replaceChildren(analytics(lessons, generatedResults.filter(item => item.status === 'fulfilled').map(item => item.value)));
+      } else app.replaceChildren(generated ? examsPage(lessons) : dashboard(lessons));
       if (results.some(item => item.status === 'rejected')) app.append(node('p', {role: 'status'}, 'Bazı dersler şu anda açılamıyor.'));
     } else throw new Error('Bu sayfa bulunamadı.');
   } catch (error) {
     if (current !== revision) return;
     app.replaceChildren(node('section', {class: 'card stack'}, node('h1', {}, 'Çalışma açılamadı'),
       node('p', {role: 'alert'}, error.message), link('Ders listesine dön', '#/'),
-      button('Tekrar dene', () => { haveCatalog = false; render(); })));
+      button('Tekrar dene', () => { haveCatalog = false; examEntries = undefined; render(); })));
   } finally {
     if (current === revision) {
       app.setAttribute('aria-busy', 'false');

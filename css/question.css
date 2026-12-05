@@ -13,6 +13,15 @@
 .image-target:hover, .image-target:active { border-color: var(--primary); }
 .choice-grid { display: grid; grid-template-columns: repeat(var(--columns), minmax(0,1fr)); gap: 8px; }
 .choice { min-height: 64px; font-size: 1.2rem; }
+.choice-with-image { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; }
+.choice-with-image img { width: 100%; max-width: 165px; aspect-ratio: 3/2; object-fit: contain; }
+.choice-with-image span { font-size: .9rem; }
+.question-instruction { margin: 0; font-size: clamp(1.05rem, 2.25vw, 1.45rem); color: var(--heading); font-weight: 680; }
+@media (max-width: 600px) {
+  .choice-grid:has(.choice-with-image) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .choice-with-image img { max-height: 72px; }
+  .choice-grid:has(.choice-with-image):has(.choice:nth-child(6)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .choice[aria-pressed="true"] { background: var(--tint); border-color: var(--primary); color: var(--primary-strong); }
 .question-actions .button { min-height: 64px; }
 .question-actions { background: var(--background); padding-bottom: env(safe-area-inset-bottom); }

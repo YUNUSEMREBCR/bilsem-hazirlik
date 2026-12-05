@@ -1,0 +1,276 @@
+[
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "middle",
+      "examples": [
+        "SACDH",
+        "TLXEP"
+      ],
+      "target": "HDCAS"
+    },
+    "yonerge": "Yalnız bazı şekiller yer değiştiriyor. Alt şeridin sonucunu seç.",
+    "dusun": "İlk şeridin başındaki şekillerden başlayıp önce kaç tanesinin yer değiştirdiğini kontrol et. İkinci örnekte sıra sonunda duran şekillerin neden aynı kaldığını da düşün.",
+    "ipucu": "Örnekte tam ortadaki daireyi iki kartta da bul. Sonra dairenin solundaki iki şekli ayrı ayrı izle.",
+    "cozum": "İlk iki şekil yer değiştirir, geri kalan üçü aynı konumda kalır. Altta sırasıyla baklava, altıgen, daire, yıldız, kare görünür.",
+    "taktik": "Sıranın yalnız değişen bölümünü işaretle.",
+    "kural": "İlk iki konumu takas et, kalanları olduğu yerde bırak."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "ileri",
+    "model": {
+      "op": "reverse",
+      "examples": [
+        [
+          "101000",
+          "001011"
+        ],
+        [
+          "110100",
+          "100001"
+        ]
+      ],
+      "target": [
+        "001100",
+        "010000"
+      ],
+      "wrong": [
+        "011110",
+        "010011",
+        "010110",
+        "101111",
+        "001111"
+      ]
+    },
+    "yonerge": "İki giriş kartı, sonuçta işaretlerin yeni yerlerini belirliyor. Üçüncü satırdaki sonuç hangisi?",
+    "dusun": "Önce ilk iki karttaki işaretleri aynı düzlemde birleştir. Örnek sonuçla karşılaştırınca aynı yerlere oturmuyorsa, bütün kartın yönünün de nasıl değiştiğini iki satırda ayrı ayrı incele.",
+    "ipucu": "İlk örneğin iki girişinde de boş olan üst orta hücreyi bul. Birleştirilen bütün kart baş aşağı çevrilirse boşluk hangi sıraya gider?",
+    "cozum": "Girişteki her işaret birleşir, sonra kart baş aşağı döner. Sonuç kartında üst sağ ile alt sıranın sol ve orta hücreleri işaretlenir.",
+    "taktik": "İki kural varsa önce birini, sonra öbürünü uygulamayı dene.",
+    "kural": "İki maskeyi birleştir, 2×3 kartı merkezinden yarım tur döndür."
+  },
+  {
+    "aile": "oruntu",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "steady",
+      "start": 26,
+      "step": -3,
+      "length": 6,
+      "missing": 4,
+      "wrong": [
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "count": 6
+    },
+    "yonerge": "Sayılar her adımda aynı miktarda azalıyor. Boş yere hangi sayı gelir?",
+    "dusun": "Şeritte soldan sağa giderken sayının küçüldüğüne dikkat et. İlk üç sayı arasındaki küçülmeyi say. Boş yerin sağındaki sayıdan geriye yürüyerek de aynı kuralı sınayabilirsin.",
+    "ipucu": "Yirmiden on yediye inerken kaç sayılık bir adım attığını bul. On yediden boş kutuya da o kadar ilerle.",
+    "cozum": "Her adımda 3 çıkarılır. 17 ile 11 arasındaki eksik sayı 14’tür.",
+    "taktik": "Boş kutunun iki komşusuna da aynı uzaklıkta olup olmadığını kontrol et.",
+    "kural": "Ardışık eşit farklar negatif üçtür.",
+    "ses": "Sayılar her adımda aynı miktarda azalıyor. Yirmi altı, yirmi üç, yirmi, on yedi, boş kutu, on bir. Boş yere hangi sayı gelir?"
+  },
+  {
+    "aile": "oruntu",
+    "zorluk": "orta",
+    "model": {
+      "op": "alternating",
+      "start": 4,
+      "steps": [
+        3,
+        -1
+      ],
+      "length": 7,
+      "missing": 5,
+      "wrong": [
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "count": 6
+    },
+    "yonerge": "Sayılar sırayla önce artıyor, sonra azalıyor. Boş yerde ne olmalı?",
+    "dusun": "İlk iki aralığı, bir ileri ve bir geri adım olarak düşün. Sonraki iki aralıktaki miktarlarla karşılaştır. Eksik kutuya giderken döngünün hangi adımında olduğunu say.",
+    "ipucu": "Dörtten yediye nasıl gittiğini bul. Sonra altıdan dokuza geçişle aynı türde olup olmadığını incele.",
+    "cozum": "Sıra üç ileri, bir geri diye tekrar eder. Sekizden üç ilerleyince 11 olur, bir geri gidince 10’a dönülür.",
+    "taktik": "Artışla azalışı bir çift adım olarak tekrar et.",
+    "kural": "Sabit pozitif adım ve sabit negatif adım sırayla uygulanır.",
+    "ses": "Sayılar sırayla önce artıyor, sonra azalıyor. Dört, yedi, altı, dokuz, sekiz, boş kutu, on. Boş yerde ne olmalı?"
+  },
+  {
+    "aile": "donusum",
+    "zorluk": "orta",
+    "model": {
+      "op": "diagonal",
+      "size": 4,
+      "tile": "D00C00000E000X00"
+    },
+    "yonerge": "Ayna çizgisi sol üst köşeden sağ alt köşeye uzanıyor. Kartın yansıması hangisi?",
+    "dusun": "Köşeden köşeye uzanan ayna çizgisini kareli alanın üzerinde düşün. Bir şeklin satır ve sütun numarasını bul. Yansımada bu iki numarayı birbiriyle karşılaştır.",
+    "ipucu": "Baklava ayna çizgisinin üstünde. Önce onun yerinde kalıp kalmadığını dene. Ardından çizgiden uzakta duran daireye bak.",
+    "cozum": "Baklava sol üstte kalır. Daire sol alta, halka ikinci sıranın üçüncü hücresine, artı ikinci sıranın son hücresine geçer.",
+    "taktik": "Köşegen aynada satır ile sütun yer değiştirir.",
+    "kural": "Ana köşegene göre hücre koordinatlarını yansıt."
+  },
+  {
+    "aile": "dikkat",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "counts",
+      "goal": {
+        "E": 2,
+        "H": 1,
+        "D": 1,
+        "X": 1
+      },
+      "options": [
+        "HEDEX",
+        "HEXHX",
+        "EHDXX",
+        "DDEHX",
+        "HHEEX",
+        "HEEDD"
+      ],
+      "count": 6
+    },
+    "yonerge": "Gösterilen şekillerden aynı sayıda içeren şeridi bul. Şekiller herhangi bir sırada durabilir.",
+    "dusun": "Her şekil için küçük bir sayım yap. Bir şerit örnekten farklı sırada görünse de sayıları aynı olabilir. Önce iki tane olanı bulup sonra tek olanları kontrol et.",
+    "ipucu": "Halkaları sayınca uygun görünen şeritlerde baklavaları da say. İki halka olması tek başına yetmez.",
+    "cozum": "Altıgen, halka, baklava, halka ve artı sırasındaki şerit iki halka ve öteki şekillerden birer tane içerir.",
+    "taktik": "Sıra önemsizse şekil başına bir sayım listesi tut.",
+    "kural": "Çokluklar eşit olmalı, sıraları etkisiz."
+  },
+  {
+    "aile": "sayi",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "missing",
+      "numbers": [
+        25,
+        8,
+        9
+      ],
+      "labels": [
+        "Hepsi",
+        "Yeşil",
+        "Turuncu"
+      ],
+      "wrong": [
+        7,
+        9,
+        10,
+        16,
+        17
+      ],
+      "count": 6
+    },
+    "yonerge": "Sepette 25 boncuk var. 8’i yeşil, 9’u turuncu, gerisi mor. Kaç mor boncuk var?",
+    "dusun": "Bildiğin iki grubu önce say. Yeşil ve turuncu boncukların toplamını bulduğunda, bu sayıyı bütün sepetle karşılaştır. Kalan kısmın tek bir rengi olduğunu aklında tut.",
+    "ipucu": "Toplamdan önce yeşilleri ayırabilirsin. Kalanların içinde turuncular hâlâ bulunduğu için bir kez daha işlem yap.",
+    "cozum": "Yeşil ve turuncu boncuklar 17 eder. 25’ten 17 çıkarınca 8 mor boncuk kalır.",
+    "taktik": "Bütünün içinden bilinen parçaları çıkar.",
+    "kural": "İki bilinen grup ile eksik grup toplamı bütün sepete eşittir."
+  },
+  {
+    "aile": "butun",
+    "zorluk": "ileri",
+    "model": {
+      "op": "piece",
+      "target": "1110111101110011",
+      "given": "1100100100100001",
+      "wrong": [
+        "0010011001100110",
+        "0010011001011000",
+        "0010011101000010",
+        "0110001001010010",
+        "0010111001010000"
+      ],
+      "count": 6
+    },
+    "yonerge": "Aynı hizadaki parça, hedefi döndürülmeden tamamlamalı. Hangi parça uyar?",
+    "dusun": "Satırları sırayla izleyerek yerleştirilmiş kareleri hedefin üstüne koyduğunu düşün. Boş kalması gereken yerleri de işaretle. Seçilen parça yalnız eksikleri doldurmalı, dışarı taşmamalı.",
+    "ipucu": "En alt sırada sağ uç zaten dolu. Hedefin alt satırında onun solunda hangi hücre dolu kalmalı?",
+    "cozum": "Birinci satırın üçüncü karesi, ikinci satırın orta ikilisi, üçüncü satırın ikinci ve dördüncü kareleri ile en alttaki üçüncü kare eksik.",
+    "taktik": "Her satırda yalnızca hedefte dolu ve mevcutta boş olan hücreyi seç.",
+    "kural": "Sabit hizalı iki dolu hücre kümesi ayrık ve hedefe tam eşit olmalı."
+  },
+  {
+    "aile": "mantik",
+    "zorluk": "orta",
+    "model": {
+      "symbols": "CPXT",
+      "clues": [
+        [
+          "T",
+          "at",
+          1
+        ],
+        [
+          "C",
+          "at",
+          4
+        ],
+        [
+          "X",
+          "next",
+          "T"
+        ]
+      ],
+      "position": 3,
+      "wrong": [
+        "C",
+        "X",
+        "T"
+      ]
+    },
+    "yonerge": "Üçgen birinci, daire dördüncü. Artı üçgenin hemen yanında. Üçüncü yere hangi şekil gelir?",
+    "dusun": "Önce iki uca kesin bilgileri yerleştir. Üçgen başta olduğunda ona komşu olan boş yeri bul. En son hangi işareti henüz kullanmadığını tek tek say.",
+    "ipucu": "İlk yerin solunda başka bir kutu yok. Üçgenin hemen yanında bulunan kart hangi boş yere gidebilir?",
+    "cozum": "Üçgenden hemen sonra artı gelir. Son kutu daireye ait. Üçüncü yer boş kalan beşgenindir.",
+    "taktik": "Kenar konumdaki bir öğenin tek komşusu olduğunu hatırla.",
+    "kural": "Uç yerler ve komşuluk altında üçüncü konumu belirle."
+  },
+  {
+    "aile": "yon",
+    "zorluk": "orta",
+    "model": {
+      "op": "code",
+      "code": {
+        "2": "H",
+        "4": "D",
+        "6": "S",
+        "7": "L"
+      },
+      "digits": [
+        7,
+        4,
+        2,
+        4
+      ],
+      "wrong": [
+        "LDHS",
+        "LHDD",
+        "SDHD",
+        "LDHH",
+        "HDLD"
+      ],
+      "count": 6
+    },
+    "yonerge": "Her sayının karşısındaki işareti kullan. 7, 4, 2, 4 şifresini hangi şekiller sırayla gösterir?",
+    "dusun": "Sayıları birer birer soldan sağa oku ve tabloya her sayı için yeniden bak. Aynı sayı tekrar geldiğinde öncekiyle aynı şekli kullan. Şifrenin sırasını hiç değiştirme.",
+    "ipucu": "Dört sayısı iki kez var. Seçeneğinin ikinci ve son simgesi birbiriyle aynı mı diye kontrol et.",
+    "cozum": "Yedi hilal, dört baklava, iki altıgendir. Şifre hilal, baklava, altıgen, baklava olarak yazılır.",
+    "taktik": "Bir şifrede eşit işaretlerin eşit karşılığı olduğunu denetle.",
+    "kural": "Dört ayrı simgeli bire bir yerine koyma şifresi.",
+    "ses": "İki altıgen, dört baklava, altı kare ve yedi hilal ile eşleşiyor. Yedi, dört, iki, dört şifresini hangi şekiller sırayla gösterir?"
+  }
+]

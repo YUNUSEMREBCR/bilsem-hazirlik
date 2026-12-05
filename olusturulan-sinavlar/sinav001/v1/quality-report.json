@@ -1,0 +1,649 @@
+{
+  "id": "sinav001",
+  "ad": "Karma Deneme 1",
+  "soru_sayisi": 50,
+  "svg_sayisi": 296,
+  "programatik": 50,
+  "ayri": 0,
+  "zorluk": {
+    "baslangic": 15,
+    "orta": 25,
+    "ileri": 10
+  },
+  "beceriler": {
+    "analoji": 8,
+    "matris": 7,
+    "oruntu": 6,
+    "donusum": 5,
+    "dikkat": 5,
+    "sayi": 5,
+    "butun": 4,
+    "mantik": 4,
+    "katlama": 3,
+    "yon": 3
+  },
+  "harf_dagilimi": {
+    "4": {
+      "C": 7,
+      "B": 7,
+      "A": 7,
+      "D": 6
+    },
+    "6": {
+      "A": 4,
+      "E": 4,
+      "C": 4,
+      "F": 3,
+      "D": 4,
+      "B": 4
+    }
+  },
+  "kararlar": [
+    {
+      "soru_id": "sinav001-s001",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s002",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s003",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s004",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s005",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s006",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": true,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s007",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s008",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s009",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s010",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s011",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s012",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s013",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": true,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s014",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s015",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s016",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s017",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s018",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s019",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s020",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s021",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s022",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s023",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s024",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s025",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s026",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s027",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s028",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s029",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s030",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s031",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s032",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s033",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s034",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s035",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s036",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s037",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s038",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s039",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s040",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": true,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s041",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s042",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s043",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": true,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s044",
+      "seçenekler": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s045",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s046",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s047",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s048",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s049",
+      "seçenekler": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "sonuç": "tek doğru"
+    },
+    {
+      "soru_id": "sinav001-s050",
+      "seçenekler": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": false,
+        "E": false,
+        "F": false
+      },
+      "sonuç": "tek doğru"
+    }
+  ],
+  "arastirma": "../../research.md",
+  "taslak_revize_edilen_sorular": [
+    4,
+    40,
+    42
+  ],
+  "elenen": 0,
+  "partiler": [
+    {
+      "ilk": 1,
+      "son": 10,
+      "gorsel": "Chromium contact sheet incelendi",
+      "metin": "Yönerge, düşünme metni, ipucu ve çözüm incelendi"
+    },
+    {
+      "ilk": 11,
+      "son": 20,
+      "gorsel": "Chromium contact sheet incelendi",
+      "metin": "Yönerge, düşünme metni, ipucu ve çözüm incelendi"
+    },
+    {
+      "ilk": 21,
+      "son": 30,
+      "gorsel": "Chromium contact sheet incelendi",
+      "metin": "Yönerge, düşünme metni, ipucu ve çözüm incelendi"
+    },
+    {
+      "ilk": 31,
+      "son": 40,
+      "gorsel": "Chromium contact sheet incelendi",
+      "metin": "Yönerge, düşünme metni, ipucu ve çözüm incelendi"
+    },
+    {
+      "ilk": 41,
+      "son": 50,
+      "gorsel": "Chromium contact sheet incelendi",
+      "metin": "Yönerge, düşünme metni, ipucu ve çözüm incelendi"
+    }
+  ],
+  "testler": {
+    "tarayici": "Chromium, 20 özgün ekran görüntüsü, 5 contact sheet ve PDF regresyonu",
+    "akislari": [
+      "menü",
+      "50 soru ve 5 set",
+      "mobil dokunma",
+      "ses başlatma ve kesme simülasyonu",
+      "eski ilerleme migrasyonu",
+      "ayrı kayıt",
+      "veli filtresi",
+      "PWA",
+      "bozuk PDF ders sürümü indirme geri dönüşü",
+      "alt dizin"
+    ]
+  },
+  "sinirlar": [
+    "Fiziksel telefon/tablet ve gerçek Türkçe ses motoru ayrıca denenmedi.",
+    "MEB tanıtım duyurusu erişildi, video içeriği doğrulanamadı."
+  ],
+  "durum": "hazir",
+  "gerekce": "50 tek doğru cevap, bağımsız çözüm taraması ve Chromium arayüz/çevrimdışı kontrolleri."
+}

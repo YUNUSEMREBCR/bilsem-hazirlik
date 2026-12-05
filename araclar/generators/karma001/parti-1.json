@@ -1,0 +1,251 @@
+[
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "ends",
+      "examples": [
+        "CTSDH",
+        "SAXET"
+      ],
+      "target": "DTHEC"
+    },
+    "yonerge": "İlk iki şeritte yapılan değişimi üçüncü şeride de uygula.",
+    "dusun": "İlk satırdaki şekillere uçlardan bakmaya başla, sonra ortadaki üç şekli soldan sağa oku. Her şeklin gerçekten yer değiştirip değiştirmediğini ikinci satırda da denetle.",
+    "ipucu": "İlk satırda altıgeni iki kutuda da bul. Orta sırada duran kareyi de aynı yöntemle takip et.",
+    "cozum": "Yalnızca iki uç yer değiştirir. Baklava ile daire yer değiştirir, üçgen, altıgen ve halka ortada kalır.",
+    "taktik": "Her konumu ayrı bir işaretle takip et.",
+    "kural": "İlk ve son öğe yer değiştirir."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "union",
+      "examples": [
+        [
+          "101000",
+          "011010"
+        ],
+        [
+          "100011",
+          "010101"
+        ]
+      ],
+      "target": [
+        "011010",
+        "110001"
+      ]
+    },
+    "yonerge": "Sol ve sağ karttan sonuç kartı oluşuyor. Alt satırın sonucu hangisi?",
+    "dusun": "Her kartın aynı köşesindeki kareyi ayrı ayrı karşılaştır. İki girişten yalnız birinde işaret varken sonuçta ne olduğunu öğrenince alt sırayı küçük adımlarla doldur.",
+    "ipucu": "İlk satırın sol üst karesine bak. Sağ kartta o kare boşken sonucun aynı köşesinde ne görüyorsun?",
+    "cozum": "Sol veya sağ kartta işaret olan her hücre sonuçta işaretlenir. İkisinde de boş olan alt sol hücre boş kalır.",
+    "taktik": "Kartları saydam iki levha gibi aynı hizada düşün.",
+    "kural": "Hücrelerden en az birinde işaret varsa sonuç işaretlidir."
+  },
+  {
+    "aile": "oruntu",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "repeat",
+      "cycle": "TDH",
+      "length": 9,
+      "missing": 7,
+      "wrong": [
+        "T",
+        "H",
+        "C"
+      ]
+    },
+    "yonerge": "En çok üç şekilden oluşan aynı parça tekrarlanıyor. Boş yere hangi şekil gelir?",
+    "dusun": "Şeridin başından başlayıp birbirini tekrar eden en kısa parçayı bul. Her yeni parça başlarken yeniden ilk şekle dön ve boş kutunun yerini say.",
+    "ipucu": "Boş kutudan hemen önce üçgen var. Aynı üçgenin şeridin başlarında ardından gelen şekli kontrol et.",
+    "cozum": "Tekrarlanan parça üçgen, baklava, altıgen. Boş kutu bu parçanın ikinci yerinde olduğu için baklava gelir.",
+    "taktik": "Tekrar başladığında parça içindeki sırayı yeniden say.",
+    "kural": "Dönem uzunluğu en çok üç olan tekrar."
+  },
+  {
+    "aile": "donusum",
+    "zorluk": "orta",
+    "model": {
+      "op": "cw",
+      "size": 4,
+      "tile": "X0000S00000C0000"
+    },
+    "yonerge": "Kartı merkezinden saat yönünde bir çeyrek tur döndür. Hangi kart oluşur?",
+    "dusun": "Önce köşedeki artıyı bir tutacak gibi düşün. Kartı çevirirken ortadaki kare ile kenardaki daireyi de karttan ayrılmadan aynı yönde hareket ettir.",
+    "ipucu": "Başlangıçta artı üst sıranın bir ucunda. Aynı dönüşle önce artının yeni köşesini, sonra karenin yeni konumunu bul.",
+    "cozum": "Artı sağ üste, kare ikinci sıranın üçüncü hücresine, daire alt sıranın ikinci hücresine geçer.",
+    "taktik": "Önce kolay izlenen köşeyi, sonra diğer işaretleri döndür.",
+    "kural": "Merkez çevresinde saat yönünde 90 derece konum dönüşümü."
+  },
+  {
+    "aile": "dikkat",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "match",
+      "goal": "CLHDS",
+      "options": [
+        "CLDHS",
+        "CLHDS",
+        "CHLDS",
+        "CLHSD",
+        "DLHCS",
+        "CLHDX"
+      ],
+      "count": 6
+    },
+    "yonerge": "Örnek şeridin baştan sona aynısını bul.",
+    "dusun": "İlk şekli bularak şeridi soldan sağa oku. Şıklar birbirine çok benzediğinde bir uzun sırayı ezberlemek yerine onu baş, orta ve son olarak ayır.",
+    "ipucu": "Hilali bulduktan sonra arkasından hemen hangi çokgenin geldiğini örneğe bakarak yeniden söyle.",
+    "cozum": "Daire, hilal, altıgen, baklava ve kare sırasını hiç değiştirmeyen şerit örneğin aynısıdır.",
+    "taktik": "Uzun bir sırayı küçük parçalara ayır.",
+    "kural": "Aynı şekiller aynı konumda olmalı."
+  },
+  {
+    "aile": "sayi",
+    "zorluk": "orta",
+    "model": {
+      "op": "difference",
+      "numbers": [
+        18,
+        11
+      ],
+      "labels": [
+        "Uzun ip",
+        "Kısa ip"
+      ],
+      "wrong": [
+        6,
+        8,
+        9,
+        29,
+        11
+      ],
+      "count": 6
+    },
+    "yonerge": "Bir ip 18, diğeri 11 birim uzunluğunda. Uzun ip kaç birim daha uzundur?",
+    "dusun": "İki ipin uçlarını aynı çizgiye getiriyormuş gibi düşün. Kısa ipin bittiği yerden uzun ipin bittiği yere kadar kalan kısmı say. Bu kısım farkı verir.",
+    "ipucu": "On birden ilerlemeye başla. Önce on beşe, sonra on sekize kadar saydığın adımları birleştir.",
+    "cozum": "18’den 11 çıkarılır. Kalan 7 birim uzun ipin fazlasıdır.",
+    "taktik": "Farkı bulmak için aynı başlangıç çizgisinden bak.",
+    "kural": "Küçük uzunluk ile farkın toplamı büyük uzunluğa eşittir."
+  },
+  {
+    "aile": "butun",
+    "zorluk": "ileri",
+    "model": {
+      "op": "cube_total",
+      "heights": [
+        2,
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "wrong": [
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "count": 6
+    },
+    "yonerge": "Plandaki sayı o yerde üst üste duran küpleri gösterir. Üstteki her küpün altında boşluk yok. Toplam kaç küp var?",
+    "dusun": "Plandaki her sayıyı ayrı bir küp yığını olarak düşün. Bir yığının tepesini gördüğünde onun altındaki küpleri de say. Sonra satırların toplamlarını birleştir.",
+    "ipucu": "Ortadaki üç sayısı tek kutuya yazılmış olsa da o yerde üç küp var. Sıfır yazan yerleri saymadan geç.",
+    "cozum": "Satırlar sırasıyla 3, 4 ve 2 küp içerir. Toplam 9 küp vardır.",
+    "taktik": "Üstten plandaki yükseklikleri toplarken boş yerleri atla.",
+    "kural": "Her kolonun bütün katları 3B koordinat modelinde sayılır."
+  },
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "pairs",
+      "examples": [
+        "TCSHED",
+        "ADXHPS"
+      ],
+      "target": "HSLDCT"
+    },
+    "yonerge": "İlk iki örnekteki yer değiştirmeyi son şeride uygula.",
+    "dusun": "Şeritleri ikişer komşu şekil halinde karşılaştır. En soldaki iki şekli tanıdıktan sonra yerlerinin nasıl değiştiğini ikinci grubun ve son grubun üzerinde de sınamayı dene.",
+    "ipucu": "İlk örnekte üçgen ile daire birbirine komşu. Sonuçta birbirlerinden uzaklaşıyorlar mı, yoksa yakın kalıp sırayı mı değiştiriyorlar?",
+    "cozum": "Her komşu ikili kendi içinde yer değiştirir. Alt sıra kare, altıgen, baklava, hilal, üçgen, daire olur.",
+    "taktik": "Yer değiştiren birimlerin tek tek mi, grup halinde mi hareket ettiğini izle.",
+    "kural": "(1,2), (3,4), (5,6) çiftleri kendi içinde ters çevrilir."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "orta",
+    "model": {
+      "op": "both",
+      "examples": [
+        [
+          "110101",
+          "011101"
+        ],
+        [
+          "101010",
+          "110011"
+        ]
+      ],
+      "target": [
+        "100111",
+        "110010"
+      ]
+    },
+    "yonerge": "Örnek satırlara bak. Alttaki sonuç kartına hangi kareler işaretlenir?",
+    "dusun": "Aynı hücreyi iki kartta da gözünle bul. Bazen tek girişteki işaret yeterli olmayabilir. Örnek sonuçlarda kalan karelerin iki girişte birden işaretli olup olmadığına bak.",
+    "ipucu": "İkinci örneğin üst sol karesini ve hemen yanındaki kareyi karşılaştır. Bu iki konumda girişlerin kaçında işaret var?",
+    "cozum": "Yalnızca iki kartta birden işaret olan hücreler kalır. Alt satırın sol üstü ve alt ortası işaretlidir.",
+    "taktik": "İşaretleri aynı konumda karşılaştır ve ortak olanları tut.",
+    "kural": "Yalnız iki girişte de işaret olan hücreler korunur."
+  },
+  {
+    "aile": "mantik",
+    "zorluk": "ileri",
+    "model": {
+      "symbols": "TSCH",
+      "clues": [
+        [
+          "H",
+          "at",
+          4
+        ],
+        [
+          "S",
+          "right",
+          "C"
+        ],
+        [
+          "T",
+          "before",
+          "C"
+        ]
+      ],
+      "wrong": [
+        "CTSH",
+        "TCSH",
+        "THCS",
+        "CSTH",
+        "TSCH",
+        "CHST"
+      ],
+      "count": 6
+    },
+    "yonerge": "Dört kartı soldan sağa diz. Altıgen dördüncü, kare dairenin hemen sağında, üçgen daireden önce. Doğru sıra hangisi?",
+    "dusun": "Altıgenin yerini önce ayır. Daire ile kare hemen yan yana durmak zorunda olduğu için onları birlikte taşınan iki kart gibi düşün. Üçgen için kalan yeri denetle.",
+    "ipucu": "Daireyi en sola koymayı denersen üçgen için dairenin önünde yer kalıyor mu?",
+    "cozum": "Daire ve kare, ikinci ve üçüncü sıraya yerleşir. Üçgen başta, altıgen sonda olur. Sıra üçgen, daire, kare, altıgendir.",
+    "taktik": "Yeri sabit kartı ve ayrılmayan komşu ikiliyi önce yerleştir.",
+    "kural": "Dört kartta konum, komşuluk ve önce gelme koşullarını birlikte sağlayan sıra."
+  }
+]

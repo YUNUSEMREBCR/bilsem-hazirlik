@@ -1,0 +1,261 @@
+[
+  {
+    "aile": "analoji",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "reverse",
+      "examples": [
+        "PTXC",
+        "DESH"
+      ],
+      "target": "SAXL"
+    },
+    "yonerge": "Örneklerdeki şekil sırası nasıl değişiyor? Alt şeridin yeni sırasını bul.",
+    "dusun": "İlk şekle bakıp yeni şeritte onu bul. Sonra ikinci ve üçüncü şekilleri de tek tek izle. Yalnız uçlar mı değişiyor, yoksa ortadaki sıra da mı değişiyor?",
+    "ipucu": "Örnek şeridin sonundaki daireyi sağdaki ilk kutuda bulabilirsin. Sağdaki ikinci kutuya solda hangi konumdan geçilmiş?",
+    "cozum": "Bütün şerit sağdan sola okunur. Hilal, artı, yıldız, kare sırası oluşur.",
+    "taktik": "Uçlarla birlikte ortadaki şekillerin yerini de izle.",
+    "kural": "Diziyi bir uçtan diğerine ters çevir."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "orta",
+    "model": {
+      "op": "join",
+      "examples": [
+        [
+          "101011",
+          "011100"
+        ],
+        [
+          "110100",
+          "100011"
+        ]
+      ],
+      "target": [
+        "001101",
+        "110110"
+      ]
+    },
+    "yonerge": "Sol ile sağ kart, üçüncü kartı oluşturuyor. Eksik kartı bul.",
+    "dusun": "Sonuç kartını üst ve alt sıra olarak böl. İlk satırdaki sonucun üst sırasını iki girişle karşılaştır. Alt sıra için de hangi kartın etkili olduğunu ayrı bul.",
+    "ipucu": "İlk örnekte sonucun altındaki işaret, sol karttakiler gibi iki tane mi? Sağdaki kartın alt sırasıyla yeniden karşılaştır.",
+    "cozum": "Üst sıra sol karttan, alt sıra sağ karttan alınır. Yeni kartın üstünde yalnız sağ hücre, altında sol ve orta hücre işaretlenir.",
+    "taktik": "Bir tablonun her satırı için bilgi kaynağını ayrı bul.",
+    "kural": "Üst satırı birinci, alt satırı ikinci karttan kopyala."
+  },
+  {
+    "aile": "oruntu",
+    "zorluk": "orta",
+    "model": {
+      "op": "repeat",
+      "cycle": "STTX",
+      "length": 11,
+      "missing": 6,
+      "wrong": [
+        "S",
+        "X",
+        "H",
+        "E",
+        "C"
+      ],
+      "count": 6
+    },
+    "yonerge": "En çok dört şekillik parça tekrarlanıyor. Boş yerde hangi şekil olmalı?",
+    "dusun": "Arka arkaya gelen iki aynı şekli bir işaret olarak düşün. Kareden başlayan parçanın nerede bittiğini bul. Boş kutuyu geçerek devam eden şekilleri de hesaba kat.",
+    "ipucu": "Bir kareden sonraki ilk parçayı say. Sonraki kareden de aynı sayıda adım gidince boşluğun yeri hangi konumla eşleşir?",
+    "cozum": "Parça kare, üçgen, üçgen, artı. Boşluk ikinci parçanın üçüncü yerine denk gelir ve üçgenle dolar.",
+    "taktik": "Parçanın içindeki konumu baştan sona say.",
+    "kural": "Dört öğeye kadar izin verilen tekrarda tek eksik öğeyi doldur."
+  },
+  {
+    "aile": "dikkat",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "palindrome",
+      "goal": "",
+      "options": [
+        "SXTEET",
+        "CSXXSC",
+        "DXSXDS",
+        "TALCAT",
+        "ETXATE",
+        "CAPXAC"
+      ],
+      "count": 6
+    },
+    "yonerge": "Bir şeritte soldan sağa ve sağdan sola şekil sırası aynıdır. Bu şeridi bul.",
+    "dusun": "İki uçtan birer şekli karşılaştırarak başla. Uçlar uyuyorsa ortadaki çizgiye doğru birer adım git. Her iki tarafta karşılaştığın şekiller aynı sırada olmalı.",
+    "ipucu": "İlk ve son şeklin eşleşmesi yetmez. İkinci şekille sondan ikinci şekli ayrı kontrol et.",
+    "cozum": "Daire, kare, artı, artı, kare, daire şeridinde bütün eşler iki uçtan aynı sırada okunur.",
+    "taktik": "Karşı uçlardan eşleştirerek merkeze yaklaş.",
+    "kural": "Her konumdaki işaret karşı uçtaki simetrik konumla aynı olmalı."
+  },
+  {
+    "aile": "donusum",
+    "zorluk": "orta",
+    "model": {
+      "op": "half",
+      "size": 4,
+      "tile": "C00000E000000DX0"
+    },
+    "yonerge": "Bu kart merkezinin çevresinde yarım tur dönerse ne görürsün?",
+    "dusun": "Kartın alt sırasındaki iki komşu işareti birlikte izle. Yarım turdan sonra hem satırları hem de sütunları değişir. Köşedeki dairenin yeni yerini de denetle.",
+    "ipucu": "Alt sıradaki iki işaret yukarı gelirken birbirlerine göre solda ve sağda kalmaya devam eder mi?",
+    "cozum": "Daire sağ alta geçer. Halka üçüncü sıranın ikinci hücresine gider. Üstte ikinci hücreye artı, üçüncüye baklava gelir.",
+    "taktik": "Yarım tur hem yukarı aşağıyı hem sağ solu değiştirir.",
+    "kural": "Merkez çevresinde 180 derece konum dönüşümü."
+  },
+  {
+    "aile": "sayi",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "share",
+      "numbers": [
+        24,
+        4
+      ],
+      "labels": [
+        "Pul",
+        "Kişi"
+      ],
+      "wrong": [
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "count": 6
+    },
+    "yonerge": "24 pul 4 kişiye eşit paylaştırılıyor. Her kişi kaç pul alır?",
+    "dusun": "Herkese sırasıyla birer pul veriyormuş gibi düşün. Dört kişi birer pul alınca bir tur biter. Pullar tükenene kadar kaç tam tur yapılabildiğini say.",
+    "ipucu": "Bir turda dağıtılan pul sayısını biliyorsun. Yirmi dörde varana kadar dörder sayıp tur sayısını ayrı tut.",
+    "cozum": "24 pul dörder dörder verilince altı tam tur olur. Her kişi 6 pul alır.",
+    "taktik": "Eşit paylaşımda önce bir turda kaç öğe dağıtıldığını say.",
+    "kural": "Kişi başına miktar ile kişi sayısının çarpımı 24 olmalıdır."
+  },
+  {
+    "aile": "butun",
+    "zorluk": "orta",
+    "model": {
+      "op": "piece",
+      "target": "111110011",
+      "given": "100100001",
+      "wrong": [
+        "011010100",
+        "001011010",
+        "011001010",
+        "111000010",
+        "011110000"
+      ],
+      "count": 6
+    },
+    "yonerge": "Parça döndürülmeden hedefi tamamlayacak. Dolu karelerin üstüne gelmeden hangi parça yerleşir?",
+    "dusun": "Hedefteki her dolu kareyi yerleştirilen kartla karşılaştır. Zaten dolu olan yerleri kapatmaya çalışma. Yeni parçanın yalnızca hedefte eksik kalan yerlere denk gelmesini iste.",
+    "ipucu": "Üst sıranın ilk hücresi zaten dolu. Aynı sırada başka hangi iki yer eksik? Sonra alt sıraya da bak.",
+    "cozum": "Eksik parçada üst orta, üst sağ, tam orta ve alt orta hücreler doldurulur. Diğer bütün konumlar boş kalır.",
+    "taktik": "Hedeften var olan parçayı çıkararak boşluğu gör.",
+    "kural": "Var olan alanla örtüşmeden hedef tablonun tam kümesini oluştur."
+  },
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "echo",
+      "examples": [
+        "SHXC",
+        "PDTL"
+      ],
+      "target": "ECAX",
+      "wrong": [
+        "EECAX",
+        "ECAXE",
+        "ECAXA",
+        "ECAXC",
+        "EECAX",
+        "EECXX"
+      ]
+    },
+    "yonerge": "Her örnekte şeride bir şekil daha ekleniyor. Alttaki şeridin sonucu hangisi?",
+    "dusun": "Önce ilk şeritte sırasını koruyan şekilleri bul. Yeni şekli gördüğünde onun daha önce şeridin hangi ucunda yer aldığını araştır. İkinci örnekle fikrini kontrol et.",
+    "ipucu": "İlk örnekte artı ile daire yan yana. Yeni kutudaki şeridin son iki şeklinin ilk şeritteki son şekille ilişkisine bak.",
+    "cozum": "Şeridin son şekli bir kez daha sona eklenir. Altta halka, daire, yıldız, artı, artı dizisi oluşur.",
+    "taktik": "Eklenen öğenin hangi eski öğenin kopyası olduğunu bul.",
+    "kural": "Son öğeyi kopyalayıp şeridin sonuna ekle."
+  },
+  {
+    "aile": "mantik",
+    "zorluk": "ileri",
+    "model": {
+      "symbols": "HELC",
+      "clues": [
+        [
+          "E",
+          "at",
+          4
+        ],
+        [
+          "H",
+          "before",
+          "E"
+        ],
+        [
+          "C",
+          "right",
+          "L"
+        ],
+        [
+          "H",
+          "before",
+          "L"
+        ]
+      ],
+      "wrong": [
+        "HLEC",
+        "LHCE",
+        "CHLE",
+        "HCLE",
+        "LCHE"
+      ]
+    },
+    "yonerge": "Halka en sonda. Daire, hilalin hemen sağında. Altıgen hem halkadan hem hilalden önce. Kartların doğru sırası hangisi?",
+    "dusun": "Son yeri önce ayır, sonra hilalle daireyi yan yana duran bir çift olarak ele al. Çiftin önüne altıgenin sığabildiği tek yerleşimi elinle deneyerek bul.",
+    "ipucu": "Çifti birinci ve ikinci yerlere koyarsan hilalden önce altıgen koyabilecek bir sıra kalıyor mu?",
+    "cozum": "Altıgen birinci, hilal ikinci, daire üçüncü, halka dördüncüdür. Diğer yerleşimlerde komşuluk veya önce gelme kuralı bozulur.",
+    "taktik": "Bir komşu çifti bir blok olarak yerleştir.",
+    "kural": "Konum, hemen sağında ve önce olma kısıtlarının ortak çözümü."
+  },
+  {
+    "aile": "katlama",
+    "zorluk": "ileri",
+    "model": {
+      "size": 4,
+      "axes": [
+        "x",
+        "y"
+      ],
+      "holes": [
+        [
+          0,
+          1
+        ]
+      ],
+      "wrong": [
+        "0110000000000000",
+        "0100000000000100",
+        "1001000000001001",
+        "0000011001100000",
+        "0110000000001001"
+      ],
+      "count": 6
+    },
+    "yonerge": "Önce sağ yarı sola, sonra alt yarı üste katlanıyor. Tek delikten sonra kâğıdı aç. Delik düzeni hangisi?",
+    "dusun": "Kâğıdı açarken katların sırasını geri al. Önce son yapılan kat açılır. Her mevcut deliğin eşinin nerede çıktığını bulup sonra öteki kat için aynı işlemi yap.",
+    "ipucu": "Delik soldaki kat çizgisine yakın sütunda ve üst kenara yakın sırada. İlk açışta bu iki konumdan hangisi değişir?",
+    "cozum": "Önce yukarı kat açılınca delik üst ve alt sırada görülür. Sağ kat da açılınca bu iki sıranın orta sütunlarında toplam dört delik görünür.",
+    "taktik": "Birden çok katı en sondan ilkine doğru aç.",
+    "kural": "İki dik yarım kat ters sırayla açılır, tek delik dört katmana yayılır.",
+    "ses": "Sağ yarıyı sola katla. Alt yarıyı da üste katla. İkiye iki kalan kâğıdın ilk sırasındaki ikinci hücreyi del. Kâğıt tamamen açılınca delik düzeni hangisi?"
+  }
+]

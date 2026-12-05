@@ -1,7 +1,7 @@
 import {node, button, link, meter, displayImage} from './ui.js';
 import {activeClock, countdown} from './exam.js';
 import {attempt, flag, recordFor, remember, useHelp} from './progress.js';
-import {getData, change} from './storage.js';
+import {getData, change, progressGroup} from './storage.js';
 import {scorable} from './lessons.js';
 import {speak, stopSpeech} from './speech.js';
 import {sessionUrl} from './router.js';
@@ -10,7 +10,8 @@ const rates = [0, 30, 45, 60, 90, 120];
 
 export function mountSession(root, lesson, sequence, options) {
   const exam = options.mode === 'exam';
-  const lessonUrl = '#/ders/' + lesson.id;
+  const generated = lesson.icerik_turu === 'olusturulan_sinav';
+  const lessonUrl = (generated ? '#/sinav/' : '#/ders/') + lesson.id;
   const seconds = exam && rates.includes(options.seconds) ? options.seconds : 0;
   const session = {index: options.index ?? 0, choice: null, locked: false, correct: null, submitted: false};
   const results = new Map();
@@ -97,7 +98,7 @@ export function mountSession(root, lesson, sequence, options) {
     const correct = answered.filter(result => result.correct === true).length;
     const scored = sequence.filter(scorable).length;
     if (exam) {
-      change(data => data.exams.push({id: crypto.randomUUID(), lesson: lesson.id, at: Date.now(), correct, scored, total: sequence.length}));
+      change(data => progressGroup(lesson, data).exams.push({id: crypto.randomUUID(), lesson: lesson.id, at: Date.now(), correct, scored, total: sequence.length}));
     }
     const stars = Math.max(1, Math.ceil(3 * answered.length / sequence.length));
     const nextSet = options.set ? options.set + 1 : 0;
@@ -134,7 +135,7 @@ export function mountSession(root, lesson, sequence, options) {
     if (!exam) remember(lesson, question);
     const timer = node('strong', {class: 'timer', hidden: !seconds, 'aria-label': 'Kalan süre'});
     const position = node('h1', {tabindex: '-1'}, 'Soru ' + question.orijinal_soru_no + ' / ' + lesson.questions.length);
-    const qLabel = 'Kaynak soru ' + question.orijinal_soru_no;
+    const qLabel = (generated ? 'Soru ' : 'Kaynak soru ') + question.orijinal_soru_no;
     const currentImage = () => displayImage(question.image, qLabel);
     const image = node('img', {alt: qLabel, src: question.image});
     image.addEventListener('error', () => { image.alt = 'Soru görseli yüklenemedi'; });
@@ -149,8 +150,11 @@ export function mountSession(root, lesson, sequence, options) {
         style: padding, 'aria-label': option.harf + ' görsel seçeneği', onclick: () => select(option.harf)})];
     });
     teacher = node('aside', {class: 'teacher card stack', hidden: true, 'aria-label': 'Öğretmen anlatımı'});
-    choices = question.siklar.map(option => node('button', {type: 'button', value: option.harf, class: 'choice',
-      'aria-label': option.harf + ' seçeneği', 'aria-pressed': 'false', onclick: () => select(option.harf)}, option.harf));
+    choices = question.siklar.map(option => node('button', {type: 'button', value: option.harf,
+      class: option.image ? 'choice choice-with-image' : 'choice',
+      'aria-label': option.harf + ' seçeneği' + (option.sesli_metin ? ', ' + option.sesli_metin : ''),
+      'aria-pressed': 'false', onclick: () => select(option.harf)}, node('span', {}, option.harf),
+      option.image ? node('img', {src: option.image, alt: ''}) : null));
     const columns = question.siklar.length === 6 ? 6 : 4;
     const choiceGroup = node('div', {class: 'choice-grid', style: '--columns:' + columns, role: 'group', 'aria-label': 'Cevap seçenekleri'}, choices);
     mark = button(recordFor(question).flagged ? 'İşareti kaldır' : 'İşaretle', () => {
@@ -183,6 +187,7 @@ export function mountSession(root, lesson, sequence, options) {
       node('header', {class: 'question-head'}, node('div', {class: 'question-line'}, exit, node('span', {class: 'muted'}, lesson.ad), position, timer),
         meter(session.index + 1, sequence.length, 'Çalışma ilerlemesi')),
       node('div', {class: 'question-layout'}, node('div', {class: 'stack'},
+        generated ? node('p', {class: 'question-instruction'}, question.orijinal_yonerge) : null,
         node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets)), choiceGroup, tools), teacher),
       feedback, node('div', {class: 'actions question-actions'},
         exam ? null : button('Önceki soru', () => { session.index--; render(true); }, false, {disabled: session.index === 0}),

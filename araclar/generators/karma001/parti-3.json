@@ -1,0 +1,254 @@
+[
+  {
+    "aile": "oruntu",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "repeat",
+      "cycle": "PCLC",
+      "length": 10,
+      "missing": 4,
+      "wrong": [
+        "C",
+        "L",
+        "D"
+      ]
+    },
+    "yonerge": "En çok dört şekilden oluşan aynı bölüm tekrar ediyor. Boş kutudaki şekli bul.",
+    "dusun": "Daire iki ayrı yerde olduğu için tek başına sana sıranın başını göstermez. Tekrarı bulmak için beşgen ile hilalin birbirine göre nasıl konduğunu birlikte incele.",
+    "ipucu": "Sondaki beşgeni bul. Onun solundaki şekilden geriye doğru sayınca boş kutu gibi bir başlangıç görebiliyor musun?",
+    "cozum": "Tekrar beşgen, daire, hilal, dairedir. Boş yer yeni parçanın başı olduğu için beşgen gelir.",
+    "taktik": "Birden çok görülen şekil yerine daha belirgin başlangıç işaretini seç.",
+    "kural": "En fazla dört öğeli bir parçanın tekrarı."
+  },
+  {
+    "aile": "matris",
+    "zorluk": "orta",
+    "model": {
+      "op": "left",
+      "examples": [
+        [
+          "101101",
+          "011110"
+        ],
+        [
+          "010011",
+          "110101"
+        ]
+      ],
+      "target": [
+        "111001",
+        "010111"
+      ]
+    },
+    "yonerge": "Sol ve sağ kartın sonuçlarını karşılaştır. Üçüncü satırın sonucu ne olur?",
+    "dusun": "İlk örnekteki sol kartta işaret olan her hücreyi izle. Sağ tarafta aynı yerde bir işaret bulununca sonuçta o işaretin kalıp kalmadığını ikinci örnekte de dene.",
+    "ipucu": "Sağ kartın tek başına işaretli olduğu bir konuma bak. Sol kartta işaret yoksa sonuçta ne oluyor?",
+    "cozum": "Yalnız solda var olup sağda olmayan işaretler sonuçta kalır. Altta üst sıranın sol ve sağ kutuları işaretli olur.",
+    "taktik": "Sol ve sağ kartları karıştırmadan sırayla denetle.",
+    "kural": "Sol karttan sağ kartla örtüşen işaretleri çıkar."
+  },
+  {
+    "aile": "donusum",
+    "zorluk": "orta",
+    "model": {
+      "op": "ccw",
+      "size": 4,
+      "tile": "0C00000EX00000D0"
+    },
+    "yonerge": "Kartı saat yönünün tersine bir çeyrek tur döndür. Hangi görünüm oluşur?",
+    "dusun": "Dairenin durduğu üst sırayı bir kenar olarak düşün. Kartı ters yönde çevirince bu kenarın nereye gittiğini izle. Ardından halka ve artı işaretini aynı dönüşle taşı.",
+    "ipucu": "Üst sıradan başlarken saat yönünün tersine çeyrek tur sola doğru gider. Daire yeni kenarında hangi uçtan uzakta kalıyor?",
+    "cozum": "Daire üçüncü sıranın soluna, halka üst sıranın ikinci hücresine, artı en alt sıranın üçüncü hücresine, baklava ikinci sıranın sonuna gider.",
+    "taktik": "Dönüş yönünü seçip her şekil için aynı yönde uygula.",
+    "kural": "Kare koordinatlarını merkez çevresinde saat yönünün tersine 90 derece döndür."
+  },
+  {
+    "aile": "dikkat",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "different",
+      "goal": "EASC",
+      "options": [
+        "EACS",
+        "EAXC",
+        "EAHD",
+        "SAEC",
+        "EASC",
+        "CEAS"
+      ],
+      "count": 6
+    },
+    "yonerge": "Yalnız bir konumda örnekten farklı olan şeridi seç.",
+    "dusun": "Her şeridi örneğin altına hizaladığını düşün. Birinciyle birinciyi, ikinciyle ikinciyi karşılaştır. Bulduğun farkları sayarken şeklin yer değiştirmesinin iki konumu etkileyebileceğini unutma.",
+    "ipucu": "İlk iki yer doğruysa son iki konumu ayrı ayrı karşılaştır. Birbirinin yerine geçen iki şekil kaç konumu değiştirir?",
+    "cozum": "Halka, yıldız, artı, daire dizisinde yalnız üçüncü yer değişir. Diğer şeritlerde sıfır, iki veya daha fazla farklı konum var.",
+    "taktik": "Benzer görünüş yerine farklı konum sayısını kullan.",
+    "kural": "Bire bir hizalamada tam bir farklı hücre."
+  },
+  {
+    "aile": "sayi",
+    "zorluk": "baslangic",
+    "model": {
+      "op": "change",
+      "numbers": [
+        12,
+        7,
+        5
+      ],
+      "labels": [
+        "Başta",
+        "Gelen",
+        "Giden"
+      ],
+      "wrong": [
+        10,
+        12,
+        16,
+        19,
+        24
+      ],
+      "count": 6
+    },
+    "yonerge": "Bir rafta 12 defter vardı. 7 defter eklendi, sonra 5 defter alındı. Kaç defter kaldı?",
+    "dusun": "Rafın önce dolduğunu, sonra biraz boşaldığını düşün. Gelen defterler sayıyı büyütür, alınanlar küçültür. Her işlemi kendi sırasında yapıp son raftaki sayıyı bulmaya çalış.",
+    "ipucu": "İlk durumdan sonra rafta başlangıçtan daha çok defter olur. İkinci değişimde kullanacağın işlemin yönünü düşün.",
+    "cozum": "12’ye 7 eklenince 19 olur. 19’dan 5 alınca 14 defter kalır.",
+    "taktik": "Her değişiklik için artı mı eksi mi gerekeceğini belirle.",
+    "kural": "Başlangıç artı gelen eksi giden."
+  },
+  {
+    "aile": "analoji",
+    "zorluk": "orta",
+    "model": {
+      "op": "right",
+      "examples": [
+        "ASHDX",
+        "TECDP"
+      ],
+      "target": "HLXCT"
+    },
+    "yonerge": "İki örnekteki hareketi en alttaki şekil dizisine uygula.",
+    "dusun": "Örnek şeridin en sağındaki şekli takip et ve başta görünmesini kontrol et. Sonra arkasındaki dört şeklin topluca mı kaydığını, yoksa ayrı ayrı mı değiştiğini incele.",
+    "ipucu": "Birinci örnekte artı şeridin en sonundan ayrılıyor. Sağ uçta hangi şekil kalıyor ve iki uçta birden değişim var mı?",
+    "cozum": "Son şekil başa geçer, kalanlar aynı sırada sağa kayar. Sonuç üçgen, altıgen, hilal, artı, dairedir.",
+    "taktik": "Bir öğeyi taşıdıktan sonra kalanların iç sırasını koru.",
+    "kural": "Döngüsel olarak sağa bir konum kaydır."
+  },
+  {
+    "aile": "butun",
+    "zorluk": "ileri",
+    "model": {
+      "op": "cube_support",
+      "heights": [
+        0,
+        3,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "wrong": [
+        3,
+        5,
+        6,
+        9,
+        4,
+        2
+      ],
+      "count": 6
+    },
+    "yonerge": "Plandaki sayılar yığın boyu. Her üst küpün altında küp var. Yığınların en üst küpleri dışında kaç küp var?",
+    "dusun": "Her yığındaki en üst küpü zihninde ayır. Geriye yalnız onun altında duran destekler kalır. Bir küplük yığınla üç küplük yığında kalanları ayrı ayrı düşün.",
+    "ipucu": "Planda iki yazan bir yerde bir tepe ve onun altında bir destek var. Üç yazan yerde en üstü ayırınca kaç kat kalır?",
+    "cozum": "Üçlük yığından iki, iki tane ikilik yığından birer destek kalır. Diğer yığınlar destek eklemez. Toplam dört küp.",
+    "taktik": "Her dolu yığından yalnız bir tepeyi çıkar.",
+    "kural": "Koordinat modelinde üstünde komşu küp bulunan bütün küpleri say."
+  },
+  {
+    "aile": "yon",
+    "zorluk": "orta",
+    "model": {
+      "op": "relative",
+      "start": [
+        3,
+        1
+      ],
+      "face": 0,
+      "commands": "FRFFLF",
+      "map": "C------E-H-----S",
+      "wrong": [
+        "C",
+        "H",
+        "S"
+      ]
+    },
+    "yonerge": "B’den yukarı bakarak başla. İleri, sağa dön, ileri, ileri, sola dön, ileri. Hangi şekle ulaşırsın?",
+    "dusun": "B’den çıkarken ilk bakış yönünü unutma. Dön dediğinde olduğun yerde kal, ileri dediğinde baktığın yöne tek kare git. Son sola dönüşten sonra nereye baktığını yeniden kontrol et.",
+    "ipucu": "İlk sağa dönüş ikinci kareye geçirmez. İki ileri komutu sağa döndükten sonra uygulamalısın.",
+    "cozum": "İlk hareket yukarı, sonraki iki hareket sağa, son hareket yeniden yukarıdır. İkinci sıranın sağ ucundaki halkaya ulaşılır.",
+    "taktik": "Yerinde dönüşü ve ilerlemeyi ayrı adımlar olarak uygula.",
+    "kural": "Baş yönü ve konum ayrı güncellenen ızgara yürüyüşü."
+  },
+  {
+    "aile": "katlama",
+    "zorluk": "ileri",
+    "model": {
+      "size": 6,
+      "axes": [
+        "y"
+      ],
+      "holes": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "wrong": [
+        "000000010010001100000000000000000000",
+        "000000000010001000000010001000000000",
+        "000000000010001000000000000010001000"
+      ]
+    },
+    "yonerge": "Alt yarı yukarı katlanıyor. Katlı kâğıttaki iki delik, kâğıt açılınca nerelere gelir?",
+    "dusun": "İki deliğin sütununu aklında tut. Alt yarı açıldığında her delik aynı sütunda kalır. Yalnızca kat çizgisine göre üstte ya da altta hangi sırada olduğunu değiştir.",
+    "ipucu": "Kat çizgisinin hemen üstündeki deliğin karşısı da çizgiye hemen komşu olmalı. Daha uzaktaki deliği ayrı izle.",
+    "cozum": "Beşinci sütundaki delikler ikinci ve beşinci sırada, üçüncü sütundakiler üçüncü ve dördüncü sırada görünür.",
+    "taktik": "Yatay kat açılırken sütunu sabit tut.",
+    "kural": "Alt yarı yatay kat çizgisine göre üst yarıya yansır.",
+    "ses": "Alt yarı yukarı katlanıyor. Katlı kâğıtta ikinci sıranın beşinci, üçüncü sıranın üçüncü hücresi deliniyor. Kâğıt açılınca delikler nerelere gelir?"
+  },
+  {
+    "aile": "matris",
+    "zorluk": "orta",
+    "model": {
+      "op": "right",
+      "examples": [
+        [
+          "101010",
+          "011111"
+        ],
+        [
+          "010110",
+          "110100"
+        ]
+      ],
+      "target": [
+        "011100",
+        "110011"
+      ]
+    },
+    "yonerge": "Örneklerde sonuç sağ ve sol kartın işaretlerine bağlı. Alt satırı tamamla.",
+    "dusun": "Önce sağ kartta işaretli olan hücrelerin listesini çıkar. Bu işaretlerden hangilerinin sonuçta kaldığına ve hangilerinin sol kartla aynı yerde bulunduğuna örneklerden bak.",
+    "ipucu": "İlk örnekte sağ kartın üst ortası işaretli ve sol kartın üst ortası boş. Aynı karşılaştırmayı üst sağ için yap.",
+    "cozum": "Sağdaki işaretlerden solda da bulunanlar silinir. Alt sonuçta üst sol ve alt sıranın iki sağ hücresi işaretlidir.",
+    "taktik": "Çıkarma yönünü belirlemeden kartların yerini değiştirme.",
+    "kural": "Sağ karttan sol kartla örtüşen işaretleri çıkar."
+  }
+]

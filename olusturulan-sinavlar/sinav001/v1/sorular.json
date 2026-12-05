@@ -1,0 +1,4510 @@
+[
+  {
+    "id": "sinav001-s001",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 1,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s001.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s001-a",
+        "harf": "A",
+        "gorsel": "img/s001-a.svg",
+        "sesli_metin": "üçgen, baklava, halka, altıgen, daire",
+        "koordinatlar": null,
+        "model": "TDEHC"
+      },
+      {
+        "id": "sinav001-s001-b",
+        "harf": "B",
+        "gorsel": "img/s001-b.svg",
+        "sesli_metin": "üçgen, baklava, altıgen, halka, daire",
+        "koordinatlar": null,
+        "model": "TDHEC"
+      },
+      {
+        "id": "sinav001-s001-c",
+        "harf": "C",
+        "gorsel": "img/s001-c.svg",
+        "sesli_metin": "daire, üçgen, altıgen, halka, baklava",
+        "koordinatlar": null,
+        "model": "CTHED"
+      },
+      {
+        "id": "sinav001-s001-d",
+        "harf": "D",
+        "gorsel": "img/s001-d.svg",
+        "sesli_metin": "üçgen, altıgen, halka, daire, baklava",
+        "koordinatlar": null,
+        "model": "THECD"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "İlk iki şeritte yapılan değişimi üçüncü şeride de uygula.",
+    "sesli_yonerge": "İlk iki şeritte yapılan değişimi üçüncü şeride de uygula. Görsel satır 1. Önce. daire, üçgen, kare, baklava, altıgen. Sonra. altıgen, üçgen, kare, baklava, daire. Görsel satır 2. Önce. kare, yıldız, artı, halka, üçgen. Sonra. üçgen, yıldız, artı, halka, kare. Görsel satır 3. Önce. baklava, üçgen, altıgen, halka, daire.",
+    "aciklama": "İlk satırdaki şekillere uçlardan bakmaya başla, sonra ortadaki üç şekli soldan sağa oku. Her şeklin gerçekten yer değiştirip değiştirmediğini ikinci satırda da denetle.",
+    "ikinci_ipucu": "İlk satırda altıgeni iki kutuda da bul. Orta sırada duran kareyi de aynı yöntemle takip et.",
+    "cozum": "Yalnızca iki uç yer değiştirir. Baklava ile daire yer değiştirir, üçgen, altıgen ve halka ortada kalır.",
+    "genel_taktik": "Her konumu ayrı bir işaretle takip et.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "İlk ve son öğe yer değiştirir."
+    },
+    "uretim_parametreleri": {
+      "op": "ends",
+      "examples": [
+        "CTSDH",
+        "SAXET"
+      ],
+      "target": "DTHEC"
+    },
+    "gosterilen_model": [
+      [
+        "CTSDH",
+        "HTSDC"
+      ],
+      [
+        "SAXET",
+        "TAXES"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "01fd1da05d1e7088d73e052e91b65bbe6e70a3c1ef25bb35bc9d4602f51aec46",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s002",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 2,
+    "tur": "Görsel matrisler",
+    "zorluk": "baslangic",
+    "gorsel": "img/s002.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s002-a",
+        "harf": "A",
+        "gorsel": "img/s002-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "001010"
+      },
+      {
+        "id": "sinav001-s002-b",
+        "harf": "B",
+        "gorsel": "img/s002-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "111011"
+      },
+      {
+        "id": "sinav001-s002-c",
+        "harf": "C",
+        "gorsel": "img/s002-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "101011"
+      },
+      {
+        "id": "sinav001-s002-d",
+        "harf": "D",
+        "gorsel": "img/s002-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "110111"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Sol ve sağ karttan sonuç kartı oluşuyor. Alt satırın sonucu hangisi?",
+    "sesli_yonerge": "Sol ve sağ karttan sonuç kartı oluşuyor. Alt satırın sonucu hangisi? Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. Görsel satır 2. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Görsel satır 3. Sol. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 3.",
+    "aciklama": "Her kartın aynı köşesindeki kareyi ayrı ayrı karşılaştır. İki girişten yalnız birinde işaret varken sonuçta ne olduğunu öğrenince alt sırayı küçük adımlarla doldur.",
+    "ikinci_ipucu": "İlk satırın sol üst karesine bak. Sağ kartta o kare boşken sonucun aynı köşesinde ne görüyorsun?",
+    "cozum": "Sol veya sağ kartta işaret olan her hücre sonuçta işaretlenir. İkisinde de boş olan alt sol hücre boş kalır.",
+    "genel_taktik": "Kartları saydam iki levha gibi aynı hizada düşün.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Hücrelerden en az birinde işaret varsa sonuç işaretlidir."
+    },
+    "uretim_parametreleri": {
+      "op": "union",
+      "examples": [
+        [
+          "101000",
+          "011010"
+        ],
+        [
+          "100011",
+          "010101"
+        ]
+      ],
+      "target": [
+        "011010",
+        "110001"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "101000",
+        "011010",
+        "111010"
+      ],
+      [
+        "100011",
+        "010101",
+        "110111"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "a564ca16b927080c49f2421c4429e8835f07f52d0db386456c3280c2f0be872a",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s003",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 3,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "baslangic",
+    "gorsel": "img/s003.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s003-a",
+        "harf": "A",
+        "gorsel": "img/s003-a.svg",
+        "sesli_metin": "baklava",
+        "koordinatlar": null,
+        "model": "D"
+      },
+      {
+        "id": "sinav001-s003-b",
+        "harf": "B",
+        "gorsel": "img/s003-b.svg",
+        "sesli_metin": "üçgen",
+        "koordinatlar": null,
+        "model": "T"
+      },
+      {
+        "id": "sinav001-s003-c",
+        "harf": "C",
+        "gorsel": "img/s003-c.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      },
+      {
+        "id": "sinav001-s003-d",
+        "harf": "D",
+        "gorsel": "img/s003-d.svg",
+        "sesli_metin": "altıgen",
+        "koordinatlar": null,
+        "model": "H"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "En çok üç şekilden oluşan aynı parça tekrarlanıyor. Boş yere hangi şekil gelir?",
+    "sesli_yonerge": "En çok üç şekilden oluşan aynı parça tekrarlanıyor. Boş yere hangi şekil gelir? üçgen, baklava, altıgen, üçgen, baklava, altıgen, üçgen, boş, altıgen.",
+    "aciklama": "Şeridin başından başlayıp birbirini tekrar eden en kısa parçayı bul. Her yeni parça başlarken yeniden ilk şekle dön ve boş kutunun yerini say.",
+    "ikinci_ipucu": "Boş kutudan hemen önce üçgen var. Aynı üçgenin şeridin başlarında ardından gelen şekli kontrol et.",
+    "cozum": "Tekrarlanan parça üçgen, baklava, altıgen. Boş kutu bu parçanın ikinci yerinde olduğu için baklava gelir.",
+    "genel_taktik": "Tekrar başladığında parça içindeki sırayı yeniden say.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "Dönem uzunluğu en çok üç olan tekrar."
+    },
+    "uretim_parametreleri": {
+      "op": "repeat",
+      "cycle": "TDH",
+      "length": 9,
+      "missing": 7,
+      "wrong": [
+        "T",
+        "H",
+        "C"
+      ]
+    },
+    "gosterilen_model": [
+      "T",
+      "D",
+      "H",
+      "T",
+      "D",
+      "H",
+      "T",
+      "?",
+      "H"
+    ],
+    "seed": 602026,
+    "fingerprint": "638d58b515b7db76d0988d6a60be538b6525309ca38134eb423a01dfee39bbd5",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s004",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 4,
+    "tur": "Zihinsel döndürme ve simetri",
+    "zorluk": "orta",
+    "gorsel": "img/s004.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s004-a",
+        "harf": "A",
+        "gorsel": "img/s004-a.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 4. Kare, sıra 2 sütun 3. Daire, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "000X00S000000C00"
+      },
+      {
+        "id": "sinav001-s004-b",
+        "harf": "B",
+        "gorsel": "img/s004-b.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 1. Kare, sıra 2 sütun 2. Daire, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "X0000S00000000C0"
+      },
+      {
+        "id": "sinav001-s004-c",
+        "harf": "C",
+        "gorsel": "img/s004-c.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 4. Kare, sıra 2 sütun 3. Daire, sıra 3 sütun 1",
+        "koordinatlar": null,
+        "model": "000X00S0C0000000"
+      },
+      {
+        "id": "sinav001-s004-d",
+        "harf": "D",
+        "gorsel": "img/s004-d.svg",
+        "sesli_metin": "Daire, sıra 2 sütun 1. Kare, sıra 3 sütun 3. Artı, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "0000C00000S0000X"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Kartı merkezinden saat yönünde bir çeyrek tur döndür. Hangi kart oluşur?",
+    "sesli_yonerge": "Kartı merkezinden saat yönünde bir çeyrek tur döndür. Hangi kart oluşur? Başlangıç. Artı, sıra 1 sütun 1. Kare, sıra 2 sütun 2. Daire, sıra 3 sütun 4.",
+    "aciklama": "Önce köşedeki artıyı bir tutacak gibi düşün. Kartı çevirirken ortadaki kare ile kenardaki daireyi de karttan ayrılmadan aynı yönde hareket ettir.",
+    "ikinci_ipucu": "Başlangıçta artı üst sıranın bir ucunda. Aynı dönüşle önce artının yeni köşesini, sonra karenin yeni konumunu bul.",
+    "cozum": "Artı sağ üste, kare ikinci sıranın üçüncü hücresine, daire alt sıranın ikinci hücresine geçer.",
+    "genel_taktik": "Önce kolay izlenen köşeyi, sonra diğer işaretleri döndür.",
+    "mantik_kurali": {
+      "aile": "donusum",
+      "aciklama": "Merkez çevresinde saat yönünde 90 derece konum dönüşümü."
+    },
+    "uretim_parametreleri": {
+      "op": "cw",
+      "size": 4,
+      "tile": "X0000S00000C0000"
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "af7eda2786809c2cc3e47950e3ab6e4bd7e28734c5878864db51a746331a4c54",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s005",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 5,
+    "tur": "Dikkat ve görsel algı",
+    "zorluk": "baslangic",
+    "gorsel": "img/s005.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s005-a",
+        "harf": "A",
+        "gorsel": "img/s005-a.svg",
+        "sesli_metin": "daire, hilal, altıgen, baklava, kare",
+        "koordinatlar": null,
+        "model": "CLHDS"
+      },
+      {
+        "id": "sinav001-s005-b",
+        "harf": "B",
+        "gorsel": "img/s005-b.svg",
+        "sesli_metin": "daire, hilal, altıgen, baklava, artı",
+        "koordinatlar": null,
+        "model": "CLHDX"
+      },
+      {
+        "id": "sinav001-s005-c",
+        "harf": "C",
+        "gorsel": "img/s005-c.svg",
+        "sesli_metin": "baklava, hilal, altıgen, daire, kare",
+        "koordinatlar": null,
+        "model": "DLHCS"
+      },
+      {
+        "id": "sinav001-s005-d",
+        "harf": "D",
+        "gorsel": "img/s005-d.svg",
+        "sesli_metin": "daire, hilal, altıgen, kare, baklava",
+        "koordinatlar": null,
+        "model": "CLHSD"
+      },
+      {
+        "id": "sinav001-s005-e",
+        "harf": "E",
+        "gorsel": "img/s005-e.svg",
+        "sesli_metin": "daire, hilal, baklava, altıgen, kare",
+        "koordinatlar": null,
+        "model": "CLDHS"
+      },
+      {
+        "id": "sinav001-s005-f",
+        "harf": "F",
+        "gorsel": "img/s005-f.svg",
+        "sesli_metin": "daire, altıgen, hilal, baklava, kare",
+        "koordinatlar": null,
+        "model": "CHLDS"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Örnek şeridin baştan sona aynısını bul.",
+    "sesli_yonerge": "Örnek şeridin baştan sona aynısını bul. Bakılacak parça. daire, hilal, altıgen, baklava, kare.",
+    "aciklama": "İlk şekli bularak şeridi soldan sağa oku. Şıklar birbirine çok benzediğinde bir uzun sırayı ezberlemek yerine onu baş, orta ve son olarak ayır.",
+    "ikinci_ipucu": "Hilali bulduktan sonra arkasından hemen hangi çokgenin geldiğini örneğe bakarak yeniden söyle.",
+    "cozum": "Daire, hilal, altıgen, baklava ve kare sırasını hiç değiştirmeyen şerit örneğin aynısıdır.",
+    "genel_taktik": "Uzun bir sırayı küçük parçalara ayır.",
+    "mantik_kurali": {
+      "aile": "dikkat",
+      "aciklama": "Aynı şekiller aynı konumda olmalı."
+    },
+    "uretim_parametreleri": {
+      "op": "match",
+      "goal": "CLHDS",
+      "options": [
+        "CLDHS",
+        "CLHDS",
+        "CHLDS",
+        "CLHSD",
+        "DLHCS",
+        "CLHDX"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "0e9d1ce84e2a52ebe51286d059f777c58faedcbd1b02a3845124fab110d91f3c",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s006",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 6,
+    "tur": "Sayısal akıl yürütme",
+    "zorluk": "orta",
+    "gorsel": "img/s006.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s006-a",
+        "harf": "A",
+        "gorsel": "img/s006-a.svg",
+        "sesli_metin": "11",
+        "koordinatlar": null,
+        "model": "11"
+      },
+      {
+        "id": "sinav001-s006-b",
+        "harf": "B",
+        "gorsel": "img/s006-b.svg",
+        "sesli_metin": "8",
+        "koordinatlar": null,
+        "model": "8"
+      },
+      {
+        "id": "sinav001-s006-c",
+        "harf": "C",
+        "gorsel": "img/s006-c.svg",
+        "sesli_metin": "6",
+        "koordinatlar": null,
+        "model": "6"
+      },
+      {
+        "id": "sinav001-s006-d",
+        "harf": "D",
+        "gorsel": "img/s006-d.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      },
+      {
+        "id": "sinav001-s006-e",
+        "harf": "E",
+        "gorsel": "img/s006-e.svg",
+        "sesli_metin": "7",
+        "koordinatlar": null,
+        "model": "7"
+      },
+      {
+        "id": "sinav001-s006-f",
+        "harf": "F",
+        "gorsel": "img/s006-f.svg",
+        "sesli_metin": "29",
+        "koordinatlar": null,
+        "model": "29"
+      }
+    ],
+    "dogru": "E",
+    "orijinal_yonerge": "Bir ip 18, diğeri 11 birim uzunluğunda. Uzun ip kaç birim daha uzundur?",
+    "sesli_yonerge": "Bir ip 18, diğeri 11 birim uzunluğunda. Uzun ip kaç birim daha uzundur?",
+    "aciklama": "İki ipin uçlarını aynı çizgiye getiriyormuş gibi düşün. Kısa ipin bittiği yerden uzun ipin bittiği yere kadar kalan kısmı say. Bu kısım farkı verir.",
+    "ikinci_ipucu": "On birden ilerlemeye başla. Önce on beşe, sonra on sekize kadar saydığın adımları birleştir.",
+    "cozum": "18’den 11 çıkarılır. Kalan 7 birim uzun ipin fazlasıdır.",
+    "genel_taktik": "Farkı bulmak için aynı başlangıç çizgisinden bak.",
+    "mantik_kurali": {
+      "aile": "sayi",
+      "aciklama": "Küçük uzunluk ile farkın toplamı büyük uzunluğa eşittir."
+    },
+    "uretim_parametreleri": {
+      "op": "difference",
+      "numbers": [
+        18,
+        11
+      ],
+      "labels": [
+        "Uzun ip",
+        "Kısa ip"
+      ],
+      "wrong": [
+        6,
+        8,
+        9,
+        29,
+        11
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "6704df8da305ef7662d83af9fd7415e7a59ef6483555c8ff494864cc59461828",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s007",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 7,
+    "tur": "Parça-bütün ve küp ilişkileri",
+    "zorluk": "ileri",
+    "gorsel": "img/s007.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s007-a",
+        "harf": "A",
+        "gorsel": "img/s007-a.svg",
+        "sesli_metin": "6",
+        "koordinatlar": null,
+        "model": "6"
+      },
+      {
+        "id": "sinav001-s007-b",
+        "harf": "B",
+        "gorsel": "img/s007-b.svg",
+        "sesli_metin": "5",
+        "koordinatlar": null,
+        "model": "5"
+      },
+      {
+        "id": "sinav001-s007-c",
+        "harf": "C",
+        "gorsel": "img/s007-c.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      },
+      {
+        "id": "sinav001-s007-d",
+        "harf": "D",
+        "gorsel": "img/s007-d.svg",
+        "sesli_metin": "8",
+        "koordinatlar": null,
+        "model": "8"
+      },
+      {
+        "id": "sinav001-s007-e",
+        "harf": "E",
+        "gorsel": "img/s007-e.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      },
+      {
+        "id": "sinav001-s007-f",
+        "harf": "F",
+        "gorsel": "img/s007-f.svg",
+        "sesli_metin": "10",
+        "koordinatlar": null,
+        "model": "10"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Plandaki sayı o yerde üst üste duran küpleri gösterir. Üstteki her küpün altında boşluk yok. Toplam kaç küp var?",
+    "sesli_yonerge": "Plandaki sayı o yerde üst üste duran küpleri gösterir. Üstteki her küpün altında boşluk yok. Toplam kaç küp var? Üstten plan. Sıra 1, 2, 0, 1. Sıra 2, 1, 3, 0. Sıra 3, 0, 1, 1.",
+    "aciklama": "Plandaki her sayıyı ayrı bir küp yığını olarak düşün. Bir yığının tepesini gördüğünde onun altındaki küpleri de say. Sonra satırların toplamlarını birleştir.",
+    "ikinci_ipucu": "Ortadaki üç sayısı tek kutuya yazılmış olsa da o yerde üç küp var. Sıfır yazan yerleri saymadan geç.",
+    "cozum": "Satırlar sırasıyla 3, 4 ve 2 küp içerir. Toplam 9 küp vardır.",
+    "genel_taktik": "Üstten plandaki yükseklikleri toplarken boş yerleri atla.",
+    "mantik_kurali": {
+      "aile": "butun",
+      "aciklama": "Her kolonun bütün katları 3B koordinat modelinde sayılır."
+    },
+    "uretim_parametreleri": {
+      "op": "cube_total",
+      "heights": [
+        2,
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "wrong": [
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "f452f001cbe20fdb7439948d61af08954287b72805d5574e8708404a18efb2d9",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s008",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 8,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s008.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s008-a",
+        "harf": "A",
+        "gorsel": "img/s008-a.svg",
+        "sesli_metin": "üçgen, kare, hilal, baklava, daire, altıgen",
+        "koordinatlar": null,
+        "model": "TSLDCH"
+      },
+      {
+        "id": "sinav001-s008-b",
+        "harf": "B",
+        "gorsel": "img/s008-b.svg",
+        "sesli_metin": "kare, hilal, baklava, daire, üçgen, altıgen",
+        "koordinatlar": null,
+        "model": "SLDCTH"
+      },
+      {
+        "id": "sinav001-s008-c",
+        "harf": "C",
+        "gorsel": "img/s008-c.svg",
+        "sesli_metin": "kare, altıgen, baklava, hilal, üçgen, daire",
+        "koordinatlar": null,
+        "model": "SHDLTC"
+      },
+      {
+        "id": "sinav001-s008-d",
+        "harf": "D",
+        "gorsel": "img/s008-d.svg",
+        "sesli_metin": "üçgen, altıgen, kare, hilal, baklava, daire",
+        "koordinatlar": null,
+        "model": "THSLDC"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "İlk iki örnekteki yer değiştirmeyi son şeride uygula.",
+    "sesli_yonerge": "İlk iki örnekteki yer değiştirmeyi son şeride uygula. Görsel satır 1. Önce. üçgen, daire, kare, altıgen, halka, baklava. Sonra. daire, üçgen, altıgen, kare, baklava, halka. Görsel satır 2. Önce. yıldız, baklava, artı, altıgen, beşgen, kare. Sonra. baklava, yıldız, altıgen, artı, kare, beşgen. Görsel satır 3. Önce. altıgen, kare, hilal, baklava, daire, üçgen.",
+    "aciklama": "Şeritleri ikişer komşu şekil halinde karşılaştır. En soldaki iki şekli tanıdıktan sonra yerlerinin nasıl değiştiğini ikinci grubun ve son grubun üzerinde de sınamayı dene.",
+    "ikinci_ipucu": "İlk örnekte üçgen ile daire birbirine komşu. Sonuçta birbirlerinden uzaklaşıyorlar mı, yoksa yakın kalıp sırayı mı değiştiriyorlar?",
+    "cozum": "Her komşu ikili kendi içinde yer değiştirir. Alt sıra kare, altıgen, baklava, hilal, üçgen, daire olur.",
+    "genel_taktik": "Yer değiştiren birimlerin tek tek mi, grup halinde mi hareket ettiğini izle.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "(1,2), (3,4), (5,6) çiftleri kendi içinde ters çevrilir."
+    },
+    "uretim_parametreleri": {
+      "op": "pairs",
+      "examples": [
+        "TCSHED",
+        "ADXHPS"
+      ],
+      "target": "HSLDCT"
+    },
+    "gosterilen_model": [
+      [
+        "TCSHED",
+        "CTHSDE"
+      ],
+      [
+        "ADXHPS",
+        "DAHXSP"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "d18358fc9298daf7c56378d9b046718ab2502b442564ca83faa7b13816a56183",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s009",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 9,
+    "tur": "Görsel matrisler",
+    "zorluk": "orta",
+    "gorsel": "img/s009.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s009-a",
+        "harf": "A",
+        "gorsel": "img/s009-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "100010"
+      },
+      {
+        "id": "sinav001-s009-b",
+        "harf": "B",
+        "gorsel": "img/s009-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "100111"
+      },
+      {
+        "id": "sinav001-s009-c",
+        "harf": "C",
+        "gorsel": "img/s009-c.svg",
+        "sesli_metin": "İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "000101"
+      },
+      {
+        "id": "sinav001-s009-d",
+        "harf": "D",
+        "gorsel": "img/s009-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "110010"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Örnek satırlara bak. Alttaki sonuç kartına hangi kareler işaretlenir?",
+    "sesli_yonerge": "Örnek satırlara bak. Alttaki sonuç kartına hangi kareler işaretlenir? Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Görsel satır 2. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 2. Görsel satır 3. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2.",
+    "aciklama": "Aynı hücreyi iki kartta da gözünle bul. Bazen tek girişteki işaret yeterli olmayabilir. Örnek sonuçlarda kalan karelerin iki girişte birden işaretli olup olmadığına bak.",
+    "ikinci_ipucu": "İkinci örneğin üst sol karesini ve hemen yanındaki kareyi karşılaştır. Bu iki konumda girişlerin kaçında işaret var?",
+    "cozum": "Yalnızca iki kartta birden işaret olan hücreler kalır. Alt satırın sol üstü ve alt ortası işaretlidir.",
+    "genel_taktik": "İşaretleri aynı konumda karşılaştır ve ortak olanları tut.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Yalnız iki girişte de işaret olan hücreler korunur."
+    },
+    "uretim_parametreleri": {
+      "op": "both",
+      "examples": [
+        [
+          "110101",
+          "011101"
+        ],
+        [
+          "101010",
+          "110011"
+        ]
+      ],
+      "target": [
+        "100111",
+        "110010"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "110101",
+        "011101",
+        "010101"
+      ],
+      [
+        "101010",
+        "110011",
+        "100010"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "86f9c0586ce837db48ccd0d19613255d6bfec61ca35ed551bb8503d3961cc04b",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s010",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 10,
+    "tur": "Mantıksal çıkarım ve sınıflandırma",
+    "zorluk": "ileri",
+    "gorsel": "img/s010.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s010-a",
+        "harf": "A",
+        "gorsel": "img/s010-a.svg",
+        "sesli_metin": "daire, üçgen, kare, altıgen",
+        "koordinatlar": null,
+        "model": "CTSH"
+      },
+      {
+        "id": "sinav001-s010-b",
+        "harf": "B",
+        "gorsel": "img/s010-b.svg",
+        "sesli_metin": "daire, kare, üçgen, altıgen",
+        "koordinatlar": null,
+        "model": "CSTH"
+      },
+      {
+        "id": "sinav001-s010-c",
+        "harf": "C",
+        "gorsel": "img/s010-c.svg",
+        "sesli_metin": "daire, altıgen, kare, üçgen",
+        "koordinatlar": null,
+        "model": "CHST"
+      },
+      {
+        "id": "sinav001-s010-d",
+        "harf": "D",
+        "gorsel": "img/s010-d.svg",
+        "sesli_metin": "üçgen, altıgen, daire, kare",
+        "koordinatlar": null,
+        "model": "THCS"
+      },
+      {
+        "id": "sinav001-s010-e",
+        "harf": "E",
+        "gorsel": "img/s010-e.svg",
+        "sesli_metin": "üçgen, kare, daire, altıgen",
+        "koordinatlar": null,
+        "model": "TSCH"
+      },
+      {
+        "id": "sinav001-s010-f",
+        "harf": "F",
+        "gorsel": "img/s010-f.svg",
+        "sesli_metin": "üçgen, daire, kare, altıgen",
+        "koordinatlar": null,
+        "model": "TCSH"
+      }
+    ],
+    "dogru": "F",
+    "orijinal_yonerge": "Dört kartı soldan sağa diz. Altıgen dördüncü, kare dairenin hemen sağında, üçgen daireden önce. Doğru sıra hangisi?",
+    "sesli_yonerge": "Dört kartı soldan sağa diz. Altıgen dördüncü, kare dairenin hemen sağında, üçgen daireden önce. Doğru sıra hangisi? Kullanılan kartlar. üçgen, kare, daire, altıgen.",
+    "aciklama": "Altıgenin yerini önce ayır. Daire ile kare hemen yan yana durmak zorunda olduğu için onları birlikte taşınan iki kart gibi düşün. Üçgen için kalan yeri denetle.",
+    "ikinci_ipucu": "Daireyi en sola koymayı denersen üçgen için dairenin önünde yer kalıyor mu?",
+    "cozum": "Daire ve kare, ikinci ve üçüncü sıraya yerleşir. Üçgen başta, altıgen sonda olur. Sıra üçgen, daire, kare, altıgendir.",
+    "genel_taktik": "Yeri sabit kartı ve ayrılmayan komşu ikiliyi önce yerleştir.",
+    "mantik_kurali": {
+      "aile": "mantik",
+      "aciklama": "Dört kartta konum, komşuluk ve önce gelme koşullarını birlikte sağlayan sıra."
+    },
+    "uretim_parametreleri": {
+      "symbols": "TSCH",
+      "clues": [
+        [
+          "H",
+          "at",
+          4
+        ],
+        [
+          "S",
+          "right",
+          "C"
+        ],
+        [
+          "T",
+          "before",
+          "C"
+        ]
+      ],
+      "wrong": [
+        "CTSH",
+        "TCSH",
+        "THCS",
+        "CSTH",
+        "TSCH",
+        "CHST"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "615a5e19760103bfc18f2c1f62aec90c02c407d86f2c39be03c9b7ffd2ac1b6f",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s011",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 11,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s011.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s011-a",
+        "harf": "A",
+        "gorsel": "img/s011-a.svg",
+        "sesli_metin": "beşgen, kare, hilal, baklava",
+        "koordinatlar": null,
+        "model": "PSLD"
+      },
+      {
+        "id": "sinav001-s011-b",
+        "harf": "B",
+        "gorsel": "img/s011-b.svg",
+        "sesli_metin": "beşgen, hilal, baklava, kare",
+        "koordinatlar": null,
+        "model": "PLDS"
+      },
+      {
+        "id": "sinav001-s011-c",
+        "harf": "C",
+        "gorsel": "img/s011-c.svg",
+        "sesli_metin": "hilal, baklava, beşgen, kare",
+        "koordinatlar": null,
+        "model": "LDPS"
+      },
+      {
+        "id": "sinav001-s011-d",
+        "harf": "D",
+        "gorsel": "img/s011-d.svg",
+        "sesli_metin": "beşgen, baklava, hilal, kare",
+        "koordinatlar": null,
+        "model": "PDLS"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Önce ve sonra kartlarını karşılaştır. Aynı hareketi alttaki şeride uygula.",
+    "sesli_yonerge": "Önce ve sonra kartlarını karşılaştır. Aynı hareketi alttaki şeride uygula. Görsel satır 1. Önce. yıldız, daire, kare, altıgen. Sonra. daire, kare, altıgen, yıldız. Görsel satır 2. Önce. baklava, artı, üçgen, halka. Sonra. artı, üçgen, halka, baklava. Görsel satır 3. Önce. kare, hilal, baklava, beşgen.",
+    "aciklama": "Üst sıradaki ilk şekli takip et, sonra onun arkasındaki üç şekli birlikte oku. İkinci şeritte bu üçlü kendi sırasını koruyor mu, yoksa ters mi dönüyor?",
+    "ikinci_ipucu": "İlk şeridin yıldızını son kutulara kadar gözünle takip et. Sonra ilk kutuya hangi komşusunun geldiğini kontrol et.",
+    "cozum": "En soldaki şekil sona taşınır. Kare sondadır ve diğerleri hilal, baklava, beşgen sırasını korur.",
+    "genel_taktik": "Yer değiştiren tek öğeyi diğerlerinden ayır.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "Döngüsel olarak sola bir konum kaydır."
+    },
+    "uretim_parametreleri": {
+      "op": "left",
+      "examples": [
+        "ACSH",
+        "DXTE"
+      ],
+      "target": "SLDP"
+    },
+    "gosterilen_model": [
+      [
+        "ACSH",
+        "CSHA"
+      ],
+      [
+        "DXTE",
+        "XTED"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "cef1593dbcde74d4c528e8e1b34c0b1021590ec845fe73abb6618ad8120c3705",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s012",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 12,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "orta",
+    "gorsel": "img/s012.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s012-a",
+        "harf": "A",
+        "gorsel": "img/s012-a.svg",
+        "sesli_metin": "14",
+        "koordinatlar": null,
+        "model": "14"
+      },
+      {
+        "id": "sinav001-s012-b",
+        "harf": "B",
+        "gorsel": "img/s012-b.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      },
+      {
+        "id": "sinav001-s012-c",
+        "harf": "C",
+        "gorsel": "img/s012-c.svg",
+        "sesli_metin": "10",
+        "koordinatlar": null,
+        "model": "10"
+      },
+      {
+        "id": "sinav001-s012-d",
+        "harf": "D",
+        "gorsel": "img/s012-d.svg",
+        "sesli_metin": "11",
+        "koordinatlar": null,
+        "model": "11"
+      },
+      {
+        "id": "sinav001-s012-e",
+        "harf": "E",
+        "gorsel": "img/s012-e.svg",
+        "sesli_metin": "13",
+        "koordinatlar": null,
+        "model": "13"
+      },
+      {
+        "id": "sinav001-s012-f",
+        "harf": "F",
+        "gorsel": "img/s012-f.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Artışlar her adımda bir büyüyor. Şeritteki boş kutuya hangi sayı gelir?",
+    "sesli_yonerge": "Artışlar her adımda bir büyüyor. Şeritte iki, dört, yedi, boş kutu, on altı ve yirmi iki var. Boş kutuya hangi sayı gelir?",
+    "aciklama": "Önce iki ile dört arasına kaç eklenmiş, onu bul. Ardından eklenen miktarların kendisini bir sıra olarak düşün. Boş yerin iki yanını da aynı kuralla kontrol et.",
+    "ikinci_ipucu": "Dört ile yedi arasında eklenen miktarı söyle. Bir sonraki adımda bu miktar büyüyünce yediden ne kadar ilerlersin?",
+    "cozum": "Artışlar 2, 3, 4, 5, 6. Yediden dört ilerleyince 11 olur, bir sonraki artış 16’ya ulaşır.",
+    "genel_taktik": "Bir sonucun hem öncesine hem sonrasına uyduğunu sınamayı öğren.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "Ardışık artışların artışı her adımda birdir."
+    },
+    "uretim_parametreleri": {
+      "op": "ramp",
+      "start": 2,
+      "step": 2,
+      "length": 6,
+      "missing": 3,
+      "wrong": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "count": 6
+    },
+    "gosterilen_model": [
+      2,
+      4,
+      7,
+      "?",
+      16,
+      22
+    ],
+    "seed": 602026,
+    "fingerprint": "ecc0be973976de2e1b5e1163b59d56144fcde684046dd86e6051f8a062f44d21",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s013",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 13,
+    "tur": "Dikkat ve görsel algı",
+    "zorluk": "baslangic",
+    "gorsel": "img/s013.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s013-a",
+        "harf": "A",
+        "gorsel": "img/s013-a.svg",
+        "sesli_metin": "artı, halka, kare, altıgen, baklava",
+        "koordinatlar": null,
+        "model": "XESHD"
+      },
+      {
+        "id": "sinav001-s013-b",
+        "harf": "B",
+        "gorsel": "img/s013-b.svg",
+        "sesli_metin": "daire, kare, artı, altıgen, halka",
+        "koordinatlar": null,
+        "model": "CSXHE"
+      },
+      {
+        "id": "sinav001-s013-c",
+        "harf": "C",
+        "gorsel": "img/s013-c.svg",
+        "sesli_metin": "daire, üçgen, kare, halka, altıgen",
+        "koordinatlar": null,
+        "model": "CTSEH"
+      },
+      {
+        "id": "sinav001-s013-d",
+        "harf": "D",
+        "gorsel": "img/s013-d.svg",
+        "sesli_metin": "daire, altıgen, kare, halka, üçgen",
+        "koordinatlar": null,
+        "model": "CHSET"
+      },
+      {
+        "id": "sinav001-s013-e",
+        "harf": "E",
+        "gorsel": "img/s013-e.svg",
+        "sesli_metin": "üçgen, kare, altıgen, halka, baklava",
+        "koordinatlar": null,
+        "model": "TSHED"
+      },
+      {
+        "id": "sinav001-s013-f",
+        "harf": "F",
+        "gorsel": "img/s013-f.svg",
+        "sesli_metin": "altıgen, kare, artı, halka, daire",
+        "koordinatlar": null,
+        "model": "HSXEC"
+      }
+    ],
+    "dogru": "E",
+    "orijinal_yonerge": "Örnekteki üç şekli kesintisiz ve aynı sırada içeren şerit hangisi?",
+    "sesli_yonerge": "Örnekteki üç şekli kesintisiz ve aynı sırada içeren şerit hangisi? Bakılacak parça. kare, altıgen, halka.",
+    "aciklama": "Üçlü parçanın ilk karesini arayarak başla. İlk şekli bir şeritte görünce hemen sağındaki iki şekli arada bir boşluk veya başka şekil olmadan karşılaştır.",
+    "ikinci_ipucu": "Bir şeritte kare ile altıgen yan yana olabilir. Sonra gelen şeklin örnekteki halka olup olmadığına bak.",
+    "cozum": "Kare, altıgen, halka yan yana ve bu sırayla yalnız üçgenle başlayıp baklavayla biten şeritte bulunur.",
+    "genel_taktik": "Bir parçayı ararken sırayı ve komşuluğu birlikte kontrol et.",
+    "mantik_kurali": {
+      "aile": "dikkat",
+      "aciklama": "Üç öğe, seçenek içinde ardışık bir alt dizi olmalı."
+    },
+    "uretim_parametreleri": {
+      "op": "motif",
+      "goal": "SHE",
+      "options": [
+        "HSXEC",
+        "TSHED",
+        "CTSEH",
+        "CHSET",
+        "XESHD",
+        "CSXHE"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "085528b9efd1f77cc58e3fdb9ba4846763648e746656129d041e0d312ea81b57",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s014",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 14,
+    "tur": "Zihinsel döndürme ve simetri",
+    "zorluk": "orta",
+    "gorsel": "img/s014.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s014-a",
+        "harf": "A",
+        "gorsel": "img/s014-a.svg",
+        "sesli_metin": "Üçgen, sıra 1 sütun 1. Halka, sıra 2 sütun 3. Altıgen, sıra 3 sütun 4. Kare, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "T00000E0000H0S00"
+      },
+      {
+        "id": "sinav001-s014-b",
+        "harf": "B",
+        "gorsel": "img/s014-b.svg",
+        "sesli_metin": "Kare, sıra 1 sütun 2. Altıgen, sıra 2 sütun 4. Halka, sıra 3 sütun 3. Üçgen, sıra 4 sütun 1",
+        "koordinatlar": null,
+        "model": "0S00000H00E0T000"
+      },
+      {
+        "id": "sinav001-s014-c",
+        "harf": "C",
+        "gorsel": "img/s014-c.svg",
+        "sesli_metin": "Üçgen, sıra 1 sütun 4. Halka, sıra 2 sütun 2. Altıgen, sıra 3 sütun 1. Kare, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "000T0E00H00000S0"
+      },
+      {
+        "id": "sinav001-s014-d",
+        "harf": "D",
+        "gorsel": "img/s014-d.svg",
+        "sesli_metin": "Üçgen, sıra 1 sütun 1. Kare, sıra 2 sütun 4. Halka, sıra 3 sütun 2. Altıgen, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "T000000S0E0000H0"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Kartı ortasındaki dikey çizgiden aynala. Her şeklin yeni yeri hangisinde doğru?",
+    "sesli_yonerge": "Kartı ortasındaki dikey çizgiden aynala. Her şeklin yeni yeri hangisinde doğru? Başlangıç. Üçgen, sıra 1 sütun 4. Halka, sıra 2 sütun 2. Altıgen, sıra 3 sütun 1. Kare, sıra 4 sütun 3.",
+    "aciklama": "Dikey ayna soldaki yerleri sağa, sağdaki yerleri sola taşır. Şekillerin kaçıncı sırada olduğunu aklında tut. Her yeni yerin çizgiye uzaklığını eski yeriyle karşılaştır.",
+    "ikinci_ipucu": "Halka soldan ikinci sütunda. Aynaya uzaklığı değişmeden diğer taraftaki sütunu bulmaya çalış.",
+    "cozum": "Sağ üstteki üçgen sol üste, halka ikinci sırada sağdan ikinciye, altıgen sağ kenara, kare altta soldan ikinciye geçer.",
+    "genel_taktik": "Aynalama sırasında satırı koru ve uzaklığı say.",
+    "mantik_kurali": {
+      "aile": "donusum",
+      "aciklama": "Dikey eksene göre sütun konumu yansıtılır, simetrik simgeler korunur."
+    },
+    "uretim_parametreleri": {
+      "op": "vertical",
+      "size": 4,
+      "tile": "000T0E00H00000S0"
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "ecee307f0f5a4c571cc77a8ea12220addd21a221587c1335c82ca570c79331be",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s015",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 15,
+    "tur": "Sayısal akıl yürütme",
+    "zorluk": "baslangic",
+    "gorsel": "img/s015.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s015-a",
+        "harf": "A",
+        "gorsel": "img/s015-a.svg",
+        "sesli_metin": "15",
+        "koordinatlar": null,
+        "model": "15"
+      },
+      {
+        "id": "sinav001-s015-b",
+        "harf": "B",
+        "gorsel": "img/s015-b.svg",
+        "sesli_metin": "18",
+        "koordinatlar": null,
+        "model": "18"
+      },
+      {
+        "id": "sinav001-s015-c",
+        "harf": "C",
+        "gorsel": "img/s015-c.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      },
+      {
+        "id": "sinav001-s015-d",
+        "harf": "D",
+        "gorsel": "img/s015-d.svg",
+        "sesli_metin": "21",
+        "koordinatlar": null,
+        "model": "21"
+      },
+      {
+        "id": "sinav001-s015-e",
+        "harf": "E",
+        "gorsel": "img/s015-e.svg",
+        "sesli_metin": "16",
+        "koordinatlar": null,
+        "model": "16"
+      },
+      {
+        "id": "sinav001-s015-f",
+        "harf": "F",
+        "gorsel": "img/s015-f.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "6 kutunun her birinde 3 jeton var. Bütün kutularda toplam kaç jeton var?",
+    "sesli_yonerge": "6 kutunun her birinde 3 jeton var. Bütün kutularda toplam kaç jeton var?",
+    "aciklama": "Bir kutudaki üç jetonu bir grup say. Altı kutu için aynı grubu altı kez düşün. Kutularla jetonları karıştırmamak için her grubun sonunda bir kutuyu ayır.",
+    "ikinci_ipucu": "Üçer saymaya başla. Kaç kutu saydığını elinde işaretleyerek bir kutuyu iki defa saymaktan kaçın.",
+    "cozum": "Üçü altı kez toplarsan 18 jeton eder.",
+    "genel_taktik": "Eş grupları tekrar toplamak toplamı buldurur.",
+    "mantik_kurali": {
+      "aile": "sayi",
+      "aciklama": "Altı küme, her kümede üç ayrı jeton."
+    },
+    "uretim_parametreleri": {
+      "op": "groups",
+      "numbers": [
+        6,
+        3
+      ],
+      "labels": [
+        "Kutu",
+        "Kutuda jeton"
+      ],
+      "wrong": [
+        9,
+        12,
+        15,
+        16,
+        21
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "4c7d76e7cdf0c033e0881f7182211e6f0143dd1725ba98a342960c0eed55d417",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s016",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 16,
+    "tur": "Görsel matrisler",
+    "zorluk": "ileri",
+    "gorsel": "img/s016.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s016-a",
+        "harf": "A",
+        "gorsel": "img/s016-a.svg",
+        "sesli_metin": "İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "000110"
+      },
+      {
+        "id": "sinav001-s016-b",
+        "harf": "B",
+        "gorsel": "img/s016-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3",
+        "koordinatlar": null,
+        "model": "101000"
+      },
+      {
+        "id": "sinav001-s016-c",
+        "harf": "C",
+        "gorsel": "img/s016-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "111001"
+      },
+      {
+        "id": "sinav001-s016-d",
+        "harf": "D",
+        "gorsel": "img/s016-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "010111"
+      },
+      {
+        "id": "sinav001-s016-e",
+        "harf": "E",
+        "gorsel": "img/s016-e.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "101110"
+      },
+      {
+        "id": "sinav001-s016-f",
+        "harf": "F",
+        "gorsel": "img/s016-f.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "101111"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Her satırda iki kart, bir sonuç üretir. Altta hangi sonuç oluşur?",
+    "sesli_yonerge": "Her satırda iki kart, bir sonuç üretir. Altta hangi sonuç oluşur? Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. Görsel satır 2. Sol. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. Görsel satır 3. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3.",
+    "aciklama": "Kartları hücre hücre incele ve üç durum seç. İki kartta birden işaret varsa, yalnız birinde varsa ve ikisi de boşsa sonuçta ne olduğunu örneklerden çıkar.",
+    "ikinci_ipucu": "İlk örnekte üst orta hücre iki kartta da dolu. Üst sol hücrede yalnız tek işaret var. Sonuçta ikisi aynı mı?",
+    "cozum": "Yalnız bir kartta işaret bulunan hücreler kalır. Alt sonuçta üç üst hücre ve alt sağ hücre işaretlenir.",
+    "genel_taktik": "Önce sınanabilir birkaç durum oluştur, sonra kuralı bütün hücrelere uygula.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Tam olarak bir giriş hücresi işaretliyse sonuç işaretlenir."
+    },
+    "uretim_parametreleri": {
+      "op": "one",
+      "examples": [
+        [
+          "110010",
+          "011110"
+        ],
+        [
+          "001101",
+          "101011"
+        ]
+      ],
+      "target": [
+        "101110",
+        "010111"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": [
+      [
+        "110010",
+        "011110",
+        "101100"
+      ],
+      [
+        "001101",
+        "101011",
+        "100110"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "a32cdd8791796d3422b63a9269cc3733f183cdbeb49e19a1359102987f386204",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s017",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 17,
+    "tur": "Mantıksal çıkarım ve sınıflandırma",
+    "zorluk": "orta",
+    "gorsel": "img/s017.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s017-a",
+        "harf": "A",
+        "gorsel": "img/s017-a.svg",
+        "sesli_metin": "artı",
+        "koordinatlar": null,
+        "model": "X"
+      },
+      {
+        "id": "sinav001-s017-b",
+        "harf": "B",
+        "gorsel": "img/s017-b.svg",
+        "sesli_metin": "halka",
+        "koordinatlar": null,
+        "model": "E"
+      },
+      {
+        "id": "sinav001-s017-c",
+        "harf": "C",
+        "gorsel": "img/s017-c.svg",
+        "sesli_metin": "yıldız",
+        "koordinatlar": null,
+        "model": "A"
+      },
+      {
+        "id": "sinav001-s017-d",
+        "harf": "D",
+        "gorsel": "img/s017-d.svg",
+        "sesli_metin": "baklava",
+        "koordinatlar": null,
+        "model": "D"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Kartlar dört yere dizilecek. Yıldız birinci, baklava hemen sağında. Artı halkadan önce. Üçüncü yere ne gelir?",
+    "sesli_yonerge": "Kartlar dört yere dizilecek. Yıldız birinci, baklava hemen sağında. Artı halkadan önce. Üçüncü yere ne gelir? Kullanılan kartlar. yıldız, baklava, halka, artı.",
+    "aciklama": "Soldaki ilk iki yeri verilen bilgiyle doldur. Şimdi yalnız son iki yer boş. Artı ile halkanın hangisinin boş yerlerden önce geleceğini son cümleden çıkar.",
+    "ikinci_ipucu": "Birinci ve ikinci yer doluyken halkayı üçüncüye koymayı dene. Artı ondan önce gelebiliyor mu?",
+    "cozum": "Yıldız birinci, baklava ikinci. Kalan ikilide artı halkadan önce olduğu için üçüncü yere artı gelir.",
+    "genel_taktik": "Önce kesin yerleri yazıp boş yerleri say.",
+    "mantik_kurali": {
+      "aile": "mantik",
+      "aciklama": "Yerler ve önce gelme kısıtları altında üçüncü öğeyi ara."
+    },
+    "uretim_parametreleri": {
+      "symbols": "ADEX",
+      "clues": [
+        [
+          "A",
+          "at",
+          1
+        ],
+        [
+          "D",
+          "right",
+          "A"
+        ],
+        [
+          "X",
+          "before",
+          "E"
+        ]
+      ],
+      "position": 3,
+      "wrong": [
+        "A",
+        "D",
+        "E"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "d5290d634d3b7e0a100c4a97d0e99c5e60104dae608611911948a0e397ebaf7f",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s018",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 18,
+    "tur": "Kâğıt katlama",
+    "zorluk": "ileri",
+    "gorsel": "img/s018.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s018-a",
+        "harf": "A",
+        "gorsel": "img/s018-a.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "1000000001000000"
+      },
+      {
+        "id": "sinav001-s018-b",
+        "harf": "B",
+        "gorsel": "img/s018-b.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 1 sütun 2. Delik, sıra 3 sütun 1. Delik, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "1100000011000000"
+      },
+      {
+        "id": "sinav001-s018-c",
+        "harf": "C",
+        "gorsel": "img/s018-c.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 2. Delik, sıra 1 sütun 3. Delik, sıra 3 sütun 1. Delik, sıra 3 sütun 4",
+        "koordinatlar": null,
+        "model": "0110000010010000"
+      },
+      {
+        "id": "sinav001-s018-d",
+        "harf": "D",
+        "gorsel": "img/s018-d.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 1 sütun 4. Delik, sıra 3 sütun 1. Delik, sıra 3 sütun 4",
+        "koordinatlar": null,
+        "model": "1001000010010000"
+      },
+      {
+        "id": "sinav001-s018-e",
+        "harf": "E",
+        "gorsel": "img/s018-e.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 1 sütun 4. Delik, sıra 3 sütun 1. Delik, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "1001000011000000"
+      },
+      {
+        "id": "sinav001-s018-f",
+        "harf": "F",
+        "gorsel": "img/s018-f.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 1 sütun 4. Delik, sıra 3 sütun 2. Delik, sıra 3 sütun 3",
+        "koordinatlar": null,
+        "model": "1001000001100000"
+      }
+    ],
+    "dogru": "F",
+    "orijinal_yonerge": "Sağ yarı sola katlandı. Katlı kâğıt iki yerden delindi. Açınca delikler nerede görünür?",
+    "sesli_yonerge": "Dört çarpı dört bir kâğıt. Sağ yarı sola katlandı. Katlı kâğıtta birinci sıranın birinci hücresinde ve üçüncü sıranın ikinci hücresinde birer delik var. Açınca delikler nerede görünür?",
+    "aciklama": "Sol yarıda görünen delikleri ilk izler olarak düşün. Her deliğin çizgiye uzaklığını, kâğıt açılınca sağ yarıda aynı uzaklıkta bir iz bulacak şekilde ayrı ayrı takip et.",
+    "ikinci_ipucu": "İki delikten biri kat çizgisine daha yakın. Açılmış kâğıtta karşı taraftaki iki yansımadan hangisi de çizgiye yakın olmalı?",
+    "cozum": "Üst delik en dış sütunlarda, üçüncü sıradaki delik orta sütunlarda çift olarak görünür.",
+    "genel_taktik": "Her deliği kendi satırında kat çizgisine göre yansıt.",
+    "mantik_kurali": {
+      "aile": "katlama",
+      "aciklama": "Sağ yarı dikey eksene göre sol yarının üstüne gelir."
+    },
+    "uretim_parametreleri": {
+      "size": 4,
+      "axes": [
+        "x"
+      ],
+      "holes": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "wrong": [
+        "1100000011000000",
+        "0110000010010000",
+        "1001000010010000",
+        "1000000001000000",
+        "1001000011000000"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "8494784bc0b2b969eef1a8a9228a8765a069d6bafa2d9a37c1fdef216fbb9acc",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s019",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 19,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s019.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s019-a",
+        "harf": "A",
+        "gorsel": "img/s019-a.svg",
+        "sesli_metin": "üçgen, beşgen, kare",
+        "koordinatlar": null,
+        "model": "TPS"
+      },
+      {
+        "id": "sinav001-s019-b",
+        "harf": "B",
+        "gorsel": "img/s019-b.svg",
+        "sesli_metin": "baklava, artı, üçgen",
+        "koordinatlar": null,
+        "model": "DXT"
+      },
+      {
+        "id": "sinav001-s019-c",
+        "harf": "C",
+        "gorsel": "img/s019-c.svg",
+        "sesli_metin": "beşgen, artı, üçgen",
+        "koordinatlar": null,
+        "model": "PXT"
+      },
+      {
+        "id": "sinav001-s019-d",
+        "harf": "D",
+        "gorsel": "img/s019-d.svg",
+        "sesli_metin": "kare, beşgen, üçgen",
+        "koordinatlar": null,
+        "model": "SPT"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Şeritlerde bazı şekiller seçilmiş. Son satırda kalan şekilleri bul.",
+    "sesli_yonerge": "Şeritlerde bazı şekiller seçilmiş. Son satırda kalan şekilleri bul. Görsel satır 1. Önce. üçgen, baklava, artı, yıldız, daire. Sonra. üçgen, artı, daire. Görsel satır 2. Önce. halka, yıldız, kare, hilal, altıgen. Sonra. halka, kare, altıgen. Görsel satır 3. Önce. kare, baklava, beşgen, artı, üçgen.",
+    "aciklama": "İlk şeritte sağa alınan şekilleri yer numaralarıyla bul. Silinenlerle kalanlar sıra boyunca nasıl ilerliyor? Aynı adımları son şeritte baştan başlamadan dene.",
+    "ikinci_ipucu": "İlk örnekte soldaki üçgen kalıyor. Hemen yanındaki baklava kaldı mı, yoksa bir sonraki şekle mi geçildi?",
+    "cozum": "Birinci, üçüncü ve beşinci işaret tutulur. Alt şeritte kare, beşgen ve üçgen kalır.",
+    "genel_taktik": "Seçilen yerleri konum numaralarıyla takip et.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "Şeritteki tek numaralı konumları sırayla tut."
+    },
+    "uretim_parametreleri": {
+      "op": "odd",
+      "examples": [
+        "TDXAC",
+        "EASLH"
+      ],
+      "target": "SDPXT",
+      "wrong": [
+        "SDP",
+        "DPT",
+        "DXT",
+        "TPS",
+        "PXT"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "TDXAC",
+        "TXC"
+      ],
+      [
+        "EASLH",
+        "ESH"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "89214cbb98aa287e3e20301f2c0198e9e2a54b61b3baca3165784d81fb701b91",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s020",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 20,
+    "tur": "Yön bulma ve şifre çözme",
+    "zorluk": "baslangic",
+    "gorsel": "img/s020.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s020-a",
+        "harf": "A",
+        "gorsel": "img/s020-a.svg",
+        "sesli_metin": "baklava",
+        "koordinatlar": null,
+        "model": "D"
+      },
+      {
+        "id": "sinav001-s020-b",
+        "harf": "B",
+        "gorsel": "img/s020-b.svg",
+        "sesli_metin": "altıgen",
+        "koordinatlar": null,
+        "model": "H"
+      },
+      {
+        "id": "sinav001-s020-c",
+        "harf": "C",
+        "gorsel": "img/s020-c.svg",
+        "sesli_metin": "üçgen",
+        "koordinatlar": null,
+        "model": "T"
+      },
+      {
+        "id": "sinav001-s020-d",
+        "harf": "D",
+        "gorsel": "img/s020-d.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "B’den başla. Her ok bir kare: yukarı, sağ, sağ, yukarı, sağ. Hangi şekle varırsın?",
+    "sesli_yonerge": "B’den başla. Her ok bir kare: yukarı, sağ, sağ, yukarı, sağ. Hangi şekle varırsın? Başlangıç ve hedefler. Başlangıç sıra 4, sütun 1. Üçgen, sıra 1 sütun 3. Daire, sıra 2 sütun 4. Altıgen, sıra 3 sütun 1. Baklava, sıra 4 sütun 3.",
+    "aciklama": "B işaretini başlangıç kabul et ve ilk oku uygularken komşu kareye ilerle. Bir adım bitince parmağını bulunduğun yerde tut. Yalnız son okun ardından şekle bak.",
+    "ikinci_ipucu": "İki sağ adımı arka arkaya attıktan sonra bir kez yukarı git. Ondan sonra bir ok daha kaldığını unutma.",
+    "cozum": "B’den yukarı, iki sağ, bir yukarı ve bir sağ gidince ikinci sıranın sağ ucundaki daireye ulaşılır.",
+    "genel_taktik": "Başlangıç karesini bir adım olarak sayma.",
+    "mantik_kurali": {
+      "aile": "yon",
+      "aciklama": "Sabit ızgara yönlerinde beş komşu hareketi izle."
+    },
+    "uretim_parametreleri": {
+      "op": "absolute",
+      "start": [
+        3,
+        0
+      ],
+      "commands": "URRUR",
+      "map": "--T----CH-----D-",
+      "wrong": [
+        "T",
+        "H",
+        "D"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "f8c1116e4c17463047da934ec7467d3e00ad795dbd8e1694774a6fa2415f7fde",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s021",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 21,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "baslangic",
+    "gorsel": "img/s021.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s021-a",
+        "harf": "A",
+        "gorsel": "img/s021-a.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      },
+      {
+        "id": "sinav001-s021-b",
+        "harf": "B",
+        "gorsel": "img/s021-b.svg",
+        "sesli_metin": "baklava",
+        "koordinatlar": null,
+        "model": "D"
+      },
+      {
+        "id": "sinav001-s021-c",
+        "harf": "C",
+        "gorsel": "img/s021-c.svg",
+        "sesli_metin": "beşgen",
+        "koordinatlar": null,
+        "model": "P"
+      },
+      {
+        "id": "sinav001-s021-d",
+        "harf": "D",
+        "gorsel": "img/s021-d.svg",
+        "sesli_metin": "hilal",
+        "koordinatlar": null,
+        "model": "L"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "En çok dört şekilden oluşan aynı bölüm tekrar ediyor. Boş kutudaki şekli bul.",
+    "sesli_yonerge": "En çok dört şekilden oluşan aynı bölüm tekrar ediyor. Boş kutudaki şekli bul. beşgen, daire, hilal, daire, boş, daire, hilal, daire, beşgen, daire.",
+    "aciklama": "Daire iki ayrı yerde olduğu için tek başına sana sıranın başını göstermez. Tekrarı bulmak için beşgen ile hilalin birbirine göre nasıl konduğunu birlikte incele.",
+    "ikinci_ipucu": "Sondaki beşgeni bul. Onun solundaki şekilden geriye doğru sayınca boş kutu gibi bir başlangıç görebiliyor musun?",
+    "cozum": "Tekrar beşgen, daire, hilal, dairedir. Boş yer yeni parçanın başı olduğu için beşgen gelir.",
+    "genel_taktik": "Birden çok görülen şekil yerine daha belirgin başlangıç işaretini seç.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "En fazla dört öğeli bir parçanın tekrarı."
+    },
+    "uretim_parametreleri": {
+      "op": "repeat",
+      "cycle": "PCLC",
+      "length": 10,
+      "missing": 4,
+      "wrong": [
+        "C",
+        "L",
+        "D"
+      ]
+    },
+    "gosterilen_model": [
+      "P",
+      "C",
+      "L",
+      "C",
+      "?",
+      "C",
+      "L",
+      "C",
+      "P",
+      "C"
+    ],
+    "seed": 602026,
+    "fingerprint": "ce5a59d2d5ff7a067bc981dda9b7495d4a640c64af83cb286aade9c318f3862f",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s022",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 22,
+    "tur": "Görsel matrisler",
+    "zorluk": "orta",
+    "gorsel": "img/s022.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s022-a",
+        "harf": "A",
+        "gorsel": "img/s022-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3",
+        "koordinatlar": null,
+        "model": "101000"
+      },
+      {
+        "id": "sinav001-s022-b",
+        "harf": "B",
+        "gorsel": "img/s022-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "111001"
+      },
+      {
+        "id": "sinav001-s022-c",
+        "harf": "C",
+        "gorsel": "img/s022-c.svg",
+        "sesli_metin": "İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "000110"
+      },
+      {
+        "id": "sinav001-s022-d",
+        "harf": "D",
+        "gorsel": "img/s022-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "010111"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Sol ve sağ kartın sonuçlarını karşılaştır. Üçüncü satırın sonucu ne olur?",
+    "sesli_yonerge": "Sol ve sağ kartın sonuçlarını karşılaştır. Üçüncü satırın sonucu ne olur? Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 3. Görsel satır 2. Sol. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 2 sütun 2. Görsel satır 3. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3.",
+    "aciklama": "İlk örnekteki sol kartta işaret olan her hücreyi izle. Sağ tarafta aynı yerde bir işaret bulununca sonuçta o işaretin kalıp kalmadığını ikinci örnekte de dene.",
+    "ikinci_ipucu": "Sağ kartın tek başına işaretli olduğu bir konuma bak. Sol kartta işaret yoksa sonuçta ne oluyor?",
+    "cozum": "Yalnız solda var olup sağda olmayan işaretler sonuçta kalır. Altta üst sıranın sol ve sağ kutuları işaretli olur.",
+    "genel_taktik": "Sol ve sağ kartları karıştırmadan sırayla denetle.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Sol karttan sağ kartla örtüşen işaretleri çıkar."
+    },
+    "uretim_parametreleri": {
+      "op": "left",
+      "examples": [
+        [
+          "101101",
+          "011110"
+        ],
+        [
+          "010011",
+          "110101"
+        ]
+      ],
+      "target": [
+        "111001",
+        "010111"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "101101",
+        "011110",
+        "100001"
+      ],
+      [
+        "010011",
+        "110101",
+        "000010"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "b7d4ac2d981b766ecc458209ac459944732d85e2e1c4a14f7f9357ba5817b590",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s023",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 23,
+    "tur": "Zihinsel döndürme ve simetri",
+    "zorluk": "orta",
+    "gorsel": "img/s023.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s023-a",
+        "harf": "A",
+        "gorsel": "img/s023-a.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 3. Daire, sıra 2 sütun 1. Baklava, sıra 3 sütun 4. Halka, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "00X0C000000D0E00"
+      },
+      {
+        "id": "sinav001-s023-b",
+        "harf": "B",
+        "gorsel": "img/s023-b.svg",
+        "sesli_metin": "Halka, sıra 1 sütun 2. Baklava, sıra 2 sütun 4. Daire, sıra 3 sütun 1. Artı, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0E00000DC00000X0"
+      },
+      {
+        "id": "sinav001-s023-c",
+        "harf": "C",
+        "gorsel": "img/s023-c.svg",
+        "sesli_metin": "Daire, sıra 1 sütun 3. Halka, sıra 2 sütun 1. Artı, sıra 3 sütun 4. Baklava, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "00C0E000000X0D00"
+      },
+      {
+        "id": "sinav001-s023-d",
+        "harf": "D",
+        "gorsel": "img/s023-d.svg",
+        "sesli_metin": "Baklava, sıra 1 sütun 3. Artı, sıra 2 sütun 1. Halka, sıra 3 sütun 4. Daire, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "00D0X000000E0C00"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Kartı saat yönünün tersine bir çeyrek tur döndür. Hangi görünüm oluşur?",
+    "sesli_yonerge": "Kartı saat yönünün tersine bir çeyrek tur döndür. Hangi görünüm oluşur? Başlangıç. Daire, sıra 1 sütun 2. Halka, sıra 2 sütun 4. Artı, sıra 3 sütun 1. Baklava, sıra 4 sütun 3.",
+    "aciklama": "Dairenin durduğu üst sırayı bir kenar olarak düşün. Kartı ters yönde çevirince bu kenarın nereye gittiğini izle. Ardından halka ve artı işaretini aynı dönüşle taşı.",
+    "ikinci_ipucu": "Üst sıradan başlarken saat yönünün tersine çeyrek tur sola doğru gider. Daire yeni kenarında hangi uçtan uzakta kalıyor?",
+    "cozum": "Daire üçüncü sıranın soluna, halka üst sıranın ikinci hücresine, artı en alt sıranın üçüncü hücresine, baklava ikinci sıranın sonuna gider.",
+    "genel_taktik": "Dönüş yönünü seçip her şekil için aynı yönde uygula.",
+    "mantik_kurali": {
+      "aile": "donusum",
+      "aciklama": "Kare koordinatlarını merkez çevresinde saat yönünün tersine 90 derece döndür."
+    },
+    "uretim_parametreleri": {
+      "op": "ccw",
+      "size": 4,
+      "tile": "0C00000EX00000D0"
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "b44b0d75c5184ebd5d75133bbd9c9e44ae27ed60c168a88e9f76b78c08cadf8e",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s024",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 24,
+    "tur": "Dikkat ve görsel algı",
+    "zorluk": "baslangic",
+    "gorsel": "img/s024.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s024-a",
+        "harf": "A",
+        "gorsel": "img/s024-a.svg",
+        "sesli_metin": "halka, yıldız, altıgen, baklava",
+        "koordinatlar": null,
+        "model": "EAHD"
+      },
+      {
+        "id": "sinav001-s024-b",
+        "harf": "B",
+        "gorsel": "img/s024-b.svg",
+        "sesli_metin": "daire, halka, yıldız, kare",
+        "koordinatlar": null,
+        "model": "CEAS"
+      },
+      {
+        "id": "sinav001-s024-c",
+        "harf": "C",
+        "gorsel": "img/s024-c.svg",
+        "sesli_metin": "kare, yıldız, halka, daire",
+        "koordinatlar": null,
+        "model": "SAEC"
+      },
+      {
+        "id": "sinav001-s024-d",
+        "harf": "D",
+        "gorsel": "img/s024-d.svg",
+        "sesli_metin": "halka, yıldız, daire, kare",
+        "koordinatlar": null,
+        "model": "EACS"
+      },
+      {
+        "id": "sinav001-s024-e",
+        "harf": "E",
+        "gorsel": "img/s024-e.svg",
+        "sesli_metin": "halka, yıldız, kare, daire",
+        "koordinatlar": null,
+        "model": "EASC"
+      },
+      {
+        "id": "sinav001-s024-f",
+        "harf": "F",
+        "gorsel": "img/s024-f.svg",
+        "sesli_metin": "halka, yıldız, artı, daire",
+        "koordinatlar": null,
+        "model": "EAXC"
+      }
+    ],
+    "dogru": "F",
+    "orijinal_yonerge": "Yalnız bir konumda örnekten farklı olan şeridi seç.",
+    "sesli_yonerge": "Yalnız bir konumda örnekten farklı olan şeridi seç. Bakılacak parça. halka, yıldız, kare, daire.",
+    "aciklama": "Her şeridi örneğin altına hizaladığını düşün. Birinciyle birinciyi, ikinciyle ikinciyi karşılaştır. Bulduğun farkları sayarken şeklin yer değiştirmesinin iki konumu etkileyebileceğini unutma.",
+    "ikinci_ipucu": "İlk iki yer doğruysa son iki konumu ayrı ayrı karşılaştır. Birbirinin yerine geçen iki şekil kaç konumu değiştirir?",
+    "cozum": "Halka, yıldız, artı, daire dizisinde yalnız üçüncü yer değişir. Diğer şeritlerde sıfır, iki veya daha fazla farklı konum var.",
+    "genel_taktik": "Benzer görünüş yerine farklı konum sayısını kullan.",
+    "mantik_kurali": {
+      "aile": "dikkat",
+      "aciklama": "Bire bir hizalamada tam bir farklı hücre."
+    },
+    "uretim_parametreleri": {
+      "op": "different",
+      "goal": "EASC",
+      "options": [
+        "EACS",
+        "EAXC",
+        "EAHD",
+        "SAEC",
+        "EASC",
+        "CEAS"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "eb3ae43748362205d8520e2f3b8c19f4e77fd3be910aad39fdab632a39b6d671",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s025",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 25,
+    "tur": "Sayısal akıl yürütme",
+    "zorluk": "baslangic",
+    "gorsel": "img/s025.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s025-a",
+        "harf": "A",
+        "gorsel": "img/s025-a.svg",
+        "sesli_metin": "16",
+        "koordinatlar": null,
+        "model": "16"
+      },
+      {
+        "id": "sinav001-s025-b",
+        "harf": "B",
+        "gorsel": "img/s025-b.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      },
+      {
+        "id": "sinav001-s025-c",
+        "harf": "C",
+        "gorsel": "img/s025-c.svg",
+        "sesli_metin": "10",
+        "koordinatlar": null,
+        "model": "10"
+      },
+      {
+        "id": "sinav001-s025-d",
+        "harf": "D",
+        "gorsel": "img/s025-d.svg",
+        "sesli_metin": "14",
+        "koordinatlar": null,
+        "model": "14"
+      },
+      {
+        "id": "sinav001-s025-e",
+        "harf": "E",
+        "gorsel": "img/s025-e.svg",
+        "sesli_metin": "24",
+        "koordinatlar": null,
+        "model": "24"
+      },
+      {
+        "id": "sinav001-s025-f",
+        "harf": "F",
+        "gorsel": "img/s025-f.svg",
+        "sesli_metin": "19",
+        "koordinatlar": null,
+        "model": "19"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Bir rafta 12 defter vardı. 7 defter eklendi, sonra 5 defter alındı. Kaç defter kaldı?",
+    "sesli_yonerge": "Bir rafta 12 defter vardı. 7 defter eklendi, sonra 5 defter alındı. Kaç defter kaldı?",
+    "aciklama": "Rafın önce dolduğunu, sonra biraz boşaldığını düşün. Gelen defterler sayıyı büyütür, alınanlar küçültür. Her işlemi kendi sırasında yapıp son raftaki sayıyı bulmaya çalış.",
+    "ikinci_ipucu": "İlk durumdan sonra rafta başlangıçtan daha çok defter olur. İkinci değişimde kullanacağın işlemin yönünü düşün.",
+    "cozum": "12’ye 7 eklenince 19 olur. 19’dan 5 alınca 14 defter kalır.",
+    "genel_taktik": "Her değişiklik için artı mı eksi mi gerekeceğini belirle.",
+    "mantik_kurali": {
+      "aile": "sayi",
+      "aciklama": "Başlangıç artı gelen eksi giden."
+    },
+    "uretim_parametreleri": {
+      "op": "change",
+      "numbers": [
+        12,
+        7,
+        5
+      ],
+      "labels": [
+        "Başta",
+        "Gelen",
+        "Giden"
+      ],
+      "wrong": [
+        10,
+        12,
+        16,
+        19,
+        24
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "d1393cedcb899a0046cf0421673af94608a425c8a1bf443ac06769c596a54fd4",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s026",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 26,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s026.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s026-a",
+        "harf": "A",
+        "gorsel": "img/s026-a.svg",
+        "sesli_metin": "hilal, altıgen, daire, artı, üçgen",
+        "koordinatlar": null,
+        "model": "LHCXT"
+      },
+      {
+        "id": "sinav001-s026-b",
+        "harf": "B",
+        "gorsel": "img/s026-b.svg",
+        "sesli_metin": "üçgen, daire, artı, hilal, altıgen",
+        "koordinatlar": null,
+        "model": "TCXLH"
+      },
+      {
+        "id": "sinav001-s026-c",
+        "harf": "C",
+        "gorsel": "img/s026-c.svg",
+        "sesli_metin": "üçgen, altıgen, hilal, artı, daire",
+        "koordinatlar": null,
+        "model": "THLXC"
+      },
+      {
+        "id": "sinav001-s026-d",
+        "harf": "D",
+        "gorsel": "img/s026-d.svg",
+        "sesli_metin": "hilal, altıgen, artı, daire, üçgen",
+        "koordinatlar": null,
+        "model": "LHXCT"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "İki örnekteki hareketi en alttaki şekil dizisine uygula.",
+    "sesli_yonerge": "İki örnekteki hareketi en alttaki şekil dizisine uygula. Görsel satır 1. Önce. yıldız, kare, altıgen, baklava, artı. Sonra. artı, yıldız, kare, altıgen, baklava. Görsel satır 2. Önce. üçgen, halka, daire, baklava, beşgen. Sonra. beşgen, üçgen, halka, daire, baklava. Görsel satır 3. Önce. altıgen, hilal, artı, daire, üçgen.",
+    "aciklama": "Örnek şeridin en sağındaki şekli takip et ve başta görünmesini kontrol et. Sonra arkasındaki dört şeklin topluca mı kaydığını, yoksa ayrı ayrı mı değiştiğini incele.",
+    "ikinci_ipucu": "Birinci örnekte artı şeridin en sonundan ayrılıyor. Sağ uçta hangi şekil kalıyor ve iki uçta birden değişim var mı?",
+    "cozum": "Son şekil başa geçer, kalanlar aynı sırada sağa kayar. Sonuç üçgen, altıgen, hilal, artı, dairedir.",
+    "genel_taktik": "Bir öğeyi taşıdıktan sonra kalanların iç sırasını koru.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "Döngüsel olarak sağa bir konum kaydır."
+    },
+    "uretim_parametreleri": {
+      "op": "right",
+      "examples": [
+        "ASHDX",
+        "TECDP"
+      ],
+      "target": "HLXCT"
+    },
+    "gosterilen_model": [
+      [
+        "ASHDX",
+        "XASHD"
+      ],
+      [
+        "TECDP",
+        "PTECD"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "48c5e7b57648adafd666b00a11d6a3a3f906d1bf87d0698a389b0809a0ff9a2d",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s027",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 27,
+    "tur": "Parça-bütün ve küp ilişkileri",
+    "zorluk": "ileri",
+    "gorsel": "img/s027.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s027-a",
+        "harf": "A",
+        "gorsel": "img/s027-a.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      },
+      {
+        "id": "sinav001-s027-b",
+        "harf": "B",
+        "gorsel": "img/s027-b.svg",
+        "sesli_metin": "2",
+        "koordinatlar": null,
+        "model": "2"
+      },
+      {
+        "id": "sinav001-s027-c",
+        "harf": "C",
+        "gorsel": "img/s027-c.svg",
+        "sesli_metin": "4",
+        "koordinatlar": null,
+        "model": "4"
+      },
+      {
+        "id": "sinav001-s027-d",
+        "harf": "D",
+        "gorsel": "img/s027-d.svg",
+        "sesli_metin": "6",
+        "koordinatlar": null,
+        "model": "6"
+      },
+      {
+        "id": "sinav001-s027-e",
+        "harf": "E",
+        "gorsel": "img/s027-e.svg",
+        "sesli_metin": "3",
+        "koordinatlar": null,
+        "model": "3"
+      },
+      {
+        "id": "sinav001-s027-f",
+        "harf": "F",
+        "gorsel": "img/s027-f.svg",
+        "sesli_metin": "5",
+        "koordinatlar": null,
+        "model": "5"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Plandaki sayılar yığın boyu. Her üst küpün altında küp var. Yığınların en üst küpleri dışında kaç küp var?",
+    "sesli_yonerge": "Plandaki sayılar yığın boyu. Her üst küpün altında küp var. Yığınların en üst küpleri dışında kaç küp var? Üstten plan. Sıra 1, 0, 3, 0. Sıra 2, 1, 0, 2. Sıra 3, 0, 2, 1.",
+    "aciklama": "Her yığındaki en üst küpü zihninde ayır. Geriye yalnız onun altında duran destekler kalır. Bir küplük yığınla üç küplük yığında kalanları ayrı ayrı düşün.",
+    "ikinci_ipucu": "Planda iki yazan bir yerde bir tepe ve onun altında bir destek var. Üç yazan yerde en üstü ayırınca kaç kat kalır?",
+    "cozum": "Üçlük yığından iki, iki tane ikilik yığından birer destek kalır. Diğer yığınlar destek eklemez. Toplam dört küp.",
+    "genel_taktik": "Her dolu yığından yalnız bir tepeyi çıkar.",
+    "mantik_kurali": {
+      "aile": "butun",
+      "aciklama": "Koordinat modelinde üstünde komşu küp bulunan bütün küpleri say."
+    },
+    "uretim_parametreleri": {
+      "op": "cube_support",
+      "heights": [
+        0,
+        3,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "wrong": [
+        3,
+        5,
+        6,
+        9,
+        4,
+        2
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "f15b9ea2510d441b572e1a5894fe629554f14dfd1d34f5814f45393721160e96",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s028",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 28,
+    "tur": "Yön bulma ve şifre çözme",
+    "zorluk": "orta",
+    "gorsel": "img/s028.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s028-a",
+        "harf": "A",
+        "gorsel": "img/s028-a.svg",
+        "sesli_metin": "kare",
+        "koordinatlar": null,
+        "model": "S"
+      },
+      {
+        "id": "sinav001-s028-b",
+        "harf": "B",
+        "gorsel": "img/s028-b.svg",
+        "sesli_metin": "altıgen",
+        "koordinatlar": null,
+        "model": "H"
+      },
+      {
+        "id": "sinav001-s028-c",
+        "harf": "C",
+        "gorsel": "img/s028-c.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      },
+      {
+        "id": "sinav001-s028-d",
+        "harf": "D",
+        "gorsel": "img/s028-d.svg",
+        "sesli_metin": "halka",
+        "koordinatlar": null,
+        "model": "E"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "B’den yukarı bakarak başla. İleri, sağa dön, ileri, ileri, sola dön, ileri. Hangi şekle ulaşırsın?",
+    "sesli_yonerge": "B’den yukarı bakarak başla. İleri, sağa dön, ileri, ileri, sola dön, ileri. Hangi şekle ulaşırsın? Başlangıç ve hedefler. Başlangıç sıra 4, sütun 2. Daire, sıra 1 sütun 1. Halka, sıra 2 sütun 4. Altıgen, sıra 3 sütun 2. Kare, sıra 4 sütun 4.",
+    "aciklama": "B’den çıkarken ilk bakış yönünü unutma. Dön dediğinde olduğun yerde kal, ileri dediğinde baktığın yöne tek kare git. Son sola dönüşten sonra nereye baktığını yeniden kontrol et.",
+    "ikinci_ipucu": "İlk sağa dönüş ikinci kareye geçirmez. İki ileri komutu sağa döndükten sonra uygulamalısın.",
+    "cozum": "İlk hareket yukarı, sonraki iki hareket sağa, son hareket yeniden yukarıdır. İkinci sıranın sağ ucundaki halkaya ulaşılır.",
+    "genel_taktik": "Yerinde dönüşü ve ilerlemeyi ayrı adımlar olarak uygula.",
+    "mantik_kurali": {
+      "aile": "yon",
+      "aciklama": "Baş yönü ve konum ayrı güncellenen ızgara yürüyüşü."
+    },
+    "uretim_parametreleri": {
+      "op": "relative",
+      "start": [
+        3,
+        1
+      ],
+      "face": 0,
+      "commands": "FRFFLF",
+      "map": "C------E-H-----S",
+      "wrong": [
+        "C",
+        "H",
+        "S"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "53c2916b225d1a3e8214844df58edcd74aeeb2e68edb9cbd553a8eec28320170",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s029",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 29,
+    "tur": "Kâğıt katlama",
+    "zorluk": "ileri",
+    "gorsel": "img/s029.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s029-a",
+        "harf": "A",
+        "gorsel": "img/s029-a.svg",
+        "sesli_metin": "Delik, sıra 2 sütun 5. Delik, sıra 3 sütun 3. Delik, sıra 4 sütun 5. Delik, sıra 5 sütun 3",
+        "koordinatlar": null,
+        "model": "000000000010001000000010001000000000"
+      },
+      {
+        "id": "sinav001-s029-b",
+        "harf": "B",
+        "gorsel": "img/s029-b.svg",
+        "sesli_metin": "Delik, sıra 2 sütun 5. Delik, sıra 3 sütun 3. Delik, sıra 4 sütun 3. Delik, sıra 5 sütun 5",
+        "koordinatlar": null,
+        "model": "000000000010001000001000000010000000"
+      },
+      {
+        "id": "sinav001-s029-c",
+        "harf": "C",
+        "gorsel": "img/s029-c.svg",
+        "sesli_metin": "Delik, sıra 2 sütun 5. Delik, sıra 3 sütun 3. Delik, sıra 5 sütun 5. Delik, sıra 6 sütun 3",
+        "koordinatlar": null,
+        "model": "000000000010001000000000000010001000"
+      },
+      {
+        "id": "sinav001-s029-d",
+        "harf": "D",
+        "gorsel": "img/s029-d.svg",
+        "sesli_metin": "Delik, sıra 2 sütun 2. Delik, sıra 2 sütun 5. Delik, sıra 3 sütun 3. Delik, sıra 3 sütun 4",
+        "koordinatlar": null,
+        "model": "000000010010001100000000000000000000"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Alt yarı yukarı katlanıyor. Katlı kâğıttaki iki delik, kâğıt açılınca nerelere gelir?",
+    "sesli_yonerge": "Alt yarı yukarı katlanıyor. Katlı kâğıtta ikinci sıranın beşinci, üçüncü sıranın üçüncü hücresi deliniyor. Kâğıt açılınca delikler nerelere gelir?",
+    "aciklama": "İki deliğin sütununu aklında tut. Alt yarı açıldığında her delik aynı sütunda kalır. Yalnızca kat çizgisine göre üstte ya da altta hangi sırada olduğunu değiştir.",
+    "ikinci_ipucu": "Kat çizgisinin hemen üstündeki deliğin karşısı da çizgiye hemen komşu olmalı. Daha uzaktaki deliği ayrı izle.",
+    "cozum": "Beşinci sütundaki delikler ikinci ve beşinci sırada, üçüncü sütundakiler üçüncü ve dördüncü sırada görünür.",
+    "genel_taktik": "Yatay kat açılırken sütunu sabit tut.",
+    "mantik_kurali": {
+      "aile": "katlama",
+      "aciklama": "Alt yarı yatay kat çizgisine göre üst yarıya yansır."
+    },
+    "uretim_parametreleri": {
+      "size": 6,
+      "axes": [
+        "y"
+      ],
+      "holes": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "wrong": [
+        "000000010010001100000000000000000000",
+        "000000000010001000000010001000000000",
+        "000000000010001000000000000010001000"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "ad1c4193b4ef39c18717d8648793be3ebd4d43583aee8a9f0c48b0c56b6a8dec",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s030",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 30,
+    "tur": "Görsel matrisler",
+    "zorluk": "orta",
+    "gorsel": "img/s030.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s030-a",
+        "harf": "A",
+        "gorsel": "img/s030-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "101111"
+      },
+      {
+        "id": "sinav001-s030-b",
+        "harf": "B",
+        "gorsel": "img/s030-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2",
+        "koordinatlar": null,
+        "model": "010000"
+      },
+      {
+        "id": "sinav001-s030-c",
+        "harf": "C",
+        "gorsel": "img/s030-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "011011"
+      },
+      {
+        "id": "sinav001-s030-d",
+        "harf": "D",
+        "gorsel": "img/s030-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "100011"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Örneklerde sonuç sağ ve sol kartın işaretlerine bağlı. Alt satırı tamamla.",
+    "sesli_yonerge": "Örneklerde sonuç sağ ve sol kartın işaretlerine bağlı. Alt satırı tamamla. Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Görsel satır 2. Sol. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. Sonuç. İşaret, sıra 1 sütun 1. Görsel satır 3. Sol. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3.",
+    "aciklama": "Önce sağ kartta işaretli olan hücrelerin listesini çıkar. Bu işaretlerden hangilerinin sonuçta kaldığına ve hangilerinin sol kartla aynı yerde bulunduğuna örneklerden bak.",
+    "ikinci_ipucu": "İlk örnekte sağ kartın üst ortası işaretli ve sol kartın üst ortası boş. Aynı karşılaştırmayı üst sağ için yap.",
+    "cozum": "Sağdaki işaretlerden solda da bulunanlar silinir. Alt sonuçta üst sol ve alt sıranın iki sağ hücresi işaretlidir.",
+    "genel_taktik": "Çıkarma yönünü belirlemeden kartların yerini değiştirme.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Sağ karttan sol kartla örtüşen işaretleri çıkar."
+    },
+    "uretim_parametreleri": {
+      "op": "right",
+      "examples": [
+        [
+          "101010",
+          "011111"
+        ],
+        [
+          "010110",
+          "110100"
+        ]
+      ],
+      "target": [
+        "011100",
+        "110011"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "101010",
+        "011111",
+        "010101"
+      ],
+      [
+        "010110",
+        "110100",
+        "100000"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "fa561e76f5288236064d0d2203814dc19bb4ca6b151febdb5f7902b66244186b",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s031",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 31,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "baslangic",
+    "gorsel": "img/s031.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s031-a",
+        "harf": "A",
+        "gorsel": "img/s031-a.svg",
+        "sesli_metin": "yıldız, kare, hilal, artı",
+        "koordinatlar": null,
+        "model": "ASLX"
+      },
+      {
+        "id": "sinav001-s031-b",
+        "harf": "B",
+        "gorsel": "img/s031-b.svg",
+        "sesli_metin": "yıldız, kare, artı, hilal",
+        "koordinatlar": null,
+        "model": "ASXL"
+      },
+      {
+        "id": "sinav001-s031-c",
+        "harf": "C",
+        "gorsel": "img/s031-c.svg",
+        "sesli_metin": "yıldız, artı, hilal, kare",
+        "koordinatlar": null,
+        "model": "AXLS"
+      },
+      {
+        "id": "sinav001-s031-d",
+        "harf": "D",
+        "gorsel": "img/s031-d.svg",
+        "sesli_metin": "hilal, artı, yıldız, kare",
+        "koordinatlar": null,
+        "model": "LXAS"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Örneklerdeki şekil sırası nasıl değişiyor? Alt şeridin yeni sırasını bul.",
+    "sesli_yonerge": "Örneklerdeki şekil sırası nasıl değişiyor? Alt şeridin yeni sırasını bul. Görsel satır 1. Önce. beşgen, üçgen, artı, daire. Sonra. daire, artı, üçgen, beşgen. Görsel satır 2. Önce. baklava, halka, kare, altıgen. Sonra. altıgen, kare, halka, baklava. Görsel satır 3. Önce. kare, yıldız, artı, hilal.",
+    "aciklama": "İlk şekle bakıp yeni şeritte onu bul. Sonra ikinci ve üçüncü şekilleri de tek tek izle. Yalnız uçlar mı değişiyor, yoksa ortadaki sıra da mı değişiyor?",
+    "ikinci_ipucu": "Örnek şeridin sonundaki daireyi sağdaki ilk kutuda bulabilirsin. Sağdaki ikinci kutuya solda hangi konumdan geçilmiş?",
+    "cozum": "Bütün şerit sağdan sola okunur. Hilal, artı, yıldız, kare sırası oluşur.",
+    "genel_taktik": "Uçlarla birlikte ortadaki şekillerin yerini de izle.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "Diziyi bir uçtan diğerine ters çevir."
+    },
+    "uretim_parametreleri": {
+      "op": "reverse",
+      "examples": [
+        "PTXC",
+        "DESH"
+      ],
+      "target": "SAXL"
+    },
+    "gosterilen_model": [
+      [
+        "PTXC",
+        "CXTP"
+      ],
+      [
+        "DESH",
+        "HSED"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "d86420bebec42db51ccbd351e961c2cafe3b8c1731fc71d3df04aaf8ee1de6d4",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s032",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 32,
+    "tur": "Görsel matrisler",
+    "zorluk": "orta",
+    "gorsel": "img/s032.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s032-a",
+        "harf": "A",
+        "gorsel": "img/s032-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "111111"
+      },
+      {
+        "id": "sinav001-s032-b",
+        "harf": "B",
+        "gorsel": "img/s032-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "001110"
+      },
+      {
+        "id": "sinav001-s032-c",
+        "harf": "C",
+        "gorsel": "img/s032-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "110110"
+      },
+      {
+        "id": "sinav001-s032-d",
+        "harf": "D",
+        "gorsel": "img/s032-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "110010"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Sol ile sağ kart, üçüncü kartı oluşturuyor. Eksik kartı bul.",
+    "sesli_yonerge": "Sol ile sağ kart, üçüncü kartı oluşturuyor. Eksik kartı bul. Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. Görsel satır 2. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Görsel satır 3. Sol. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2.",
+    "aciklama": "Sonuç kartını üst ve alt sıra olarak böl. İlk satırdaki sonucun üst sırasını iki girişle karşılaştır. Alt sıra için de hangi kartın etkili olduğunu ayrı bul.",
+    "ikinci_ipucu": "İlk örnekte sonucun altındaki işaret, sol karttakiler gibi iki tane mi? Sağdaki kartın alt sırasıyla yeniden karşılaştır.",
+    "cozum": "Üst sıra sol karttan, alt sıra sağ karttan alınır. Yeni kartın üstünde yalnız sağ hücre, altında sol ve orta hücre işaretlenir.",
+    "genel_taktik": "Bir tablonun her satırı için bilgi kaynağını ayrı bul.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "Üst satırı birinci, alt satırı ikinci karttan kopyala."
+    },
+    "uretim_parametreleri": {
+      "op": "join",
+      "examples": [
+        [
+          "101011",
+          "011100"
+        ],
+        [
+          "110100",
+          "100011"
+        ]
+      ],
+      "target": [
+        "001101",
+        "110110"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "101011",
+        "011100",
+        "101100"
+      ],
+      [
+        "110100",
+        "100011",
+        "110011"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "013bcc5089d36e41b1080c92d8e279ddd405404a4694ee6153b75a4b1ba90fff",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s033",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 33,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "orta",
+    "gorsel": "img/s033.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s033-a",
+        "harf": "A",
+        "gorsel": "img/s033-a.svg",
+        "sesli_metin": "artı",
+        "koordinatlar": null,
+        "model": "X"
+      },
+      {
+        "id": "sinav001-s033-b",
+        "harf": "B",
+        "gorsel": "img/s033-b.svg",
+        "sesli_metin": "üçgen",
+        "koordinatlar": null,
+        "model": "T"
+      },
+      {
+        "id": "sinav001-s033-c",
+        "harf": "C",
+        "gorsel": "img/s033-c.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      },
+      {
+        "id": "sinav001-s033-d",
+        "harf": "D",
+        "gorsel": "img/s033-d.svg",
+        "sesli_metin": "halka",
+        "koordinatlar": null,
+        "model": "E"
+      },
+      {
+        "id": "sinav001-s033-e",
+        "harf": "E",
+        "gorsel": "img/s033-e.svg",
+        "sesli_metin": "kare",
+        "koordinatlar": null,
+        "model": "S"
+      },
+      {
+        "id": "sinav001-s033-f",
+        "harf": "F",
+        "gorsel": "img/s033-f.svg",
+        "sesli_metin": "altıgen",
+        "koordinatlar": null,
+        "model": "H"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "En çok dört şekillik parça tekrarlanıyor. Boş yerde hangi şekil olmalı?",
+    "sesli_yonerge": "En çok dört şekillik parça tekrarlanıyor. Boş yerde hangi şekil olmalı? kare, üçgen, üçgen, artı, kare, üçgen, boş, artı, kare, üçgen, üçgen.",
+    "aciklama": "Arka arkaya gelen iki aynı şekli bir işaret olarak düşün. Kareden başlayan parçanın nerede bittiğini bul. Boş kutuyu geçerek devam eden şekilleri de hesaba kat.",
+    "ikinci_ipucu": "Bir kareden sonraki ilk parçayı say. Sonraki kareden de aynı sayıda adım gidince boşluğun yeri hangi konumla eşleşir?",
+    "cozum": "Parça kare, üçgen, üçgen, artı. Boşluk ikinci parçanın üçüncü yerine denk gelir ve üçgenle dolar.",
+    "genel_taktik": "Parçanın içindeki konumu baştan sona say.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "Dört öğeye kadar izin verilen tekrarda tek eksik öğeyi doldur."
+    },
+    "uretim_parametreleri": {
+      "op": "repeat",
+      "cycle": "STTX",
+      "length": 11,
+      "missing": 6,
+      "wrong": [
+        "S",
+        "X",
+        "H",
+        "E",
+        "C"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": [
+      "S",
+      "T",
+      "T",
+      "X",
+      "S",
+      "T",
+      "?",
+      "X",
+      "S",
+      "T",
+      "T"
+    ],
+    "seed": 602026,
+    "fingerprint": "3c70ca23e03d092944ee7619709236ec1613b575b0ed43d93096877b738a3677",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s034",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 34,
+    "tur": "Dikkat ve görsel algı",
+    "zorluk": "baslangic",
+    "gorsel": "img/s034.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s034-a",
+        "harf": "A",
+        "gorsel": "img/s034-a.svg",
+        "sesli_metin": "baklava, artı, kare, artı, baklava, kare",
+        "koordinatlar": null,
+        "model": "DXSXDS"
+      },
+      {
+        "id": "sinav001-s034-b",
+        "harf": "B",
+        "gorsel": "img/s034-b.svg",
+        "sesli_metin": "halka, üçgen, artı, yıldız, üçgen, halka",
+        "koordinatlar": null,
+        "model": "ETXATE"
+      },
+      {
+        "id": "sinav001-s034-c",
+        "harf": "C",
+        "gorsel": "img/s034-c.svg",
+        "sesli_metin": "daire, kare, artı, artı, kare, daire",
+        "koordinatlar": null,
+        "model": "CSXXSC"
+      },
+      {
+        "id": "sinav001-s034-d",
+        "harf": "D",
+        "gorsel": "img/s034-d.svg",
+        "sesli_metin": "daire, yıldız, beşgen, artı, yıldız, daire",
+        "koordinatlar": null,
+        "model": "CAPXAC"
+      },
+      {
+        "id": "sinav001-s034-e",
+        "harf": "E",
+        "gorsel": "img/s034-e.svg",
+        "sesli_metin": "üçgen, yıldız, hilal, daire, yıldız, üçgen",
+        "koordinatlar": null,
+        "model": "TALCAT"
+      },
+      {
+        "id": "sinav001-s034-f",
+        "harf": "F",
+        "gorsel": "img/s034-f.svg",
+        "sesli_metin": "kare, artı, üçgen, halka, halka, üçgen",
+        "koordinatlar": null,
+        "model": "SXTEET"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Bir şeritte soldan sağa ve sağdan sola şekil sırası aynıdır. Bu şeridi bul.",
+    "sesli_yonerge": "Bir şeritte soldan sağa ve sağdan sola şekil sırası aynıdır. Bu şeridi bul.",
+    "aciklama": "İki uçtan birer şekli karşılaştırarak başla. Uçlar uyuyorsa ortadaki çizgiye doğru birer adım git. Her iki tarafta karşılaştığın şekiller aynı sırada olmalı.",
+    "ikinci_ipucu": "İlk ve son şeklin eşleşmesi yetmez. İkinci şekille sondan ikinci şekli ayrı kontrol et.",
+    "cozum": "Daire, kare, artı, artı, kare, daire şeridinde bütün eşler iki uçtan aynı sırada okunur.",
+    "genel_taktik": "Karşı uçlardan eşleştirerek merkeze yaklaş.",
+    "mantik_kurali": {
+      "aile": "dikkat",
+      "aciklama": "Her konumdaki işaret karşı uçtaki simetrik konumla aynı olmalı."
+    },
+    "uretim_parametreleri": {
+      "op": "palindrome",
+      "goal": "",
+      "options": [
+        "SXTEET",
+        "CSXXSC",
+        "DXSXDS",
+        "TALCAT",
+        "ETXATE",
+        "CAPXAC"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "7d339660f416d98c2f4aaf052a771d3df9562a543064fda17fafde8a501d6ddf",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s035",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 35,
+    "tur": "Zihinsel döndürme ve simetri",
+    "zorluk": "orta",
+    "gorsel": "img/s035.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s035-a",
+        "harf": "A",
+        "gorsel": "img/s035-a.svg",
+        "sesli_metin": "Baklava, sıra 1 sütun 2. Artı, sıra 1 sütun 3. Halka, sıra 3 sütun 3. Daire, sıra 4 sütun 1",
+        "koordinatlar": null,
+        "model": "0DX0000000E0C000"
+      },
+      {
+        "id": "sinav001-s035-b",
+        "harf": "B",
+        "gorsel": "img/s035-b.svg",
+        "sesli_metin": "Daire, sıra 1 sütun 4. Baklava, sıra 2 sütun 1. Artı, sıra 3 sütun 1. Halka, sıra 3 sütun 3",
+        "koordinatlar": null,
+        "model": "000CD000X0E00000"
+      },
+      {
+        "id": "sinav001-s035-c",
+        "harf": "C",
+        "gorsel": "img/s035-c.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 2. Baklava, sıra 1 sütun 3. Halka, sıra 3 sütun 2. Daire, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "0XD000000E00000C"
+      },
+      {
+        "id": "sinav001-s035-d",
+        "harf": "D",
+        "gorsel": "img/s035-d.svg",
+        "sesli_metin": "Daire, sıra 1 sütun 1. Halka, sıra 2 sütun 3. Baklava, sıra 4 sütun 2. Artı, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "C00000E000000DX0"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Bu kart merkezinin çevresinde yarım tur dönerse ne görürsün?",
+    "sesli_yonerge": "Bu kart merkezinin çevresinde yarım tur dönerse ne görürsün? Başlangıç. Daire, sıra 1 sütun 1. Halka, sıra 2 sütun 3. Baklava, sıra 4 sütun 2. Artı, sıra 4 sütun 3.",
+    "aciklama": "Kartın alt sırasındaki iki komşu işareti birlikte izle. Yarım turdan sonra hem satırları hem de sütunları değişir. Köşedeki dairenin yeni yerini de denetle.",
+    "ikinci_ipucu": "Alt sıradaki iki işaret yukarı gelirken birbirlerine göre solda ve sağda kalmaya devam eder mi?",
+    "cozum": "Daire sağ alta geçer. Halka üçüncü sıranın ikinci hücresine gider. Üstte ikinci hücreye artı, üçüncüye baklava gelir.",
+    "genel_taktik": "Yarım tur hem yukarı aşağıyı hem sağ solu değiştirir.",
+    "mantik_kurali": {
+      "aile": "donusum",
+      "aciklama": "Merkez çevresinde 180 derece konum dönüşümü."
+    },
+    "uretim_parametreleri": {
+      "op": "half",
+      "size": 4,
+      "tile": "C00000E000000DX0"
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "d2f8ae0c734876a1574fa761b080047b2dad066bc39d9bb99972dd5cbd8dd599",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s036",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 36,
+    "tur": "Sayısal akıl yürütme",
+    "zorluk": "baslangic",
+    "gorsel": "img/s036.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s036-a",
+        "harf": "A",
+        "gorsel": "img/s036-a.svg",
+        "sesli_metin": "6",
+        "koordinatlar": null,
+        "model": "6"
+      },
+      {
+        "id": "sinav001-s036-b",
+        "harf": "B",
+        "gorsel": "img/s036-b.svg",
+        "sesli_metin": "4",
+        "koordinatlar": null,
+        "model": "4"
+      },
+      {
+        "id": "sinav001-s036-c",
+        "harf": "C",
+        "gorsel": "img/s036-c.svg",
+        "sesli_metin": "7",
+        "koordinatlar": null,
+        "model": "7"
+      },
+      {
+        "id": "sinav001-s036-d",
+        "harf": "D",
+        "gorsel": "img/s036-d.svg",
+        "sesli_metin": "8",
+        "koordinatlar": null,
+        "model": "8"
+      },
+      {
+        "id": "sinav001-s036-e",
+        "harf": "E",
+        "gorsel": "img/s036-e.svg",
+        "sesli_metin": "5",
+        "koordinatlar": null,
+        "model": "5"
+      },
+      {
+        "id": "sinav001-s036-f",
+        "harf": "F",
+        "gorsel": "img/s036-f.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "24 pul 4 kişiye eşit paylaştırılıyor. Her kişi kaç pul alır?",
+    "sesli_yonerge": "24 pul 4 kişiye eşit paylaştırılıyor. Her kişi kaç pul alır?",
+    "aciklama": "Herkese sırasıyla birer pul veriyormuş gibi düşün. Dört kişi birer pul alınca bir tur biter. Pullar tükenene kadar kaç tam tur yapılabildiğini say.",
+    "ikinci_ipucu": "Bir turda dağıtılan pul sayısını biliyorsun. Yirmi dörde varana kadar dörder sayıp tur sayısını ayrı tut.",
+    "cozum": "24 pul dörder dörder verilince altı tam tur olur. Her kişi 6 pul alır.",
+    "genel_taktik": "Eşit paylaşımda önce bir turda kaç öğe dağıtıldığını say.",
+    "mantik_kurali": {
+      "aile": "sayi",
+      "aciklama": "Kişi başına miktar ile kişi sayısının çarpımı 24 olmalıdır."
+    },
+    "uretim_parametreleri": {
+      "op": "share",
+      "numbers": [
+        24,
+        4
+      ],
+      "labels": [
+        "Pul",
+        "Kişi"
+      ],
+      "wrong": [
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "06c39c1e3a6e1d773ed27f7c0975c10ea662b85eb1a856d739b60294cb1982ee",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s037",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 37,
+    "tur": "Parça-bütün ve küp ilişkileri",
+    "zorluk": "orta",
+    "gorsel": "img/s037.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s037-a",
+        "harf": "A",
+        "gorsel": "img/s037-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "011010010"
+      },
+      {
+        "id": "sinav001-s037-b",
+        "harf": "B",
+        "gorsel": "img/s037-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "011110000"
+      },
+      {
+        "id": "sinav001-s037-c",
+        "harf": "C",
+        "gorsel": "img/s037-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "111000010"
+      },
+      {
+        "id": "sinav001-s037-d",
+        "harf": "D",
+        "gorsel": "img/s037-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "001011010"
+      },
+      {
+        "id": "sinav001-s037-e",
+        "harf": "E",
+        "gorsel": "img/s037-e.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 3 sütun 1",
+        "koordinatlar": null,
+        "model": "011010100"
+      },
+      {
+        "id": "sinav001-s037-f",
+        "harf": "F",
+        "gorsel": "img/s037-f.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2",
+        "koordinatlar": null,
+        "model": "011001010"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Parça döndürülmeden hedefi tamamlayacak. Dolu karelerin üstüne gelmeden hangi parça yerleşir?",
+    "sesli_yonerge": "Parça döndürülmeden hedefi tamamlayacak. Dolu karelerin üstüne gelmeden hangi parça yerleşir? Hedef. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 3. Yerleştirilen. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 1. İşaret, sıra 3 sütun 3.",
+    "aciklama": "Hedefteki her dolu kareyi yerleştirilen kartla karşılaştır. Zaten dolu olan yerleri kapatmaya çalışma. Yeni parçanın yalnızca hedefte eksik kalan yerlere denk gelmesini iste.",
+    "ikinci_ipucu": "Üst sıranın ilk hücresi zaten dolu. Aynı sırada başka hangi iki yer eksik? Sonra alt sıraya da bak.",
+    "cozum": "Eksik parçada üst orta, üst sağ, tam orta ve alt orta hücreler doldurulur. Diğer bütün konumlar boş kalır.",
+    "genel_taktik": "Hedeften var olan parçayı çıkararak boşluğu gör.",
+    "mantik_kurali": {
+      "aile": "butun",
+      "aciklama": "Var olan alanla örtüşmeden hedef tablonun tam kümesini oluştur."
+    },
+    "uretim_parametreleri": {
+      "op": "piece",
+      "target": "111110011",
+      "given": "100100001",
+      "wrong": [
+        "011010100",
+        "001011010",
+        "011001010",
+        "111000010",
+        "011110000"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "16f33aca9370c559debfcadc70feba4f760ef9dda3192a92b139acd8bc33da9d",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s038",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 38,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s038.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s038-a",
+        "harf": "A",
+        "gorsel": "img/s038-a.svg",
+        "sesli_metin": "halka, daire, yıldız, artı, daire",
+        "koordinatlar": null,
+        "model": "ECAXC"
+      },
+      {
+        "id": "sinav001-s038-b",
+        "harf": "B",
+        "gorsel": "img/s038-b.svg",
+        "sesli_metin": "halka, daire, yıldız, artı, artı",
+        "koordinatlar": null,
+        "model": "ECAXX"
+      },
+      {
+        "id": "sinav001-s038-c",
+        "harf": "C",
+        "gorsel": "img/s038-c.svg",
+        "sesli_metin": "halka, halka, daire, artı, artı",
+        "koordinatlar": null,
+        "model": "EECXX"
+      },
+      {
+        "id": "sinav001-s038-d",
+        "harf": "D",
+        "gorsel": "img/s038-d.svg",
+        "sesli_metin": "halka, daire, yıldız, artı, halka",
+        "koordinatlar": null,
+        "model": "ECAXE"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Her örnekte şeride bir şekil daha ekleniyor. Alttaki şeridin sonucu hangisi?",
+    "sesli_yonerge": "Her örnekte şeride bir şekil daha ekleniyor. Alttaki şeridin sonucu hangisi? Görsel satır 1. Önce. kare, altıgen, artı, daire. Sonra. kare, altıgen, artı, daire, daire. Görsel satır 2. Önce. beşgen, baklava, üçgen, hilal. Sonra. beşgen, baklava, üçgen, hilal, hilal. Görsel satır 3. Önce. halka, daire, yıldız, artı.",
+    "aciklama": "Önce ilk şeritte sırasını koruyan şekilleri bul. Yeni şekli gördüğünde onun daha önce şeridin hangi ucunda yer aldığını araştır. İkinci örnekle fikrini kontrol et.",
+    "ikinci_ipucu": "İlk örnekte artı ile daire yan yana. Yeni kutudaki şeridin son iki şeklinin ilk şeritteki son şekille ilişkisine bak.",
+    "cozum": "Şeridin son şekli bir kez daha sona eklenir. Altta halka, daire, yıldız, artı, artı dizisi oluşur.",
+    "genel_taktik": "Eklenen öğenin hangi eski öğenin kopyası olduğunu bul.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "Son öğeyi kopyalayıp şeridin sonuna ekle."
+    },
+    "uretim_parametreleri": {
+      "op": "echo",
+      "examples": [
+        "SHXC",
+        "PDTL"
+      ],
+      "target": "ECAX",
+      "wrong": [
+        "EECAX",
+        "ECAXE",
+        "ECAXA",
+        "ECAXC",
+        "EECAX",
+        "EECXX"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "SHXC",
+        "SHXCC"
+      ],
+      [
+        "PDTL",
+        "PDTLL"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "ffe8f102c5f084c44c50f8fedb6a2cbd18c2a13c78142551efa94e4323a4e767",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s039",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 39,
+    "tur": "Mantıksal çıkarım ve sınıflandırma",
+    "zorluk": "ileri",
+    "gorsel": "img/s039.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s039-a",
+        "harf": "A",
+        "gorsel": "img/s039-a.svg",
+        "sesli_metin": "hilal, altıgen, daire, halka",
+        "koordinatlar": null,
+        "model": "LHCE"
+      },
+      {
+        "id": "sinav001-s039-b",
+        "harf": "B",
+        "gorsel": "img/s039-b.svg",
+        "sesli_metin": "altıgen, hilal, daire, halka",
+        "koordinatlar": null,
+        "model": "HLCE"
+      },
+      {
+        "id": "sinav001-s039-c",
+        "harf": "C",
+        "gorsel": "img/s039-c.svg",
+        "sesli_metin": "altıgen, hilal, halka, daire",
+        "koordinatlar": null,
+        "model": "HLEC"
+      },
+      {
+        "id": "sinav001-s039-d",
+        "harf": "D",
+        "gorsel": "img/s039-d.svg",
+        "sesli_metin": "hilal, daire, altıgen, halka",
+        "koordinatlar": null,
+        "model": "LCHE"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Halka en sonda. Daire, hilalin hemen sağında. Altıgen hem halkadan hem hilalden önce. Kartların doğru sırası hangisi?",
+    "sesli_yonerge": "Halka en sonda. Daire, hilalin hemen sağında. Altıgen hem halkadan hem hilalden önce. Kartların doğru sırası hangisi? Kullanılan kartlar. altıgen, halka, hilal, daire.",
+    "aciklama": "Son yeri önce ayır, sonra hilalle daireyi yan yana duran bir çift olarak ele al. Çiftin önüne altıgenin sığabildiği tek yerleşimi elinle deneyerek bul.",
+    "ikinci_ipucu": "Çifti birinci ve ikinci yerlere koyarsan hilalden önce altıgen koyabilecek bir sıra kalıyor mu?",
+    "cozum": "Altıgen birinci, hilal ikinci, daire üçüncü, halka dördüncüdür. Diğer yerleşimlerde komşuluk veya önce gelme kuralı bozulur.",
+    "genel_taktik": "Bir komşu çifti bir blok olarak yerleştir.",
+    "mantik_kurali": {
+      "aile": "mantik",
+      "aciklama": "Konum, hemen sağında ve önce olma kısıtlarının ortak çözümü."
+    },
+    "uretim_parametreleri": {
+      "symbols": "HELC",
+      "clues": [
+        [
+          "E",
+          "at",
+          4
+        ],
+        [
+          "H",
+          "before",
+          "E"
+        ],
+        [
+          "C",
+          "right",
+          "L"
+        ],
+        [
+          "H",
+          "before",
+          "L"
+        ]
+      ],
+      "wrong": [
+        "HLEC",
+        "LHCE",
+        "CHLE",
+        "HCLE",
+        "LCHE"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "c0a51ead1e5481fcd1f37a511c19dc9eaaa74fb8a190bc6da66734af3157b908",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s040",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 40,
+    "tur": "Kâğıt katlama",
+    "zorluk": "ileri",
+    "gorsel": "img/s040.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s040-a",
+        "harf": "A",
+        "gorsel": "img/s040-a.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 2. Delik, sıra 1 sütun 3. Delik, sıra 4 sütun 1. Delik, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "0110000000001001"
+      },
+      {
+        "id": "sinav001-s040-b",
+        "harf": "B",
+        "gorsel": "img/s040-b.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 2. Delik, sıra 4 sütun 2",
+        "koordinatlar": null,
+        "model": "0100000000000100"
+      },
+      {
+        "id": "sinav001-s040-c",
+        "harf": "C",
+        "gorsel": "img/s040-c.svg",
+        "sesli_metin": "Delik, sıra 2 sütun 2. Delik, sıra 2 sütun 3. Delik, sıra 3 sütun 2. Delik, sıra 3 sütun 3",
+        "koordinatlar": null,
+        "model": "0000011001100000"
+      },
+      {
+        "id": "sinav001-s040-d",
+        "harf": "D",
+        "gorsel": "img/s040-d.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 1. Delik, sıra 1 sütun 4. Delik, sıra 4 sütun 1. Delik, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "1001000000001001"
+      },
+      {
+        "id": "sinav001-s040-e",
+        "harf": "E",
+        "gorsel": "img/s040-e.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 2. Delik, sıra 1 sütun 3. Delik, sıra 4 sütun 2. Delik, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0110000000000110"
+      },
+      {
+        "id": "sinav001-s040-f",
+        "harf": "F",
+        "gorsel": "img/s040-f.svg",
+        "sesli_metin": "Delik, sıra 1 sütun 2. Delik, sıra 1 sütun 3",
+        "koordinatlar": null,
+        "model": "0110000000000000"
+      }
+    ],
+    "dogru": "E",
+    "orijinal_yonerge": "Önce sağ yarı sola, sonra alt yarı üste katlanıyor. Tek delikten sonra kâğıdı aç. Delik düzeni hangisi?",
+    "sesli_yonerge": "Sağ yarıyı sola katla. Alt yarıyı da üste katla. İkiye iki kalan kâğıdın ilk sırasındaki ikinci hücreyi del. Kâğıt tamamen açılınca delik düzeni hangisi?",
+    "aciklama": "Kâğıdı açarken katların sırasını geri al. Önce son yapılan kat açılır. Her mevcut deliğin eşinin nerede çıktığını bulup sonra öteki kat için aynı işlemi yap.",
+    "ikinci_ipucu": "Delik soldaki kat çizgisine yakın sütunda ve üst kenara yakın sırada. İlk açışta bu iki konumdan hangisi değişir?",
+    "cozum": "Önce yukarı kat açılınca delik üst ve alt sırada görülür. Sağ kat da açılınca bu iki sıranın orta sütunlarında toplam dört delik görünür.",
+    "genel_taktik": "Birden çok katı en sondan ilkine doğru aç.",
+    "mantik_kurali": {
+      "aile": "katlama",
+      "aciklama": "İki dik yarım kat ters sırayla açılır, tek delik dört katmana yayılır."
+    },
+    "uretim_parametreleri": {
+      "size": 4,
+      "axes": [
+        "x",
+        "y"
+      ],
+      "holes": [
+        [
+          0,
+          1
+        ]
+      ],
+      "wrong": [
+        "0110000000000000",
+        "0100000000000100",
+        "1001000000001001",
+        "0000011001100000",
+        "0110000000001001"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "284b0017f53996ba6383dd0fa18a30173d59e4facd5592835823a4443cd9ee2f",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s041",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 41,
+    "tur": "Görsel benzeşim ve analoji",
+    "zorluk": "orta",
+    "gorsel": "img/s041.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s041-a",
+        "harf": "A",
+        "gorsel": "img/s041-a.svg",
+        "sesli_metin": "kare, baklava, daire, yıldız, altıgen",
+        "koordinatlar": null,
+        "model": "SDCAH"
+      },
+      {
+        "id": "sinav001-s041-b",
+        "harf": "B",
+        "gorsel": "img/s041-b.svg",
+        "sesli_metin": "kare, altıgen, baklava, daire, yıldız",
+        "koordinatlar": null,
+        "model": "SHDCA"
+      },
+      {
+        "id": "sinav001-s041-c",
+        "harf": "C",
+        "gorsel": "img/s041-c.svg",
+        "sesli_metin": "baklava, altıgen, daire, yıldız, kare",
+        "koordinatlar": null,
+        "model": "DHCAS"
+      },
+      {
+        "id": "sinav001-s041-d",
+        "harf": "D",
+        "gorsel": "img/s041-d.svg",
+        "sesli_metin": "baklava, altıgen, yıldız, daire, kare",
+        "koordinatlar": null,
+        "model": "DHACS"
+      }
+    ],
+    "dogru": "C",
+    "orijinal_yonerge": "Yalnız bazı şekiller yer değiştiriyor. Alt şeridin sonucunu seç.",
+    "sesli_yonerge": "Yalnız bazı şekiller yer değiştiriyor. Alt şeridin sonucunu seç. Görsel satır 1. Önce. kare, yıldız, daire, baklava, altıgen. Sonra. yıldız, kare, daire, baklava, altıgen. Görsel satır 2. Önce. üçgen, hilal, artı, halka, beşgen. Sonra. hilal, üçgen, artı, halka, beşgen. Görsel satır 3. Önce. altıgen, baklava, daire, yıldız, kare.",
+    "aciklama": "İlk şeridin başındaki şekillerden başlayıp önce kaç tanesinin yer değiştirdiğini kontrol et. İkinci örnekte sıra sonunda duran şekillerin neden aynı kaldığını da düşün.",
+    "ikinci_ipucu": "Örnekte tam ortadaki daireyi iki kartta da bul. Sonra dairenin solundaki iki şekli ayrı ayrı izle.",
+    "cozum": "İlk iki şekil yer değiştirir, geri kalan üçü aynı konumda kalır. Altta sırasıyla baklava, altıgen, daire, yıldız, kare görünür.",
+    "genel_taktik": "Sıranın yalnız değişen bölümünü işaretle.",
+    "mantik_kurali": {
+      "aile": "analoji",
+      "aciklama": "İlk iki konumu takas et, kalanları olduğu yerde bırak."
+    },
+    "uretim_parametreleri": {
+      "op": "middle",
+      "examples": [
+        "SACDH",
+        "TLXEP"
+      ],
+      "target": "HDCAS"
+    },
+    "gosterilen_model": [
+      [
+        "SACDH",
+        "ASCDH"
+      ],
+      [
+        "TLXEP",
+        "LTXEP"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "6f6893ec5b1fb4e31b5dd7f6659727da8ed2ea391efd26bbdae646ccd7494fb2",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s042",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 42,
+    "tur": "Görsel matrisler",
+    "zorluk": "ileri",
+    "gorsel": "img/s042.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s042-a",
+        "harf": "A",
+        "gorsel": "img/s042-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "001110"
+      },
+      {
+        "id": "sinav001-s042-b",
+        "harf": "B",
+        "gorsel": "img/s042-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "001111"
+      },
+      {
+        "id": "sinav001-s042-c",
+        "harf": "C",
+        "gorsel": "img/s042-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2",
+        "koordinatlar": null,
+        "model": "010110"
+      },
+      {
+        "id": "sinav001-s042-d",
+        "harf": "D",
+        "gorsel": "img/s042-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3",
+        "koordinatlar": null,
+        "model": "101111"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "İki giriş kartı, sonuçta işaretlerin yeni yerlerini belirliyor. Üçüncü satırdaki sonuç hangisi?",
+    "sesli_yonerge": "İki giriş kartı, sonuçta işaretlerin yeni yerlerini belirliyor. Üçüncü satırdaki sonuç hangisi? Görsel satır 1. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. Sağ. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 3. Görsel satır 2. Sol. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. Sağ. İşaret, sıra 1 sütun 1. İşaret, sıra 2 sütun 3. Sonuç. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. Görsel satır 3. Sol. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. Sağ. İşaret, sıra 1 sütun 2.",
+    "aciklama": "Önce ilk iki karttaki işaretleri aynı düzlemde birleştir. Örnek sonuçla karşılaştırınca aynı yerlere oturmuyorsa, bütün kartın yönünün de nasıl değiştiğini iki satırda ayrı ayrı incele.",
+    "ikinci_ipucu": "İlk örneğin iki girişinde de boş olan üst orta hücreyi bul. Birleştirilen bütün kart baş aşağı çevrilirse boşluk hangi sıraya gider?",
+    "cozum": "Girişteki her işaret birleşir, sonra kart baş aşağı döner. Sonuç kartında üst sağ ile alt sıranın sol ve orta hücreleri işaretlenir.",
+    "genel_taktik": "İki kural varsa önce birini, sonra öbürünü uygulamayı dene.",
+    "mantik_kurali": {
+      "aile": "matris",
+      "aciklama": "İki maskeyi birleştir, 2×3 kartı merkezinden yarım tur döndür."
+    },
+    "uretim_parametreleri": {
+      "op": "reverse",
+      "examples": [
+        [
+          "101000",
+          "001011"
+        ],
+        [
+          "110100",
+          "100001"
+        ]
+      ],
+      "target": [
+        "001100",
+        "010000"
+      ],
+      "wrong": [
+        "011110",
+        "010011",
+        "010110",
+        "101111",
+        "001111"
+      ]
+    },
+    "gosterilen_model": [
+      [
+        "101000",
+        "001011",
+        "110101"
+      ],
+      [
+        "110100",
+        "100001",
+        "101011"
+      ]
+    ],
+    "seed": 602026,
+    "fingerprint": "2ca15c4c3c9eaba9b28315708fb7ea0824be9b3ad1dbe2f77b4e085a2c24b021",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s043",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 43,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "baslangic",
+    "gorsel": "img/s043.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s043-a",
+        "harf": "A",
+        "gorsel": "img/s043-a.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      },
+      {
+        "id": "sinav001-s043-b",
+        "harf": "B",
+        "gorsel": "img/s043-b.svg",
+        "sesli_metin": "15",
+        "koordinatlar": null,
+        "model": "15"
+      },
+      {
+        "id": "sinav001-s043-c",
+        "harf": "C",
+        "gorsel": "img/s043-c.svg",
+        "sesli_metin": "17",
+        "koordinatlar": null,
+        "model": "17"
+      },
+      {
+        "id": "sinav001-s043-d",
+        "harf": "D",
+        "gorsel": "img/s043-d.svg",
+        "sesli_metin": "13",
+        "koordinatlar": null,
+        "model": "13"
+      },
+      {
+        "id": "sinav001-s043-e",
+        "harf": "E",
+        "gorsel": "img/s043-e.svg",
+        "sesli_metin": "14",
+        "koordinatlar": null,
+        "model": "14"
+      },
+      {
+        "id": "sinav001-s043-f",
+        "harf": "F",
+        "gorsel": "img/s043-f.svg",
+        "sesli_metin": "16",
+        "koordinatlar": null,
+        "model": "16"
+      }
+    ],
+    "dogru": "E",
+    "orijinal_yonerge": "Sayılar her adımda aynı miktarda azalıyor. Boş yere hangi sayı gelir?",
+    "sesli_yonerge": "Sayılar her adımda aynı miktarda azalıyor. Yirmi altı, yirmi üç, yirmi, on yedi, boş kutu, on bir. Boş yere hangi sayı gelir?",
+    "aciklama": "Şeritte soldan sağa giderken sayının küçüldüğüne dikkat et. İlk üç sayı arasındaki küçülmeyi say. Boş yerin sağındaki sayıdan geriye yürüyerek de aynı kuralı sınayabilirsin.",
+    "ikinci_ipucu": "Yirmiden on yediye inerken kaç sayılık bir adım attığını bul. On yediden boş kutuya da o kadar ilerle.",
+    "cozum": "Her adımda 3 çıkarılır. 17 ile 11 arasındaki eksik sayı 14’tür.",
+    "genel_taktik": "Boş kutunun iki komşusuna da aynı uzaklıkta olup olmadığını kontrol et.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "Ardışık eşit farklar negatif üçtür."
+    },
+    "uretim_parametreleri": {
+      "op": "steady",
+      "start": 26,
+      "step": -3,
+      "length": 6,
+      "missing": 4,
+      "wrong": [
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "count": 6
+    },
+    "gosterilen_model": [
+      26,
+      23,
+      20,
+      17,
+      "?",
+      11
+    ],
+    "seed": 602026,
+    "fingerprint": "fc5b9dfd9e31d31ed10dc13fe7ab921b15c127d3ffd6fabab456143ee57b2c63",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s044",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 44,
+    "tur": "Örüntü ve desen tamamlama",
+    "zorluk": "orta",
+    "gorsel": "img/s044.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s044-a",
+        "harf": "A",
+        "gorsel": "img/s044-a.svg",
+        "sesli_metin": "11",
+        "koordinatlar": null,
+        "model": "11"
+      },
+      {
+        "id": "sinav001-s044-b",
+        "harf": "B",
+        "gorsel": "img/s044-b.svg",
+        "sesli_metin": "12",
+        "koordinatlar": null,
+        "model": "12"
+      },
+      {
+        "id": "sinav001-s044-c",
+        "harf": "C",
+        "gorsel": "img/s044-c.svg",
+        "sesli_metin": "8",
+        "koordinatlar": null,
+        "model": "8"
+      },
+      {
+        "id": "sinav001-s044-d",
+        "harf": "D",
+        "gorsel": "img/s044-d.svg",
+        "sesli_metin": "10",
+        "koordinatlar": null,
+        "model": "10"
+      },
+      {
+        "id": "sinav001-s044-e",
+        "harf": "E",
+        "gorsel": "img/s044-e.svg",
+        "sesli_metin": "13",
+        "koordinatlar": null,
+        "model": "13"
+      },
+      {
+        "id": "sinav001-s044-f",
+        "harf": "F",
+        "gorsel": "img/s044-f.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      }
+    ],
+    "dogru": "A",
+    "orijinal_yonerge": "Sayılar sırayla önce artıyor, sonra azalıyor. Boş yerde ne olmalı?",
+    "sesli_yonerge": "Sayılar sırayla önce artıyor, sonra azalıyor. Dört, yedi, altı, dokuz, sekiz, boş kutu, on. Boş yerde ne olmalı?",
+    "aciklama": "İlk iki aralığı, bir ileri ve bir geri adım olarak düşün. Sonraki iki aralıktaki miktarlarla karşılaştır. Eksik kutuya giderken döngünün hangi adımında olduğunu say.",
+    "ikinci_ipucu": "Dörtten yediye nasıl gittiğini bul. Sonra altıdan dokuza geçişle aynı türde olup olmadığını incele.",
+    "cozum": "Sıra üç ileri, bir geri diye tekrar eder. Sekizden üç ilerleyince 11 olur, bir geri gidince 10’a dönülür.",
+    "genel_taktik": "Artışla azalışı bir çift adım olarak tekrar et.",
+    "mantik_kurali": {
+      "aile": "oruntu",
+      "aciklama": "Sabit pozitif adım ve sabit negatif adım sırayla uygulanır."
+    },
+    "uretim_parametreleri": {
+      "op": "alternating",
+      "start": 4,
+      "steps": [
+        3,
+        -1
+      ],
+      "length": 7,
+      "missing": 5,
+      "wrong": [
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "count": 6
+    },
+    "gosterilen_model": [
+      4,
+      7,
+      6,
+      9,
+      8,
+      "?",
+      10
+    ],
+    "seed": 602026,
+    "fingerprint": "aed71d7574e4b85dbe1d7331dd46eef28a2e927d57c493c1c9e47f09fbcfdcac",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s045",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 45,
+    "tur": "Zihinsel döndürme ve simetri",
+    "zorluk": "orta",
+    "gorsel": "img/s045.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s045-a",
+        "harf": "A",
+        "gorsel": "img/s045-a.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 2. Halka, sıra 2 sütun 2. Baklava, sıra 4 sütun 1. Daire, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "0X000E000000D00C"
+      },
+      {
+        "id": "sinav001-s045-b",
+        "harf": "B",
+        "gorsel": "img/s045-b.svg",
+        "sesli_metin": "Baklava, sıra 1 sütun 1. Halka, sıra 2 sütun 3. Artı, sıra 2 sütun 4. Daire, sıra 4 sütun 1",
+        "koordinatlar": null,
+        "model": "D00000EX0000C000"
+      },
+      {
+        "id": "sinav001-s045-c",
+        "harf": "C",
+        "gorsel": "img/s045-c.svg",
+        "sesli_metin": "Daire, sıra 1 sütun 1. Halka, sıra 3 sütun 3. Artı, sıra 3 sütun 4. Baklava, sıra 4 sütun 1",
+        "koordinatlar": null,
+        "model": "C000000000EXD000"
+      },
+      {
+        "id": "sinav001-s045-d",
+        "harf": "D",
+        "gorsel": "img/s045-d.svg",
+        "sesli_metin": "Artı, sıra 1 sütun 3. Halka, sıra 2 sütun 3. Daire, sıra 4 sütun 1. Baklava, sıra 4 sütun 4",
+        "koordinatlar": null,
+        "model": "00X000E00000C00D"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Ayna çizgisi sol üst köşeden sağ alt köşeye uzanıyor. Kartın yansıması hangisi?",
+    "sesli_yonerge": "Ayna çizgisi sol üst köşeden sağ alt köşeye uzanıyor. Kartın yansıması hangisi? Başlangıç. Baklava, sıra 1 sütun 1. Daire, sıra 1 sütun 4. Halka, sıra 3 sütun 2. Artı, sıra 4 sütun 2.",
+    "aciklama": "Köşeden köşeye uzanan ayna çizgisini kareli alanın üzerinde düşün. Bir şeklin satır ve sütun numarasını bul. Yansımada bu iki numarayı birbiriyle karşılaştır.",
+    "ikinci_ipucu": "Baklava ayna çizgisinin üstünde. Önce onun yerinde kalıp kalmadığını dene. Ardından çizgiden uzakta duran daireye bak.",
+    "cozum": "Baklava sol üstte kalır. Daire sol alta, halka ikinci sıranın üçüncü hücresine, artı ikinci sıranın son hücresine geçer.",
+    "genel_taktik": "Köşegen aynada satır ile sütun yer değiştirir.",
+    "mantik_kurali": {
+      "aile": "donusum",
+      "aciklama": "Ana köşegene göre hücre koordinatlarını yansıt."
+    },
+    "uretim_parametreleri": {
+      "op": "diagonal",
+      "size": 4,
+      "tile": "D00C00000E000X00"
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "3b712b87941c503867df0e0193ad513a58ad3cbe38e83b415c955955a29393d6",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s046",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 46,
+    "tur": "Dikkat ve görsel algı",
+    "zorluk": "baslangic",
+    "gorsel": "img/s046.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s046-a",
+        "harf": "A",
+        "gorsel": "img/s046-a.svg",
+        "sesli_metin": "altıgen, altıgen, halka, halka, artı",
+        "koordinatlar": null,
+        "model": "HHEEX"
+      },
+      {
+        "id": "sinav001-s046-b",
+        "harf": "B",
+        "gorsel": "img/s046-b.svg",
+        "sesli_metin": "altıgen, halka, artı, altıgen, artı",
+        "koordinatlar": null,
+        "model": "HEXHX"
+      },
+      {
+        "id": "sinav001-s046-c",
+        "harf": "C",
+        "gorsel": "img/s046-c.svg",
+        "sesli_metin": "baklava, baklava, halka, altıgen, artı",
+        "koordinatlar": null,
+        "model": "DDEHX"
+      },
+      {
+        "id": "sinav001-s046-d",
+        "harf": "D",
+        "gorsel": "img/s046-d.svg",
+        "sesli_metin": "altıgen, halka, baklava, halka, artı",
+        "koordinatlar": null,
+        "model": "HEDEX"
+      },
+      {
+        "id": "sinav001-s046-e",
+        "harf": "E",
+        "gorsel": "img/s046-e.svg",
+        "sesli_metin": "altıgen, halka, halka, baklava, baklava",
+        "koordinatlar": null,
+        "model": "HEEDD"
+      },
+      {
+        "id": "sinav001-s046-f",
+        "harf": "F",
+        "gorsel": "img/s046-f.svg",
+        "sesli_metin": "halka, altıgen, baklava, artı, artı",
+        "koordinatlar": null,
+        "model": "EHDXX"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Gösterilen şekillerden aynı sayıda içeren şeridi bul. Şekiller herhangi bir sırada durabilir.",
+    "sesli_yonerge": "Gösterilen şekillerden aynı sayıda içeren şeridi bul. Şekiller herhangi bir sırada durabilir. Bakılacak parça. halka, halka, altıgen, baklava, artı.",
+    "aciklama": "Her şekil için küçük bir sayım yap. Bir şerit örnekten farklı sırada görünse de sayıları aynı olabilir. Önce iki tane olanı bulup sonra tek olanları kontrol et.",
+    "ikinci_ipucu": "Halkaları sayınca uygun görünen şeritlerde baklavaları da say. İki halka olması tek başına yetmez.",
+    "cozum": "Altıgen, halka, baklava, halka ve artı sırasındaki şerit iki halka ve öteki şekillerden birer tane içerir.",
+    "genel_taktik": "Sıra önemsizse şekil başına bir sayım listesi tut.",
+    "mantik_kurali": {
+      "aile": "dikkat",
+      "aciklama": "Çokluklar eşit olmalı, sıraları etkisiz."
+    },
+    "uretim_parametreleri": {
+      "op": "counts",
+      "goal": {
+        "E": 2,
+        "H": 1,
+        "D": 1,
+        "X": 1
+      },
+      "options": [
+        "HEDEX",
+        "HEXHX",
+        "EHDXX",
+        "DDEHX",
+        "HHEEX",
+        "HEEDD"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "1658862d7fc690c46bbee8b88a2b8103266e542b9a38918d579bac3b45b373da",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s047",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 47,
+    "tur": "Sayısal akıl yürütme",
+    "zorluk": "baslangic",
+    "gorsel": "img/s047.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s047-a",
+        "harf": "A",
+        "gorsel": "img/s047-a.svg",
+        "sesli_metin": "16",
+        "koordinatlar": null,
+        "model": "16"
+      },
+      {
+        "id": "sinav001-s047-b",
+        "harf": "B",
+        "gorsel": "img/s047-b.svg",
+        "sesli_metin": "7",
+        "koordinatlar": null,
+        "model": "7"
+      },
+      {
+        "id": "sinav001-s047-c",
+        "harf": "C",
+        "gorsel": "img/s047-c.svg",
+        "sesli_metin": "17",
+        "koordinatlar": null,
+        "model": "17"
+      },
+      {
+        "id": "sinav001-s047-d",
+        "harf": "D",
+        "gorsel": "img/s047-d.svg",
+        "sesli_metin": "8",
+        "koordinatlar": null,
+        "model": "8"
+      },
+      {
+        "id": "sinav001-s047-e",
+        "harf": "E",
+        "gorsel": "img/s047-e.svg",
+        "sesli_metin": "10",
+        "koordinatlar": null,
+        "model": "10"
+      },
+      {
+        "id": "sinav001-s047-f",
+        "harf": "F",
+        "gorsel": "img/s047-f.svg",
+        "sesli_metin": "9",
+        "koordinatlar": null,
+        "model": "9"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Sepette 25 boncuk var. 8’i yeşil, 9’u turuncu, gerisi mor. Kaç mor boncuk var?",
+    "sesli_yonerge": "Sepette 25 boncuk var. 8’i yeşil, 9’u turuncu, gerisi mor. Kaç mor boncuk var?",
+    "aciklama": "Bildiğin iki grubu önce say. Yeşil ve turuncu boncukların toplamını bulduğunda, bu sayıyı bütün sepetle karşılaştır. Kalan kısmın tek bir rengi olduğunu aklında tut.",
+    "ikinci_ipucu": "Toplamdan önce yeşilleri ayırabilirsin. Kalanların içinde turuncular hâlâ bulunduğu için bir kez daha işlem yap.",
+    "cozum": "Yeşil ve turuncu boncuklar 17 eder. 25’ten 17 çıkarınca 8 mor boncuk kalır.",
+    "genel_taktik": "Bütünün içinden bilinen parçaları çıkar.",
+    "mantik_kurali": {
+      "aile": "sayi",
+      "aciklama": "İki bilinen grup ile eksik grup toplamı bütün sepete eşittir."
+    },
+    "uretim_parametreleri": {
+      "op": "missing",
+      "numbers": [
+        25,
+        8,
+        9
+      ],
+      "labels": [
+        "Hepsi",
+        "Yeşil",
+        "Turuncu"
+      ],
+      "wrong": [
+        7,
+        9,
+        10,
+        16,
+        17
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "28e27a96685aa22f4bdeb1c547a8b92b86381bb70128d1a30f3e4639f0e9d42a",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s048",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 48,
+    "tur": "Parça-bütün ve küp ilişkileri",
+    "zorluk": "ileri",
+    "gorsel": "img/s048.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s048-a",
+        "harf": "A",
+        "gorsel": "img/s048-a.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 4",
+        "koordinatlar": null,
+        "model": "0010111001010000"
+      },
+      {
+        "id": "sinav001-s048-b",
+        "harf": "B",
+        "gorsel": "img/s048-b.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 4. İşaret, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0010011001010010"
+      },
+      {
+        "id": "sinav001-s048-c",
+        "harf": "C",
+        "gorsel": "img/s048-c.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 3. İşaret, sıra 4 sütun 2. İşaret, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0010011001100110"
+      },
+      {
+        "id": "sinav001-s048-d",
+        "harf": "D",
+        "gorsel": "img/s048-d.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 4. İşaret, sıra 4 sütun 1",
+        "koordinatlar": null,
+        "model": "0010011001011000"
+      },
+      {
+        "id": "sinav001-s048-e",
+        "harf": "E",
+        "gorsel": "img/s048-e.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 2 sütun 4. İşaret, sıra 3 sütun 2. İşaret, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0010011101000010"
+      },
+      {
+        "id": "sinav001-s048-f",
+        "harf": "F",
+        "gorsel": "img/s048-f.svg",
+        "sesli_metin": "İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 3. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 4. İşaret, sıra 4 sütun 3",
+        "koordinatlar": null,
+        "model": "0110001001010010"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Aynı hizadaki parça, hedefi döndürülmeden tamamlamalı. Hangi parça uyar?",
+    "sesli_yonerge": "Aynı hizadaki parça, hedefi döndürülmeden tamamlamalı. Hangi parça uyar? Hedef. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 1 sütun 3. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 2. İşaret, sıra 2 sütun 3. İşaret, sıra 2 sütun 4. İşaret, sıra 3 sütun 2. İşaret, sıra 3 sütun 3. İşaret, sıra 3 sütun 4. İşaret, sıra 4 sütun 3. İşaret, sıra 4 sütun 4. Yerleştirilen. İşaret, sıra 1 sütun 1. İşaret, sıra 1 sütun 2. İşaret, sıra 2 sütun 1. İşaret, sıra 2 sütun 4. İşaret, sıra 3 sütun 3. İşaret, sıra 4 sütun 4.",
+    "aciklama": "Satırları sırayla izleyerek yerleştirilmiş kareleri hedefin üstüne koyduğunu düşün. Boş kalması gereken yerleri de işaretle. Seçilen parça yalnız eksikleri doldurmalı, dışarı taşmamalı.",
+    "ikinci_ipucu": "En alt sırada sağ uç zaten dolu. Hedefin alt satırında onun solunda hangi hücre dolu kalmalı?",
+    "cozum": "Birinci satırın üçüncü karesi, ikinci satırın orta ikilisi, üçüncü satırın ikinci ve dördüncü kareleri ile en alttaki üçüncü kare eksik.",
+    "genel_taktik": "Her satırda yalnızca hedefte dolu ve mevcutta boş olan hücreyi seç.",
+    "mantik_kurali": {
+      "aile": "butun",
+      "aciklama": "Sabit hizalı iki dolu hücre kümesi ayrık ve hedefe tam eşit olmalı."
+    },
+    "uretim_parametreleri": {
+      "op": "piece",
+      "target": "1110111101110011",
+      "given": "1100100100100001",
+      "wrong": [
+        "0010011001100110",
+        "0010011001011000",
+        "0010011101000010",
+        "0110001001010010",
+        "0010111001010000"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "c880781024d749ce031b9796a2f4dad6f562715172ea5f6c90455fb454851ddb",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s049",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 49,
+    "tur": "Mantıksal çıkarım ve sınıflandırma",
+    "zorluk": "orta",
+    "gorsel": "img/s049.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s049-a",
+        "harf": "A",
+        "gorsel": "img/s049-a.svg",
+        "sesli_metin": "üçgen",
+        "koordinatlar": null,
+        "model": "T"
+      },
+      {
+        "id": "sinav001-s049-b",
+        "harf": "B",
+        "gorsel": "img/s049-b.svg",
+        "sesli_metin": "daire",
+        "koordinatlar": null,
+        "model": "C"
+      },
+      {
+        "id": "sinav001-s049-c",
+        "harf": "C",
+        "gorsel": "img/s049-c.svg",
+        "sesli_metin": "artı",
+        "koordinatlar": null,
+        "model": "X"
+      },
+      {
+        "id": "sinav001-s049-d",
+        "harf": "D",
+        "gorsel": "img/s049-d.svg",
+        "sesli_metin": "beşgen",
+        "koordinatlar": null,
+        "model": "P"
+      }
+    ],
+    "dogru": "D",
+    "orijinal_yonerge": "Üçgen birinci, daire dördüncü. Artı üçgenin hemen yanında. Üçüncü yere hangi şekil gelir?",
+    "sesli_yonerge": "Üçgen birinci, daire dördüncü. Artı üçgenin hemen yanında. Üçüncü yere hangi şekil gelir? Kullanılan kartlar. daire, beşgen, artı, üçgen.",
+    "aciklama": "Önce iki uca kesin bilgileri yerleştir. Üçgen başta olduğunda ona komşu olan boş yeri bul. En son hangi işareti henüz kullanmadığını tek tek say.",
+    "ikinci_ipucu": "İlk yerin solunda başka bir kutu yok. Üçgenin hemen yanında bulunan kart hangi boş yere gidebilir?",
+    "cozum": "Üçgenden hemen sonra artı gelir. Son kutu daireye ait. Üçüncü yer boş kalan beşgenindir.",
+    "genel_taktik": "Kenar konumdaki bir öğenin tek komşusu olduğunu hatırla.",
+    "mantik_kurali": {
+      "aile": "mantik",
+      "aciklama": "Uç yerler ve komşuluk altında üçüncü konumu belirle."
+    },
+    "uretim_parametreleri": {
+      "symbols": "CPXT",
+      "clues": [
+        [
+          "T",
+          "at",
+          1
+        ],
+        [
+          "C",
+          "at",
+          4
+        ],
+        [
+          "X",
+          "next",
+          "T"
+        ]
+      ],
+      "position": 3,
+      "wrong": [
+        "C",
+        "X",
+        "T"
+      ]
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "cca48d9c2cc11c256e1615e11a8e0376b4b2ec80c112a170469d16bc6fd55076",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  },
+  {
+    "id": "sinav001-s050",
+    "icerik_turu": "olusturulan_sinav",
+    "sinav_id": "sinav001",
+    "icerik_surumu": 1,
+    "degerlendirme_surumu": 1,
+    "orijinal_soru_no": 50,
+    "tur": "Yön bulma ve şifre çözme",
+    "zorluk": "orta",
+    "gorsel": "img/s050.svg",
+    "soru_govdesi": null,
+    "siklar": [
+      {
+        "id": "sinav001-s050-a",
+        "harf": "A",
+        "gorsel": "img/s050-a.svg",
+        "sesli_metin": "hilal, baklava, altıgen, altıgen",
+        "koordinatlar": null,
+        "model": "LDHH"
+      },
+      {
+        "id": "sinav001-s050-b",
+        "harf": "B",
+        "gorsel": "img/s050-b.svg",
+        "sesli_metin": "hilal, baklava, altıgen, baklava",
+        "koordinatlar": null,
+        "model": "LDHD"
+      },
+      {
+        "id": "sinav001-s050-c",
+        "harf": "C",
+        "gorsel": "img/s050-c.svg",
+        "sesli_metin": "hilal, altıgen, baklava, baklava",
+        "koordinatlar": null,
+        "model": "LHDD"
+      },
+      {
+        "id": "sinav001-s050-d",
+        "harf": "D",
+        "gorsel": "img/s050-d.svg",
+        "sesli_metin": "altıgen, baklava, hilal, baklava",
+        "koordinatlar": null,
+        "model": "HDLD"
+      },
+      {
+        "id": "sinav001-s050-e",
+        "harf": "E",
+        "gorsel": "img/s050-e.svg",
+        "sesli_metin": "hilal, baklava, altıgen, kare",
+        "koordinatlar": null,
+        "model": "LDHS"
+      },
+      {
+        "id": "sinav001-s050-f",
+        "harf": "F",
+        "gorsel": "img/s050-f.svg",
+        "sesli_metin": "kare, baklava, altıgen, baklava",
+        "koordinatlar": null,
+        "model": "SDHD"
+      }
+    ],
+    "dogru": "B",
+    "orijinal_yonerge": "Her sayının karşısındaki işareti kullan. 7, 4, 2, 4 şifresini hangi şekiller sırayla gösterir?",
+    "sesli_yonerge": "İki altıgen, dört baklava, altı kare ve yedi hilal ile eşleşiyor. Yedi, dört, iki, dört şifresini hangi şekiller sırayla gösterir?",
+    "aciklama": "Sayıları birer birer soldan sağa oku ve tabloya her sayı için yeniden bak. Aynı sayı tekrar geldiğinde öncekiyle aynı şekli kullan. Şifrenin sırasını hiç değiştirme.",
+    "ikinci_ipucu": "Dört sayısı iki kez var. Seçeneğinin ikinci ve son simgesi birbiriyle aynı mı diye kontrol et.",
+    "cozum": "Yedi hilal, dört baklava, iki altıgendir. Şifre hilal, baklava, altıgen, baklava olarak yazılır.",
+    "genel_taktik": "Bir şifrede eşit işaretlerin eşit karşılığı olduğunu denetle.",
+    "mantik_kurali": {
+      "aile": "yon",
+      "aciklama": "Dört ayrı simgeli bire bir yerine koyma şifresi."
+    },
+    "uretim_parametreleri": {
+      "op": "code",
+      "code": {
+        "2": "H",
+        "4": "D",
+        "6": "S",
+        "7": "L"
+      },
+      "digits": [
+        7,
+        4,
+        2,
+        4
+      ],
+      "wrong": [
+        "LDHS",
+        "LHDD",
+        "SDHD",
+        "LDHH",
+        "HDLD"
+      ],
+      "count": 6
+    },
+    "gosterilen_model": null,
+    "seed": 602026,
+    "fingerprint": "3bfc52fbdc0e693766c8bb8d7c3de866d4efd0b0b61d4afe46ec0f6c9a3d84ca",
+    "dogrulama_yontemi": "Bağımsız seçenek taraması",
+    "dogrulama_durumu": "programatik_onayli",
+    "dogrulama_notu": "Bütün seçenekler tarandı. Tek doğru sonuç bulundu."
+  }
+]
