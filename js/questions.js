@@ -3,7 +3,7 @@ import {activeClock, countdown} from './exam.js';
 import {attempt, flag, recordFor, remember, useHelp} from './progress.js';
 import {getData, change, progressGroup} from './storage.js';
 import {scorable} from './lessons.js';
-import {speak, stopSpeech} from './speech.js';
+import {speak, stopSpeech, playTeacher} from './speech.js';
 import {sessionUrl} from './router.js';
 
 const rates = [0, 30, 45, 60, 90, 120];
@@ -148,7 +148,6 @@ export function mountSession(root, lesson, sequence, options) {
     function closeTeacher() {
       stopSpeech();
       teacher.hidden = true;
-      teach.setAttribute('aria-expanded', 'false');
       hint.setAttribute('aria-expanded', 'false');
     }
     function showTeacher(control, kind, title, text) {
@@ -161,9 +160,16 @@ export function mountSession(root, lesson, sequence, options) {
       control.setAttribute('aria-expanded', 'true');
       speak(question.id + kind, text, getData().settings.rate);
     }
-    const teach = button([speakerIcon(), 'Öğret'],
-      () => showTeacher(teach, 'hint', 'Nasıl düşünmeliyim?', [question.sesli_yonerge, question.aciklama].filter(Boolean).join(' ')), true,
-      {'aria-controls': 'teacher', 'aria-expanded': 'false'});
+    const teach = button([speakerIcon(), 'Öğret'], () => {
+      teacher.hidden = true;
+      hint.setAttribute('aria-expanded', 'false');
+      useHelp(question, 'hint');
+      const text = [question.sesli_yonerge, question.aciklama].filter(Boolean).join(' ');
+      playTeacher(question.id + '-teach', question.teacherAudio, text, getData().settings.rate, state => {
+        teach.setAttribute('aria-pressed', String(state === 'playing'));
+        if (state === 'unavailable') feedback.textContent = 'Ses çalınamadı. Tekrar dokunabilirsin.';
+      });
+    }, true, {'aria-pressed': 'false'});
     const hint = button('İpucu', () => showTeacher(hint, 'hint', 'İpucu', question.ikinci_ipucu), false,
       {'aria-controls': 'teacher', 'aria-expanded': 'false'});
     const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, hint, mark);

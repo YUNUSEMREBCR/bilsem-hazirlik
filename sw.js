@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'bilsem:' + scope + ':';
-const shellName = prefix + 'shell-v10';
+const shellName = prefix + 'shell-v11';
 const indexName = prefix + 'lesson-index-v1';
 const at = path => new URL(path, scope).href;
 const shell = [
@@ -65,6 +65,19 @@ async function lessonAsset(request, id) {
   if (name && await caches.has(name)) {
     const cache = await caches.open(name);
     const response = await cache.match(request);
+    if (response && request.headers.has('range') && request.url.endsWith('.mp3')) {
+      const bytes = await response.arrayBuffer();
+      const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.get('range'));
+      if (range) {
+        const start = Number(range[1]);
+        const end = Math.min(range[2] ? Number(range[2]) : bytes.byteLength - 1, bytes.byteLength - 1);
+        if (start > end) return new Response(null, {status: 416, headers: {'Content-Range': 'bytes */' + bytes.byteLength}});
+        return new Response(bytes.slice(start, end + 1), {status: 206, headers: {
+          'Content-Type': 'audio/mpeg', 'Accept-Ranges': 'bytes', 'Content-Length': String(end - start + 1),
+          'Content-Range': 'bytes ' + start + '-' + end + '/' + bytes.byteLength
+        }});
+      }
+    }
     if (response) return response;
   }
   return fetch(request);
@@ -109,7 +122,7 @@ async function cacheLesson(entry, resources) {
     for (const url of new Set(resources)) {
       const response = await fetch(url, {cache: 'reload'});
       const mime = response.headers.get('content-type') ?? '';
-      if (!response.ok || (url.endsWith('.json') ? !mime.includes('json') : !mime.startsWith('image/'))) {
+      if (!response.ok || (url.endsWith('.json') ? !mime.includes('json') : url.endsWith('.mp3') ? !mime.startsWith('audio/') : !mime.startsWith('image/'))) {
         throw new Error('Bir ders dosyası alınamadı. Önceki tam sürüm korunuyor.');
       }
       if (url.endsWith('.json')) await response.clone().json();

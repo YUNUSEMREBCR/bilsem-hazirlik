@@ -27,7 +27,8 @@
       "Örüntü"
     ],
     "yayin_durumu": "hazir",
-    "ders_dosyasi": "dersler/ders001/v1/ders.json"
+    "ders_dosyasi": "dersler/ders001/v1/ders.json",
+    "ses_dizini": "dersler/ders001/v1/ses/"
   },
   {
     "id": "ders002",
@@ -55,7 +56,8 @@
       "Örüntü"
     ],
     "yayin_durumu": "hazir",
-    "ders_dosyasi": "dersler/ders002/v1/ders.json"
+    "ders_dosyasi": "dersler/ders002/v1/ders.json",
+    "ses_dizini": "dersler/ders002/v1/ses/"
   },
   {
     "id": "ders003",
@@ -73,6 +75,7 @@
       "Sözel benzeşim"
     ],
     "yayin_durumu": "hazir",
-    "ders_dosyasi": "dersler/ders003/v1/ders.json"
+    "ders_dosyasi": "dersler/ders003/v1/ders.json",
+    "ses_dizini": "dersler/ders003/v1/ses/"
   }
 ]

@@ -28,6 +28,7 @@
     ],
     "seed": 602026,
     "yayin_durumu": "hazir",
-    "sinav_dosyasi": "olusturulan-sinavlar/sinav001/v1/sinav.json"
+    "sinav_dosyasi": "olusturulan-sinavlar/sinav001/v1/sinav.json",
+    "ses_dizini": "olusturulan-sinavlar/sinav001/v1/ses/"
   }
 ]

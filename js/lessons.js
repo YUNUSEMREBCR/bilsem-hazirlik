@@ -25,7 +25,10 @@ export async function catalog() {
   const byId = new Map();
   for (const entry of [...family, ...published, ...localEntries]) {
     if (!/^ders\d{3,}$/.test(entry.id) || !Number.isInteger(entry.icerik_surumu)) throw new Error('Ders listesi geçersiz.');
-    if (entry.yayin_durumu !== 'hazirlaniyor') byId.set(entry.id, entry);
+    if (entry.yayin_durumu === 'hazirlaniyor') continue;
+    const previous = byId.get(entry.id);
+    const audio = previous?.icerik_surumu === entry.icerik_surumu ? previous.ses_dizini : null;
+    byId.set(entry.id, {...entry, ses_dizini: entry.ses_dizini ?? audio});
   }
   return [...byId.values()].sort((a, b) => a.id.localeCompare(b.id, 'tr', {numeric: true}));
 }
@@ -65,6 +68,7 @@ export async function loadLesson(entry) {
             (generated && (question.icerik_turu !== entry.icerik_turu || !scorable(question)))) throw new Error('Soru içeriği geçersiz.');
         return {
           ...question,
+          teacherAudio: entry.ses_dizini ? contentUrl(entry.ses_dizini + question.id + '.mp3').href : null,
           image: entry.family?.images[question.gorsel] ?? contentUrl(question.gorsel, folder).href,
           body: question.soru_govdesi ? entry.family?.images[question.soru_govdesi] ?? contentUrl(question.soru_govdesi, folder).href : null,
           siklar: question.siklar.map(option => ({...option, image: option.gorsel ? entry.family?.images[option.gorsel] ?? contentUrl(option.gorsel, folder).href : null}))
@@ -73,7 +77,7 @@ export async function loadLesson(entry) {
       const number = Number(entry.id.replace(/^\D+/, ''));
       const ad = generated ? 'Sınav ' + number : 'Ders ' + number + ' — ' + (entry.id === 'ders003' ? 'Benzeşim' : metadata.ad);
       return {...entry, ...metadata, ad, yayin_durumu: entry.yayin_durumu, questions,
-        resources: [metadataUrl.href, questionUrl.href, ...questions.flatMap(q => [q.image, q.body, ...q.siklar.map(s => s.image)]).filter(Boolean)]};
+        resources: [metadataUrl.href, questionUrl.href, ...questions.flatMap(q => [q.image, q.body, q.teacherAudio, ...q.siklar.map(s => s.image)]).filter(Boolean)]};
     })();
     loaded.set(key, request);
     request.catch(() => loaded.delete(key));

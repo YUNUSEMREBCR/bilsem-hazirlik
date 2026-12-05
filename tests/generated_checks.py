@@ -43,6 +43,7 @@ def generated(browser, base, records):
         schema:1, settings:{name:'',rate:0.9}, questions:{}, resume:{ders001:{question:'ders001-s002',at:1}}, exams:[]
       }));
       window.voiceActions = [];
+      window.Audio = class extends Audio { constructor(url) { super(url); window.teacherAudio = this; } };
       speechSynthesis.getVoices = () => [{lang:'tr-TR',localService:true}];
       speechSynthesis.speak = () => voiceActions.push('play');
       speechSynthesis.cancel = () => voiceActions.push('stop');
@@ -58,13 +59,13 @@ def generated(browser, base, records):
     expect(page.locator("#teacher h2")).to_have_text("İpucu")
     assert page.locator("#teacher").bounding_box()["y"] >= page.locator(".question-sheet").evaluate("el => el.getBoundingClientRect().bottom")
     page.get_by_role("button", name="Öğret").tap()
-    expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
-    assert page.evaluate("voiceActions.at(-1)") == "play"
+    expect(page.locator("#teacher")).to_be_hidden()
+    page.wait_for_function("window.teacherAudio?.currentTime > 0 && !teacherAudio.paused")
     page.locator('.choice[value="'+records[0]["dogru"]+'"]').tap()
     page.get_by_role("button",name="Cevabı onayla").tap()
     expect(page.get_by_text("Doğru! Güzel düşündün.")).to_be_visible()
     page.get_by_role("button",name="Sonraki soru").tap()
-    assert page.evaluate("voiceActions.at(-1)") == "stop"
+    assert page.evaluate("teacherAudio.paused")
     saved = page.evaluate("JSON.parse(localStorage.getItem('bilsem-studio'))")
     assert saved["schema"] == 2 and saved["resume"]["ders001"]["question"] == "ders001-s002"
     assert "sinav001-s001" in saved["generated"]["questions"] and not saved["questions"]

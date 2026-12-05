@@ -82,6 +82,7 @@ def first_lesson(browser, base):
     page.on("pageerror", lambda error: problems.append(str(error)))
     page.add_init_script("""(() => {
       window.speechEvents = [];
+      window.Audio = class extends Audio { constructor(url) { super(url); window.teacherAudio = this; } };
       speechSynthesis.getVoices = () => [{lang: 'tr-TR', localService: true}];
       speechSynthesis.speak = () => speechEvents.push('play');
       speechSynthesis.cancel = () => speechEvents.push('stop');
@@ -96,8 +97,8 @@ def first_lesson(browser, base):
     expect(page.get_by_role("dialog")).to_have_count(0)
     expect(page.get_by_role("button", name="Çözümü öğren")).to_have_count(0)
     page.get_by_role("button", name="Öğret").click()
-    expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
-    assert page.evaluate("speechEvents.at(-1)") == "play"
+    expect(page.locator("#teacher")).to_be_hidden()
+    page.wait_for_function("window.teacherAudio?.currentTime > 0 && !teacherAudio.paused")
     page.get_by_role("button", name="A seçeneği").click()
     page.get_by_role("button", name="Cevabı onayla").click()
     expect(page.get_by_text("Bir daha bakıp başka bir seçenek deneyebilirsin.")).to_be_visible()
@@ -106,7 +107,7 @@ def first_lesson(browser, base):
     expect(page.get_by_text("Doğru! Güzel düşündün.")).to_be_visible()
     page.get_by_role("button", name="Sonraki soru").click()
     expect(page.get_by_role("heading", name="Soru 2 / 50")).to_be_visible()
-    assert page.evaluate("speechEvents.at(-1)") == "stop"
+    assert page.evaluate("teacherAudio.paused")
     row = page.evaluate("JSON.parse(localStorage.getItem('bilsem-studio')).questions['ders001-s001']")
     assert row["hint"] and [x["correct"] for x in row["attempts"]] == [False, True]
     page.goto(base + "#/calis/ders001?question=2&set=1")

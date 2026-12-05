@@ -27,3 +27,5 @@
 - Menü seçimi kayıtlı soruyu, ilk girişte birinci soruyu doğrudan açar. Çocuk soru ekranında yalnız Öğret ve İpucu öğretmen desteği sunar. Metinler görselin dışında kalır. Çözüm açıklaması veli incelemesinde yer alır.
 
 Kullanıcı ders001, ders002 ve ders003 için yayın hakkını açıkça doğruladı. Bu üç dersin kırpılmış görselleri ve JSON dosyaları yayımlanabilir. Gelecek kaynakları ayrı değerlendir.
+
+- Öğret düğmesi yalnız ses çalar, yeniden dokununca durur. Hazır ders ve sınavların öğretmen anlatımlarını Türkçe MP3 olarak ses dizinine ekle ve çevrimdışı pakete dahil et.
