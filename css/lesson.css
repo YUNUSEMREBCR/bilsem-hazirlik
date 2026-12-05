@@ -14,3 +14,12 @@
 .review-row summary { cursor: pointer; min-height: 44px; align-content: center; }
 .review-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .review-options figure { margin: 0; text-align: center; border: 1px solid var(--border); border-radius: 8px; padding: 4px; }
+.exam-detail, .exam-list { max-width: 760px; }
+.exam-detail h1, .exam-list h1 { font-size: clamp(1.65rem, 4vw, 2.25rem); }
+.exam-detail .card { padding: 16px; }
+.exam-detail .exam-options { padding-block: 4px; }
+.exam-detail .lesson-intro { gap: 8px; }
+.exam-detail .sets { grid-template-columns: repeat(auto-fit, minmax(min(100%, 124px), 1fr)); }
+.exam-detail .sets a { padding-inline: 6px; font-size: .875rem; }
+.exam-options summary { min-height: 44px; align-content: center; cursor: pointer; font-weight: 650; color: var(--heading); }
+.exam-options > div { padding-block: 8px 12px; }

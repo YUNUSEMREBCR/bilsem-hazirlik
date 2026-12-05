@@ -28,6 +28,11 @@ addEventListener('bilsem-storage-error', () => {
 });
 
 function dashboard(lessons) {
+  if (!lessons.length) {
+    return node('section', {class: 'stack exam-list'}, node('h1', {}, 'PDF Dersleri'),
+      node('div', {class: 'card stack'}, node('p', {}, 'Bu cihazda açılabilir PDF dersi yok.'),
+        node('div', {}, link('Oluşturulan Sınavlara git', '#/sinavlar', true))));
+  }
   const {settings: preferences, resume} = getData();
   const activity = Object.entries(resume).sort((a, b) => b[1].at - a[1].at).find(([id]) => lessons.some(l => l.id === id));
   const current = activity ? lessons.find(lesson => lesson.id === activity[0]) : lessons[0];
@@ -57,8 +62,7 @@ function dashboard(lessons) {
   const totalSolved = completion(allQuestions);
   const repeatCount = allQuestions.filter(question => getData().questions[question.id] && reviewNeeded(question)).length;
   return node('div', {},
-    node('section', {class: 'welcome'}, node('p', {class: 'eyebrow'}, 'Çalışma alanı'), node('h1', {}, headline),
-      node('p', {}, 'Soruları keşfet, düşün ve kendi hızında ilerle.')),
+    node('section', {class: 'welcome'}, node('p', {class: 'eyebrow'}, 'PDF Dersleri'), node('h1', {}, headline)),
     hero,
     node('section', {class: 'library'}, node('h2', {}, 'Ders kütüphanesi'),
       allQuestions.length ? node('p', {class: 'muted'}, totalSolved + '/' + allQuestions.length +
@@ -78,7 +82,7 @@ function detail(lesson) {
     node('option', {value: seconds}, seconds ? seconds + ' saniye' : 'Süresiz')));
   const examScope = node('select', {}, [
     node('option', {value: firstSet}, 'Set ' + firstSet),
-    node('option', {value: 'all'}, 'Tüm ders')
+    node('option', {value: 'all'}, generated ? 'Tüm deneme' : 'Tüm ders')
   ]);
   const status = node('p', {role: 'status', hidden: true});
   const cache = button('Çevrimdışı indir', async () => {
@@ -96,52 +100,51 @@ function detail(lesson) {
       cache.textContent = 'Çevrimdışı kopyayı yenile';
     }
   }).catch(() => {});
-  return node('article', {class: 'stack'},
+  const moreActions = [
+    repeat ? link('Soruları tekrar et', sessionUrl(lesson.id, {repeat: 1})) : null,
+    link(generated ? 'Tüm denemeyi çöz' : 'Tüm dersi çöz', sessionUrl(lesson.id, {all: 1}))
+  ];
+  const map = node('div', {class: 'map'},
+    lesson.questions.map(question => {
+      const [statusKey, statusName] = mapStatus(question);
+      return node('a', {class: 'button', href: sessionUrl(lesson.id, {question: question.orijinal_soru_no}), 'data-status': statusKey,
+        'aria-label': 'Soru ' + question.orijinal_soru_no + ', ' + statusName}, String(question.orijinal_soru_no));
+    }));
+  const examSettings = node('div', {class: 'filters'}, node('label', {}, 'Soru başına süre', timer), node('label', {}, 'Kapsam', examScope),
+    button('Sınav alıştırmasını başlat', () => {
+      const scope = examScope.value === 'all' ? {all: 1} : {set: examScope.value};
+      location.hash = sessionUrl(lesson.id, {...scope, mode: 'exam', sec: timer.value});
+    }));
+  return node('article', {class: generated ? 'stack exam-detail' : 'stack'},
     node('div', {class: 'actions'}, link(generated ? 'Oluşturulan Sınavlar' : 'Tüm dersler', generated ? '#/sinavlar' : '#/')),
-    node('section', {class: 'card lesson-intro'}, node('p', {class: 'eyebrow'}, generated ? 'Özgün karma deneme' : 'Ders ' + Number(lesson.id.slice(4))),
-      node('h1', {}, lesson.ad), node('p', {class: 'muted'}, generated ? examDescription(lesson) : lesson.kaynak_pdf),
+    node('section', {class: 'card lesson-intro'}, generated ? null : node('p', {class: 'eyebrow'}, 'Ders ' + Number(lesson.id.slice(4))),
+      node('h1', {}, lesson.ad), generated ? null : node('p', {class: 'muted'}, lesson.kaynak_pdf),
       node('p', {}, done + ' / ' + total + ' soru tamamlandı'), meter(done, total, 'Ders ilerlemesi'),
       node('div', {class: 'actions'}, resume ? link('Kaldığım yerden devam et', sessionUrl(lesson.id, {question: resume.orijinal_soru_no}), true) :
         link('Alıştırmaya başla', sessionUrl(lesson.id, {set: firstSet}), true),
-        repeat ? link('Soruları tekrar et · ' + repeat, sessionUrl(lesson.id, {repeat: 1})) : null,
-        link(generated ? 'Tüm denemeyi çöz' : 'Tüm dersi çöz', sessionUrl(lesson.id, {all: 1})))),
+        generated ? null : moreActions)),
     node('section', {class: 'card stack'}, node('h2', {}, 'Çalışma setleri'), node('div', {class: 'sets'},
       groups.map((group, index) => node('a', {class: 'button', href: sessionUrl(lesson.id, {set: index + 1})},
         'Set ' + (index + 1) + ' · ' + group[0].orijinal_soru_no + '–' + group.at(-1).orijinal_soru_no,
         node('small', {}, completion(group) + '/' + group.length + ' tamamlandı'))))),
-    node('section', {class: 'card stack'}, node('h2', {}, 'Soru haritası'), node('div', {class: 'map'},
-      lesson.questions.map(question => {
-        const [statusKey, statusName] = mapStatus(question);
-        return node('a', {class: 'button', href: sessionUrl(lesson.id, {question: question.orijinal_soru_no}), 'data-status': statusKey,
-          'aria-label': 'Soru ' + question.orijinal_soru_no + ', ' + statusName}, String(question.orijinal_soru_no));
-      }))),
-    node('section', {class: 'card stack'}, node('h2', {}, 'Sınav gibi çöz'), node('p', {class: 'muted'}, 'Öğretmen yardımı kapalıdır. Sonuç, çalışma bitince görünür. Süreler alıştırma içindir.'),
-      node('div', {class: 'filters'}, node('label', {}, 'Soru başına süre', timer), node('label', {}, 'Kapsam', examScope),
-        button('Sınav alıştırmasını başlat', () => {
-          const scope = examScope.value === 'all' ? {all: 1} : {set: examScope.value};
-          location.hash = sessionUrl(lesson.id, {...scope, mode: 'exam', sec: timer.value});
-        }))),
-    node('section', {class: 'card stack'}, node('h2', {}, 'Çevrimdışı çalışma'), cache, status));
-}
-
-function examDescription(exam) {
-  const date = new Intl.DateTimeFormat('tr-TR', {dateStyle: 'medium', timeZone: 'UTC'}).format(new Date(exam.eklenme_tarihi));
-  const count = exam.zorluk;
-  return exam.soru_sayisi + ' soru · ' + count.baslangic + ' başlangıç, ' + count.orta + ' orta, ' + count.ileri + ' ileri · ' + date;
+    generated ? node('details', {class: 'card exam-options'}, node('summary', {}, 'Diğer seçenekler'),
+      node('div', {class: 'stack'},
+        node('div', {class: 'actions'}, moreActions, cache), status,
+        node('details', {}, node('summary', {}, 'Soru haritası'), map),
+        node('details', {}, node('summary', {}, 'Sınav gibi çöz'), examSettings))) :
+      [node('section', {class: 'card stack'}, node('h2', {}, 'Soru haritası'), map),
+        node('section', {class: 'card stack'}, node('h2', {}, 'Sınav gibi çöz'),
+          node('p', {class: 'muted'}, 'Öğretmen yardımı kapalıdır. Sonuç, çalışma bitince görünür. Süreler alıştırma içindir.'), examSettings),
+        node('section', {class: 'card stack'}, node('h2', {}, 'Çevrimdışı çalışma'), cache, status)]);
 }
 
 function examsPage(exams) {
-  return node('section', {class: 'stack'}, node('h1', {}, 'Oluşturulan Sınavlar'),
-    node('p', {class: 'muted'}, 'Özgün sorularla farklı düşünme yollarını çalış. Bir set seçebilir veya tüm denemeyi çözebilirsin.'),
+  return node('section', {class: 'stack exam-list'}, node('h1', {}, 'Oluşturulan Sınavlar'),
     exams.length ? exams.map(exam => {
       const solved = completion(exam.questions);
-      const resume = exam.questions.find(question => question.id === progressGroup(exam).resume[exam.id]?.question);
       return node('article', {class: 'card stack exam-card'}, node('h2', {}, exam.ad),
-        node('p', {class: 'muted'}, examDescription(exam)),
-        node('div', {class: 'stack'}, node('small', {}, solved + '/' + exam.soru_sayisi + ' tamamlandı'),
-          meter(solved, exam.soru_sayisi, exam.ad + ' ilerlemesi')),
-        node('div', {class: 'actions'}, link('Denemeyi aç', '#/sinav/' + exam.id, !resume),
-          resume ? link('Devam et', sessionUrl(exam.id, {question: resume.orijinal_soru_no}), true) : null));
+        node('p', {class: 'muted'}, solved ? solved + '/' + exam.soru_sayisi + ' tamamlandı' : exam.soru_sayisi + ' soru'),
+        node('div', {}, link('Denemeyi aç', '#/sinav/' + exam.id, true)));
     }) : node('p', {}, 'Hazır denemeler burada görünecek.'));
 }
 
@@ -174,10 +177,13 @@ async function render() {
   try {
     if (page === 'ayarlar') { app.replaceChildren(settings(render)); return; }
     if (generated || page === 'veli') {
-      examEntries ??= await examCatalog().catch(error => {
-        if (generated) throw error;
-        return [];
-      });
+      if (!examEntries || page === 'sinavlar' || page === 'sinav') {
+        examEntries = await examCatalog().catch(error => {
+          if (examEntries) return examEntries;
+          if (generated) throw error;
+          return [];
+        });
+      }
     }
     if (!generated && !haveCatalog) {
       entries = await catalog();

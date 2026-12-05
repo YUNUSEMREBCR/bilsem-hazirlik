@@ -21,5 +21,5 @@
 .network { color: var(--warning-text); }
 .metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 175px),1fr)); gap: 12px; }
 .metrics strong { color: var(--heading); display: block; font-size: 1.5rem; }
-.exam-card { border-top: 3px solid var(--primary); }
+.exam-card { padding: 16px; gap: 8px; }
 .exam-card p { margin: 0; }
