@@ -1,0 +1,2802 @@
+[
+  {
+    "orijinal_soru_no": 1,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.027,
+      0.15104166666666666,
+      0.5,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s001.png",
+    "id": "ders002-s001",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki şekil saat yönünde 90° döndürülürse hangisi elde edilir?",
+    "sesli_yonerge": "Soldaki şekil saat yönünde 90° döndürülürse hangisi elde edilir?",
+    "siklar": [
+      {
+        "id": "ders002-s001-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s001-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s001-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s001-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Zihinsel döndürme",
+    "aciklama": "Mavi karelerin arasında turuncu kareyi başlangıç işareti olarak seç. Şekli ok yönünde çeyrek tur döndürdüğünde rengin ve kısa kolların yeni yerlerini birlikte izle.",
+    "ikinci_ipucu": "Solda dışarı çıkan mavi karenin çevirince nasıl yer değiştirdiğini gözünde canlandır. Yalnız turuncu kareye bakmak yetmeyebilir.",
+    "cozum": "Saat yönünde çeyrek turda turuncu sağ alta geçer. Mavi kolların yeni düzeni B’deki şekille aynıdır.",
+    "genel_taktik": "Renkli bir kareyle kısa çıkıntıyı birlikte takip et.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 2,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.5,
+      0.15104166666666666,
+      0.973,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s002.png",
+    "id": "ders002-s002",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "sesli_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s002-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s002-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s002-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s002-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Örüntü",
+    "aciklama": "İlk üç şekli sesli söyle, sonra sıradaki üç şekille karşılaştır. Şekil sırası tekrar ederken pembenin ve mavinin hangi adımlarda geldiğini de ayrı ayrı izle.",
+    "ikinci_ipucu": "İlk iki dairenin renklerine bak. Aynı şekil üçüncü kez göründüğünde renk sırası kaldığı yerden nasıl döner?",
+    "cozum": "Şekiller daire, kare, üçgen diye döner. Renkler pembe, mavi diye sırayla gider. Sonraki şekil pembe dairedir. Cevap D.",
+    "genel_taktik": "Adı ve rengi iki ayrı sıra olarak düşün.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 3,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.027,
+      0.3080357142857143,
+      0.5,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s003.png",
+    "id": "ders002-s003",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Sayı dizisinde soru işareti yerine hangi sayı gelmelidir?",
+    "sesli_yonerge": "Sayı dizisinde soru işareti yerine hangi sayı gelmelidir? Bir, üç, altı, on, on beş, soru işareti.",
+    "siklar": [
+      {
+        "id": "ders002-s003-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "18",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s003-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "20",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s003-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "21",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s003-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "25",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Sayı dizileri",
+    "aciklama": "Sayıların her biri bir öncekinden daha büyük. Bir sayıdan sonrakine geçerken kaç adım attığını bul. Bu adımların kendisi nasıl bir sıra yapıyor, incele.",
+    "ikinci_ipucu": "Altıdan ona geçerken kaç eklenmiş? Ondan on beşe geçerken eklenenle karşılaştır.",
+    "cozum": "Birden üçe iki, sonra üç, dört ve beş eklenir. Sonraki artış altıdır. 15 + 6 = 21, cevap C.",
+    "genel_taktik": "Sayıdan sayıya alınan yolu say.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 4,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.5,
+      0.3080357142857143,
+      0.973,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s004.png",
+    "id": "ders002-s004",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Şekildeki boşluğu döndürmeden tam olarak dolduran parça hangisidir?",
+    "sesli_yonerge": "Şekildeki boşluğu döndürmeden tam olarak dolduran parça hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s004-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s004-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s004-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s004-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Parça-bütün",
+    "aciklama": "Kesik çizginin içindeki boş kareleri üst ve alt sıra olarak incele. Turuncu parçaları olduğu yönde üstlerine koyduğunu düşün. Dolu kareye denk gelen parçayı ele.",
+    "ikinci_ipucu": "Alt sıranın boş karesi solda mı, sağda mı? Parçayı çevirmeden bu konumu koru.",
+    "cozum": "Boşluğun üstünde iki kare, altında sağda bir kare var. A bu üç yeri çevrilmeden doldurur.",
+    "genel_taktik": "Parçanın yönü değişmeden boş dizilişi say.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 5,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.027,
+      0.4642857142857143,
+      0.5,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s005.png",
+    "id": "ders002-s005",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki kaktüsün gölgesi hangisidir?",
+    "sesli_yonerge": "Soldaki kaktüsün gölgesi hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s005-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s005-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s005-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s005-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Gölge",
+    "aciklama": "Kaktüsün kollarından biri daha yüksekte duruyor. Saksının dış kenarına, kolların seviyesine ve çiçeğin oluşturduğu yuvarlak tepeye seçeneklerde birlikte bak.",
+    "ikinci_ipucu": "Bizim solumuzdaki kolu önce bul. Gölgede bu kolu gördükten sonra sağ kol ve çiçeği de doğrula.",
+    "cozum": "Soldaki kol daha yüksek, sağdaki kol daha alçak ve tepede yuvarlak bir çiçek var. Bu üç özellik C’de var.",
+    "genel_taktik": "Yükseklikleri ve tepeyi ayrı kontrol et.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 6,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.5,
+      0.4642857142857143,
+      0.973,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s006.png",
+    "id": "ders002-s006",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "sesli_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s006-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s006-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s006-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s006-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Görsel benzeşim",
+    "aciklama": "Soldaki kare ile dairenin hangisinin içeride olduğunu bul. Oktan sonra aynı iki şekli yeniden ara. Yeşil üçgenle kırmızı daire için aynı değişikliği düşün.",
+    "ikinci_ipucu": "Sarı daire büyüyüp dışarı çıkınca sarı renk kendisiyle birlikte mi kalmış? Yeni ikilide de renkleri şekle bağla.",
+    "cozum": "İçteki şekil büyüyüp dışa, dıştaki küçülüp içe geçer. Kırmızı dairenin içine yeşil üçgen gelir. Cevap B.",
+    "genel_taktik": "İç ve dış konumla boyutu eşleştir.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 7,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.027,
+      0.6205357142857143,
+      0.5,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s007.png",
+    "id": "ders002-s007",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Çocuk okları sırayla takip ederse (her ok 1 kare) nereye ulaşır?",
+    "sesli_yonerge": "Çocuk okları sırayla takip ederse nereye ulaşır? Her ok bir kare. Sağa, sağa, aşağı, aşağı, sola.",
+    "siklar": [
+      {
+        "id": "ders002-s007-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Ay",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s007-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Balık",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s007-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Kalp",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s007-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Yıldız",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Yön bulma",
+    "aciklama": "Sol üstteki çocuktan başla ve her kırmızı ok için yalnız bir komşu kareye geç. Son oka gelene kadar geçtiğin resimlerde durup cevap seçme.",
+    "ikinci_ipucu": "İki sağ ve iki aşağıdan sonra hâlâ bir ok kalıyor. En son oku yeni ulaştığın kareden uygula.",
+    "cozum": "İki sağ ve iki aşağı çocuğu aya götürür. Son okla bir sola gidince kalbe ulaşır. Cevap C.",
+    "genel_taktik": "Dizi bittikten sonra durduğun resmi oku.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 8,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.5,
+      0.6205357142857143,
+      0.973,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s008.png",
+    "id": "ders002-s008",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdaki şekillerden hangisi diğerlerinden farklıdır?",
+    "sesli_yonerge": "Aşağıdaki şekillerden hangisi diğerlerinden farklıdır?",
+    "siklar": [
+      {
+        "id": "ders002-s008-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s008-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s008-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s008-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Sınıflandırma",
+    "aciklama": "Her şekil için önce kenar sayısını, sonra siyah nokta sayısını bul. Üçgende ve karede bu iki sayının ilişkisini kontrol edip diğer şekillerde de aynı ilişkiyi ara.",
+    "ikinci_ipucu": "Beşgen ile altıgenin noktaları ilk bakışta benzer. Her noktanın üzerinden bir kez geçerek say.",
+    "cozum": "Üçgenin üç, karenin dört, beşgenin beş noktası var. Altıgen altı kenarlı ama beş noktalı. Cevap D.",
+    "genel_taktik": "İki farklı özelliği sayıp eşleştir.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 9,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.027,
+      0.7775297619047619,
+      0.5,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s009.png",
+    "id": "ders002-s009",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki kartın tıpatıp aynısı hangisidir?",
+    "sesli_yonerge": "Soldaki kartın tıpatıp aynısı hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s009-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s009-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s009-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s009-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Görsel dikkat",
+    "aciklama": "Büyük kartı satır satır oku. Köşelerdeki renkleri birer işaret gibi kullan ve ortadaki noktanın yerini kontrol et. Boş kalan karelere de bakmayı unutma.",
+    "ikinci_ipucu": "Sol alt ve sağ alt köşedeki iki farklı renkle başla. İkisi de uyuyorsa kırmızı noktanın bulunduğu kareye bak.",
+    "cozum": "A’da renklerin ve boş hücrelerin hepsi aynı yerde. Özellikle kırmızı tam ortada ve sağ alt köşe sarıdır.",
+    "genel_taktik": "Köşelerden sonra merkezi ve boş yerleri karşılaştır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 10,
+    "kaynak_sayfa": 2,
+    "kaynak_kirpim": [
+      0.5,
+      0.7775297619047619,
+      0.973,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s010.png",
+    "id": "ders002-s010",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Teraziler dengededir. 1 küp kaç yıldıza eşittir?",
+    "sesli_yonerge": "Teraziler dengededir. Bir küp kaç yıldıza eşittir? İlk terazide bir küp ile iki top dengede. İkinci terazide bir top ile üç yıldız dengede.",
+    "siklar": [
+      {
+        "id": "ders002-s010-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "5",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s010-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "6",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s010-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "3",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s010-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "8",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Terazi ve denge",
+    "aciklama": "Önce küpün karşısındaki mavi topları say. Diğer terazide bir mavi topu hangi parçalarla değiştirebileceğini bul. Her topa aynı değişimi uygulamayı dene.",
+    "ikinci_ipucu": "İkinci terazide bulduğun yıldız sayısı tek top içindir. Birinci terazide tek top mu, birden çok top mu var?",
+    "cozum": "Bir küp iki topa, her top üç yıldıza denk. İki grup üç yıldız altı eder. Cevap B.",
+    "genel_taktik": "Bir ara birimi eşit gruplarla değiştir.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 11,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.027,
+      0.15104166666666666,
+      0.5,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s011.png",
+    "id": "ders002-s011",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Kutulardaki kurala göre soru işareti yerine hangi sayı gelmelidir?",
+    "sesli_yonerge": "Kutulardaki kurala göre soru işareti yerine hangi sayı gelmelidir? Birinci kutuda üstte iki ve üç, altta altı var. İkincide dört ve iki, altta sekiz var. Üçüncüde beş ve üç, altta soru işareti var.",
+    "siklar": [
+      {
+        "id": "ders002-s011-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "12",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s011-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "8",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s011-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "18",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s011-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "15",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Sayısal mantık",
+    "aciklama": "Her kutuda üstte iki sayı ve altta tek sayı var. İlk kutuda işe yarayan işlemi bulup ikinci kutuda da çalışıp çalışmadığını dene.",
+    "ikinci_ipucu": "İki ve üçün toplamı alttaki sayıya uymuyorsa, üç tane ikilik grubu düşün. Aynısını ikinci kutuya uygula.",
+    "cozum": "Alttaki sayı üstteki sayıların çarpımı. 2 × 3 = 6 ve 4 × 2 = 8. Beş kere üç on beş eder. Cevap D.",
+    "genel_taktik": "İşlemi iki örnekte yokla.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 12,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.5,
+      0.15104166666666666,
+      0.973,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s012.png",
+    "id": "ders002-s012",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki kart saat yönünün tersine 90° döndürülürse hangisi elde edilir?",
+    "sesli_yonerge": "Soldaki kart saat yönünün tersine 90° döndürülürse hangisi elde edilir?",
+    "siklar": [
+      {
+        "id": "ders002-s012-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s012-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s012-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s012-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Zihinsel döndürme",
+    "aciklama": "Kartı çevirmeden önce yıldızın, pembe dairenin ve mavi karenin hücrelerini fark et. Üçü birlikte çeyrek tur dönse de birbirine göre uzaklıkları aynı kalır.",
+    "ikinci_ipucu": "Yıldız sol üstte başlıyor. Çevirince hangi kenar boyunca ilerlediğini bul, mavi karenin karşı kenar durumunu da sınamayı unutma.",
+    "cozum": "Saat yönünün tersine çeyrek turda yıldız sol alta, pembe daire sol üste, mavi kare sağ ortaya gelir. Cevap A.",
+    "genel_taktik": "Üç işaretin hepsinin yeni yerini kontrol et.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 13,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.027,
+      0.3080357142857143,
+      0.5,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s013.png",
+    "id": "ders002-s013",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki sulama kabının gölgesi hangisidir?",
+    "sesli_yonerge": "Soldaki sulama kabının gölgesi hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s013-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s013-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s013-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s013-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Gölge",
+    "aciklama": "Sulama kabının tutma yerini ve suyun çıktığı boruyu dış çizgide bul. Borunun ucunun yükseldiği tarafı ve kulpun içindeki boşluğu seçeneklerde karşılaştır.",
+    "ikinci_ipucu": "Ağız sağda olsa bile her seçenekte aynı uzunlukta değil. Kabın tepesinin ne kadar üstüne çıktığına bak.",
+    "cozum": "Kulp solda ve içi açık. Uzun su ağzı sağa ve yukarı uzanır. B’de ikisi de bu düzende.",
+    "genel_taktik": "Gölgenin boşluklarını ve çıkıntılarını birlikte incele.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 14,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.5,
+      0.3080357142857143,
+      0.973,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s014.png",
+    "id": "ders002-s014",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Mavi parçaya hangi turuncu parça döndürülmeden eklenirse tam bir kare oluşur?",
+    "sesli_yonerge": "Mavi parçaya hangi turuncu parça döndürülmeden eklenirse tam bir kare oluşur?",
+    "siklar": [
+      {
+        "id": "ders002-s014-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s014-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s014-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s014-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Parça-bütün",
+    "aciklama": "Mavi parçanın en uzun alt kenarına bakıp tamamlanacak karenin genişliğini düşün. Sonra yukarıdaki eksik kareleri satır satır say ve turuncu parçaların yönünü kontrol et.",
+    "ikinci_ipucu": "En üst iki sırada eksik yerlerin biçimleri aynı. Bir alt sırada sağ uçta kaç boşluk kaldığına bak.",
+    "cozum": "Sağ üstte ikiye iki boş blok ve onun altında sağda tek boş kare bulunuyor. D’nin şekli bu beş kareye uyar.",
+    "genel_taktik": "Dış sınırı tamamla, taşan parçayı ele.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 15,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.027,
+      0.4642857142857143,
+      0.5,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s015.png",
+    "id": "ders002-s015",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdakilerden hangisi kutunun içinde yoktur?",
+    "sesli_yonerge": "Aşağıdakilerden hangisi kutunun içinde yoktur?",
+    "siklar": [
+      {
+        "id": "ders002-s015-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s015-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s015-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s015-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Görsel dikkat",
+    "aciklama": "Her seçenekte önce şekli, sonra rengi söyle. Kutuda aynı biçimde başka renkli bir şekil görürsen onu eşleşme saymadan tam aynı olanı aramaya devam et.",
+    "ikinci_ipucu": "Kutunun içinde iki yıldız olduğunu fark et. Aradığın yıldızın rengiyle bu ikisinin renklerini karşılaştır.",
+    "cozum": "Kutuda mavi ve yeşil yıldızlar var. Pembe şekil kalp, pembe yıldız yok. Cevap C.",
+    "genel_taktik": "Eşleşme için renk ve biçimi beraber doğrula.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 16,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.5,
+      0.4642857142857143,
+      0.973,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s016.png",
+    "id": "ders002-s016",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Robot kırmızı ok yönüne bakıyor. Komutları sırayla uygularsa hangi resme ulaşır?",
+    "sesli_yonerge": "Robot kırmızı ok yönüne bakıyor. Komutları sırayla uygularsa hangi resme ulaşır? İki kare ileri, sağa dön, iki kare ileri.",
+    "siklar": [
+      {
+        "id": "ders002-s016-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Top",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s016-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Yıldız",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s016-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Ay",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s016-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Ev",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Yön bulma",
+    "aciklama": "Robotun üstündeki kırmızı ok ilk baktığı yönü gösteriyor. İki kare ilerle, sonra bulunduğun karede sağına dön. Son iki kareyi yeni baktığın yönde say.",
+    "ikinci_ipucu": "Sağa dönmek olduğu kareyi değiştirir mi? Dönüş kartından sonra ayrı olarak iki adım say.",
+    "cozum": "Robot iki yukarı gidince elmaya ulaşır, sağa dönüp iki kare gidince yıldızda durur. Cevap B.",
+    "genel_taktik": "Yerinde dönüşle ilerleme adımını ayır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 17,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.027,
+      0.6205357142857143,
+      0.5,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s017.png",
+    "id": "ders002-s017",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "sesli_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s017-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s017-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s017-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s017-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Örüntü",
+    "aciklama": "Kırmızı noktanın her yeni kutuda hangi köşeye gittiğini takip et. Arka planın beyaz ya da sarı oluşunu ayrı bir sıraymış gibi kontrol et.",
+    "ikinci_ipucu": "Beşinci kutuyla birinci kutuyu karşılaştır. Nokta ve arka plan eşleşiyorsa bundan sonraki adımı hangi eski kutudan hatırlayabilirsin?",
+    "cozum": "Kırmızı nokta saat yönünde köşeleri geziyor, zemin beyazla sarı arasında değişiyor. Altıncı kutu sarı ve nokta sağ üstte. Cevap A.",
+    "genel_taktik": "Döngü başa dönünce önceki aynı adıma bak.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 18,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.5,
+      0.6205357142857143,
+      0.973,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s018.png",
+    "id": "ders002-s018",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "sesli_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s018-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s018-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s018-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s018-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Görsel benzeşim",
+    "aciklama": "İlk okta üçgenin biçimine, rengine ve sayısına bak. Bazı özellikler değişirken bazıları kalabilir. Sağdaki tek daireye hangi değişikliklerin uygulanacağını ayrı ayrı düşün.",
+    "ikinci_ipucu": "Solda kırmızı grup kaç şekilden oluşuyor, sağa geçince kaç şekil oluyor? Yeni daire grubunun rengini de karşılaştır.",
+    "cozum": "Bir kırmızı üçgen iki mavi üçgene dönüşüyor. Aynı kural bir kırmızı daireyi iki mavi daire yapar. Cevap C.",
+    "genel_taktik": "Biçimi koruyup değişen özellikleri uygula.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 19,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.027,
+      0.7775297619047619,
+      0.5,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s019.png",
+    "id": "ders002-s019",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Üç şekil aynı kartın döndürülmüş hâlidir. Farklı olan hangisidir?",
+    "sesli_yonerge": "Üç şekil aynı kartın döndürülmüş hâlidir. Farklı olan hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s019-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s019-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s019-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s019-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Zihinsel döndürme",
+    "aciklama": "Mor köşe üçgenini işaret kabul et ve kartların hepsini zihninde aynı yöne getir. Turuncu noktanın mor köşeye göre hangi tarafta durduğunu kontrol et.",
+    "ikinci_ipucu": "Bir kartı çevirince mor köşeyle noktanın komşuluğu kalır ama yerleri yön değiştirir. Nokta mor köşenin öbür tarafına geçmiş olabilir mi?",
+    "cozum": "A çevrilince C ve D elde edilir. B aynı dönüşlerden çıkmaz, çünkü mor köşe ile noktanın sırası aynalanmıştır.",
+    "genel_taktik": "Karşılaştırmadan önce işaretli köşeleri hizala.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 20,
+    "kaynak_sayfa": 3,
+    "kaynak_kirpim": [
+      0.5,
+      0.7775297619047619,
+      0.973,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s020.png",
+    "id": "ders002-s020",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Ali, Ece ve Can yan yana üç sandalyede oturuyor. Ortada kim oturuyor?",
+    "sesli_yonerge": "Ali, Ece ve Can yan yana üç sandalyede oturuyor. Ortada kim oturuyor? Sağ ve sol resimdeki yönlere göre. Can en sağda oturuyor. Ali, Ece’nin solunda oturuyor.",
+    "siklar": [
+      {
+        "id": "ders002-s020-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Ece",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s020-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Ali",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s020-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Can",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s020-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Bilinemez",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Mantıksal çıkarım",
+    "aciklama": "Üç sandalyeyi soldan sağa gözünün önüne getir. Yeri doğrudan söylenen kişiyi önce oturt. Kalan iki kişi için sol ve sağ bilgisini kullan.",
+    "ikinci_ipucu": "Can’ın sandalyesini ayırınca geriye iki sandalye kalır. Ali’nin Ece’ye göre hangi tarafta olması gerektiğini yeniden oku.",
+    "cozum": "Can sağda. Ali’nin Ece’nin solunda oturabilmesi için Ali solda, Ece ortada olmalı. Cevap A.",
+    "genel_taktik": "Önce yeri kesin kişiyi yerleştir.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 21,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.027,
+      0.15104166666666666,
+      0.5,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s021.png",
+    "id": "ders002-s021",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Şekilde toplam kaç tane üçgen vardır?",
+    "sesli_yonerge": "Şekilde toplam kaç tane üçgen vardır?",
+    "siklar": [
+      {
+        "id": "ders002-s021-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "5",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s021-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "6",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s021-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "4",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s021-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "3",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Parça-bütün",
+    "aciklama": "Tepeden aşağı inen her çizgi üçgenin bir kenarı olabilir. Alt tarafta iki kenarın arasını izle. Küçük üçgenlerle başlayıp daha geniş olanlara doğru ilerle.",
+    "ikinci_ipucu": "Ortadaki küçük bölmeyi komşusuyla birleştirerek elde edilen üçgeni bul. Bu işlem solda ve sağda aynı biçimde yapılabiliyor mu?",
+    "cozum": "Üç tek bölme, iki tane ikili bölme ve bir bütün üçgen var. Toplam altı üçgen, cevap B.",
+    "genel_taktik": "Bir gruptan diğerine geçerken sınırları izle.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 22,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.5,
+      0.15104166666666666,
+      0.973,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s022.png",
+    "id": "ders002-s022",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "sesli_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s022-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s022-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s022-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s022-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Örüntü",
+    "aciklama": "Mor okların ilkinde uç yukarı bakıyor. Sonrakilerde okun yönü her defasında biraz değişiyor. İlk iki dönüşün yönünü belirle ve aynı miktarda bir dönüş daha yap.",
+    "ikinci_ipucu": "Sağa bakan okla aşağı bakan arasında bir çapraz adım var. Aşağıdan sonra bir tek adımda ne kadar dönmen gerekir?",
+    "cozum": "Ok sağa doğru kırk beşer derece ilerliyor. Aşağıdan sonraki adım sol alta çapraz gider. Cevap C.",
+    "genel_taktik": "Tam köşe dönüşüyle çapraz adımı ayır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 23,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.027,
+      0.3080357142857143,
+      0.5,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s023.png",
+    "id": "ders002-s023",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Piramitte en üstteki kutuya hangi sayı gelmelidir?",
+    "sesli_yonerge": "Piramitte en üstteki kutuya hangi sayı gelmelidir? Her kutudaki sayı, altındaki iki kutudaki sayıların toplamıdır. Alt sıra soldan sağa dört, beş, üç.",
+    "siklar": [
+      {
+        "id": "ders002-s023-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "17",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s023-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "15",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s023-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "12",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s023-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "21",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Sayısal mantık",
+    "aciklama": "Piramidin alt sırasındaki komşu sayıları ikili gruplar halinde düşün. Her grup hemen üstündeki kutuyu doldurur. İki ara kutuyu bulmadan en tepeye çıkma.",
+    "ikinci_ipucu": "Ortadaki beş iki komşuyla da eşleşiyor. Sol ve sağ ara kutuda beşi hangi sayılarla toplarsın?",
+    "cozum": "Sol ara kutu 4 + 5 = 9, sağ ara kutu 5 + 3 = 8. Tepeye 9 + 8 = 17 gelir. Cevap A.",
+    "genel_taktik": "Alt satırdaki komşularla bir üst satırı doldur.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 24,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.5,
+      0.3080357142857143,
+      0.973,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s024.png",
+    "id": "ders002-s024",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Üç parçanın hepsi birer kez kullanılırsa hangi şekil oluşur?",
+    "sesli_yonerge": "Üç parçanın hepsi birer kez kullanılırsa hangi şekil oluşur?",
+    "siklar": [
+      {
+        "id": "ders002-s024-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s024-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s024-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s024-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Parça-bütün",
+    "aciklama": "Üçgeni, mavi kareyi ve ince yeşil parçayı ayrı ayrı say. Her seçenekte bu üç parçanın birer kez bulunduğunu ve aynı biçimde kaldığını kontrol et.",
+    "ikinci_ipucu": "Çatı seçimlerden bazılarında farklı çizilmiş. Yeşil parçayı bulduktan sonra çatının kenarlarını ve üçgen sayısını da karşılaştır.",
+    "cozum": "D’de üçgen çatı, kare gövde ve ince dikdörtgen baca birer kez bulunuyor.",
+    "genel_taktik": "Bir parçayı atlama veya aynı parçayı iki kez sayma.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 25,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.027,
+      0.4642857142857143,
+      0.5,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s025.png",
+    "id": "ders002-s025",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki şemsiyenin gölgesi hangisidir?",
+    "sesli_yonerge": "Soldaki şemsiyenin gölgesi hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s025-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s025-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s025-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s025-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Gölge",
+    "aciklama": "Şemsiyenin kumaşı gölgede tek parça görünür. Tepedeki küçük çubuğa ve sapın altındaki kıvrıma odaklan. İkisi aynı anda eşleşince şemsiyenin genişliğini de kontrol et.",
+    "ikinci_ipucu": "Sapın ucu sola mı sağa mı kıvrılıyor? Benzer kıvrımlı iki seçenekte bu kez tepenin dış çizgisine bak.",
+    "cozum": "Sap solda kanca oluşturur ve kumaşın üstünde ince bir uç vardır. İki ayrıntı A’da birlikte görünür.",
+    "genel_taktik": "Kıvrım yönünü ve küçük ucu birlikte karşılaştır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 26,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.5,
+      0.4642857142857143,
+      0.973,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s026.png",
+    "id": "ders002-s026",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "sesli_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s026-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s026-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s026-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s026-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Görsel benzeşim",
+    "aciklama": "Turuncu boyanın dairenin hangi köşesinden hangi köşesine geçtiğini hayal et. Aynı dönüşü mavi yarısı olan kareye uygularken dış şekli değiştirmeden boyalı kısmı izle.",
+    "ikinci_ipucu": "Turuncu bölge hem yukarıdan aşağıya hem soldan sağa geçmiş. Bu iki değişimin tek bir dönüşle nasıl yapılacağını düşün.",
+    "cozum": "Sol üst bölge sağ alta geçtiğinde şekil yarım tur dönmüş olur. Karenin mavi üst yarısı aynı dönüşle alta geçer. Cevap C.",
+    "genel_taktik": "Dönüşü şeklin tamamına uygula.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 27,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.027,
+      0.6205357142857143,
+      0.5,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s027.png",
+    "id": "ders002-s027",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Kırmızı balonun ipini takip edersen hangi resme ulaşırsın?",
+    "sesli_yonerge": "Kırmızı balonun ipini takip edersen hangi resme ulaşırsın?",
+    "siklar": [
+      {
+        "id": "ders002-s027-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Kalp",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s027-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Güneş",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s027-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Ay",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s027-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Yıldız",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Görsel dikkat",
+    "aciklama": "Kırmızı balonun altından başlayıp çizgiyi parmağınla yavaşça izle. İpler kesiştiğinde parmağını kaldırma. Aynı eğri üzerinde devam ederek çizginin sonlandığı resmi bul.",
+    "ikinci_ipucu": "İlk kesişmede başka bir ipe geçmek kolay. Kesişmeden önce ipin gittiği yöne bakıp aynı eğriyi öbür tarafta sürdür.",
+    "cozum": "Kırmızı balondan başlayan ip, kesişmelerde kendi eğrisinde kalınca yıldızda biter. Cevap D.",
+    "genel_taktik": "Bir kesişmeden çıkarken başladığın çizgiyi kaybetme.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 28,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.5,
+      0.6205357142857143,
+      0.973,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s028.png",
+    "id": "ders002-s028",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki şekil 180° döndürülürse hangisi elde edilir?",
+    "sesli_yonerge": "Soldaki şekil 180° döndürülürse hangisi elde edilir?",
+    "siklar": [
+      {
+        "id": "ders002-s028-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s028-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s028-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s028-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Zihinsel döndürme",
+    "aciklama": "Direği, kırmızı bayrağı ve mavi topu bir kartın üzerinde sabit düşün. Kart baş aşağı dönerken bayrağın yönüyle topun bulunduğu taraf da değişir.",
+    "ikinci_ipucu": "Mavi top başlangıçta direğin alt ucunda. Yarım turdan sonra direğin hangi ucuna geldiğini bul, sonra bayrağı kontrol et.",
+    "cozum": "Mavi top direğin üstüne geçer. Kırmızı bayrak aşağı taşınır ve sola bakar. Bu görünüm B’de vardır.",
+    "genel_taktik": "Parçaların hem yerini hem baktığı yönü döndür.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 29,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.027,
+      0.7775297619047619,
+      0.5,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s029.png",
+    "id": "ders002-s029",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdaki şekillerden hangisi diğerlerinden farklıdır?",
+    "sesli_yonerge": "Aşağıdaki şekillerden hangisi diğerlerinden farklıdır?",
+    "siklar": [
+      {
+        "id": "ders002-s029-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s029-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s029-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s029-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Sınıflandırma",
+    "aciklama": "Şekillerin hepsi içeriden dörde bölünmüş. Bu ortak ayrıntıyı bulunca dış çizgilere dön. Kenarların eğri mi düz mü olduğunu seçenek seçenek karşılaştır.",
+    "ikinci_ipucu": "Bir kenar boyunca parmağını yürüttüğünü düşün. Bazılarında köşeye, birinde ise başladığın yere kadar eğri bir çizgiye rastlarsın.",
+    "cozum": "B’nin dışı yuvarlaktır. Diğer üç şeklin düz kenarları ve köşeleri vardır. Cevap B.",
+    "genel_taktik": "Ortak parçaları gördükten sonra dış çizgiyi incele.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 30,
+    "kaynak_sayfa": 4,
+    "kaynak_kirpim": [
+      0.5,
+      0.7775297619047619,
+      0.973,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s030.png",
+    "id": "ders002-s030",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İpuçlarına göre ben hangi şekilim?",
+    "sesli_yonerge": "İpuçlarına göre ben hangi şekilim? Ben mavi değilim. Ben üçgen değilim. Dört kenarım var.",
+    "siklar": [
+      {
+        "id": "ders002-s030-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s030-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s030-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s030-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Mantıksal çıkarım",
+    "aciklama": "Her ipucu seçenekleri azaltır. Önce renge göre ele, sonra üçgen olup olmadığına bak. Kalanları seçmeden önce son ipucundaki kenar sayısını tek tek kontrol et.",
+    "ikinci_ipucu": "Mavi olmayan her şekil doğru olmayabilir. Kalan adayların kenarlarını parmağınla say.",
+    "cozum": "Mavi kare ilk ipucuna, kırmızı üçgen ikinciye uymaz. Sarı daire dört kenarlı değil. Kırmızı kare kalır. Cevap D.",
+    "genel_taktik": "Bütün koşulları aynı anda sağlayanı bul.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 31,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.027,
+      0.15104166666666666,
+      0.5,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s031.png",
+    "id": "ders002-s031",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Hangisi soldaki şeklin yalnızca döndürülmüş hâlidir?",
+    "sesli_yonerge": "Hangisi soldaki şeklin yalnızca döndürülmüş hâlidir?",
+    "siklar": [
+      {
+        "id": "ders002-s031-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s031-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s031-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s031-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Zihinsel döndürme",
+    "aciklama": "Turuncu karenin yanındaki uzun mavi kolu takip et. Şekli çevirirken kolun sonundan çıkan kısa parçanın hangi tarafa baktığını da gözünde aynı anda çevir.",
+    "ikinci_ipucu": "Uzun kol yatay olduğunda turuncu uçla kısa kolun kopmadığını unutma. Kısa kolun öteki tarafa çıkması bir yansıma olabilir.",
+    "cozum": "Şekli saat yönünde çeyrek tur çevirince turuncu sağ uca gelir ve kısa kol sol uçtan aşağı çıkar. Cevap C.",
+    "genel_taktik": "Bir şeklin dışarı çıkan ucunu başlangıç işareti yap.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 32,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.5,
+      0.15104166666666666,
+      0.973,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s032.png",
+    "id": "ders002-s032",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Tabloda soru işareti yerine hangi şekil gelmelidir?",
+    "sesli_yonerge": "Tabloda soru işareti yerine hangi şekil gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s032-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s032-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s032-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s032-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Matris",
+    "aciklama": "Üç satırda da şekillerle renklerin nasıl yer değiştirdiğini incele. Boş kutunun satırında mavi üçgen ve yeşil daire zaten var. Hangi özelliklerin kullanılmadığını ayrı düşün.",
+    "ikinci_ipucu": "En sağ sütunda üçgen ve daireyi görüyorsun. Bu sütunun eksik şekliyle alt satırın eksik rengini birleştir.",
+    "cozum": "Kare biçimi ve kırmızı renk eksik. Kırmızı kare A’dadır.",
+    "genel_taktik": "Satırla sütunu birden karşılaştır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 33,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.027,
+      0.3080357142857143,
+      0.5,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s033.png",
+    "id": "ders002-s033",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aynı şekiller aynı sayıyı gösterir. Buna göre ■ kaçtır?",
+    "sesli_yonerge": "Aynı şekiller aynı sayıyı gösterir. Buna göre mavi kare kaçtır? Yıldız artı yıldız sekiz. Yıldız artı pembe daire yedi. Pembe daire artı mavi kare on.",
+    "siklar": [
+      {
+        "id": "ders002-s033-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "5",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s033-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "6",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s033-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "8",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s033-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "7",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Sayısal mantık",
+    "aciklama": "İlk satırda iki eş yıldız var. Toplamı ikiye paylaştırıp bir yıldızın sayısını bul. Bunu ikinci satıra taşıyınca son satırda yalnız bir bilinmeyen kalır.",
+    "ikinci_ipucu": "Pembe daire hem ikinci hem üçüncü satırda var. İkinci toplamdan yıldızı çıkarınca dairenin değerini başka yerde kullanabilirsin.",
+    "cozum": "Yıldız dört, daire üçtür. Daire ve mavi kare toplam on olduğuna göre kare yedi. Cevap D.",
+    "genel_taktik": "Aynı simgeyi her satırda aynı sayıyla değiştir.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 34,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.5,
+      0.3080357142857143,
+      0.973,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s034.png",
+    "id": "ders002-s034",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki roket yapılırken aşağıdaki parçalardan hangisi kullanılmamıştır?",
+    "sesli_yonerge": "Soldaki roket yapılırken aşağıdaki parçalardan hangisi kullanılmamıştır?",
+    "siklar": [
+      {
+        "id": "ders002-s034-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s034-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s034-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s034-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Parça-bütün",
+    "aciklama": "Roketin gövdesini, sivri ucunu, yuvarlak penceresini ve kanatlarını ayrı ayrı gör. Sonra seçeneklerden her birini bu parçalardan biriyle eşleştirmeyi dene.",
+    "ikinci_ipucu": "Pencereyi kontrol et. Yuvarlağın çevresi tam kapanıyor mu, bir tarafında düz bir kesik var mı?",
+    "cozum": "Üçgen, tam daire ve dikdörtgen roketin içinde var. Yarım daire görünmüyor. Cevap B.",
+    "genel_taktik": "Kenarların tamamen kapanıp kapanmadığına bak.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 35,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.027,
+      0.4642857142857143,
+      0.5,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s035.png",
+    "id": "ders002-s035",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki kulenin gölgesi hangisidir?",
+    "sesli_yonerge": "Soldaki kulenin gölgesi hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s035-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s035-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s035-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s035-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Gölge",
+    "aciklama": "Kulenin penceresi gölgede kaybolabilir. Üstündeki çıkıntıların sayısını ve bayrağın durduğu köşeyi kullanarak dış çizgisi aynı olan kuleyi bul.",
+    "ikinci_ipucu": "Bayrağı bulduğunda direğin konumuyla bayrağın ucunun yönünü ayrı kontrol et. Sonra tepedeki dişleri say.",
+    "cozum": "Üç diş var ve bayrak sağdan yukarı çıkarak sağa bakıyor. Bu görünüm D’ye uyar.",
+    "genel_taktik": "Küçük çıkıntıları say ve son olarak yönü doğrula.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 36,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.5,
+      0.4642857142857143,
+      0.973,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s036.png",
+    "id": "ders002-s036",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "sesli_yonerge": "İlk iki şekil arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s036-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s036-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s036-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s036-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Görsel benzeşim",
+    "aciklama": "Sarı şeklin ağzı ve küçük gözü aynı hareketle yer değiştiriyor. Önce ağzın ilk yönünden ikinci yönüne nasıl döndüğünü bul, sonra pembe şeklin sivri ucuna uygula.",
+    "ikinci_ipucu": "Ağız sağdan aşağıya gitti. Pembe şeklin sivri köşesi yukarıdan aynı miktarda döndüğünde hangi yana yaklaşır?",
+    "cozum": "Sarı şekil saat yönünde çeyrek tur dönmüş. Yukarı bakan pembe uç bu dönüşle sağa gider. Cevap A.",
+    "genel_taktik": "Belirgin bir yön işaretini aynı turla taşı.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 37,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.027,
+      0.6205357142857143,
+      0.5,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s037.png",
+    "id": "ders002-s037",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Ece yüzü bize dönük duruyor. Ece'nin SAĞ elinde ne var?",
+    "sesli_yonerge": "Ece yüzü bize dönük duruyor. Ece’nin sağ elinde ne var?",
+    "siklar": [
+      {
+        "id": "ders002-s037-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Dondurma",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s037-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Balon",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s037-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Çiçek",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s037-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Hiçbir şey",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Yön bulma",
+    "aciklama": "Resimde Ece ile yüz yüzesin. Bir elin hangi tarafta olduğunu Ece’nin gözünden düşün. Sonra o elin tuttuğu nesneyi seç, yere yakın nesnelere takılma.",
+    "ikinci_ipucu": "Kendini Ece’nin durduğu yere çevir. Senin sağınla ona karşıdan bakan kişinin sağı aynı tarafa mı düşüyor?",
+    "cozum": "Ece bize döndüğünde sağ eli bizim solumuzda görünür. O elinde balon var. Cevap B.",
+    "genel_taktik": "Soruda kimin sağı dendiğine dikkat et.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 38,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.5,
+      0.6205357142857143,
+      0.973,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s038.png",
+    "id": "ders002-s038",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdakilerden hangisi diğerlerinden farklıdır?",
+    "sesli_yonerge": "Aşağıdakilerden hangisi diğerlerinden farklıdır?",
+    "siklar": [
+      {
+        "id": "ders002-s038-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Elma",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s038-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Kiraz",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s038-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Havuç",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s038-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Armut",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Sınıflandırma",
+    "aciklama": "Elma, kiraz, havuç ve armudu görünüşlerine göre değil, mutfakta hangi gruba koyduğuna göre karşılaştır. Üçünün aynı grupta olup olmadığını düşün ve dışarıda kalanı ara.",
+    "ikinci_ipucu": "Bu yiyeceklerden hangilerini meyve tabağında birlikte görebilirsin? Seçeneklerin hepsi bitkiden geliyor ama daha küçük gruplara ayrılabilir.",
+    "cozum": "Elma, kiraz ve armut meyvedir. Havuç sebze olarak kullanılır. Cevap C.",
+    "genel_taktik": "Nesneleri anlamlı bir ortak grupta topla.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 39,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.027,
+      0.7775297619047619,
+      0.5,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s039.png",
+    "id": "ders002-s039",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "İki resim arasında kaç fark vardır?",
+    "sesli_yonerge": "İki resim arasında kaç fark vardır?",
+    "siklar": [
+      {
+        "id": "ders002-s039-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "3",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s039-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "2",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s039-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "4",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s039-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "5",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": null,
+    "tur": "Görsel dikkat",
+    "aciklama": "İlk resimden ikinciye geçerken gökyüzünü, evi ve ağacı ayrı yerlerde kontrol et. Bir ayrıntı kaybolmuş mu, yoksa bulunduğu yerde rengi mi değişmiş diye incele.",
+    "ikinci_ipucu": "Kapıları karşılaştırdıktan sonra ağacın üzerindeki kırmızı meyveleri birlikte incele. Sayma yöntemini seçmeden önce bütün değişikliklere bak.",
+    "cozum": null,
+    "genel_taktik": "Her bölgeyi birer kez karşılaştır.",
+    "dogrulama_durumu": "inceleme_bekliyor",
+    "inceleme_notu": "Anahtar A, elmaların yokluğunu tek değişiklik sayıyor. Ayrı ayrı iki elmanın yokluğu ayrı fark kabul edilirse C de savunulabilir. Kaynak sayma birimini belirtmemiş.",
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 40,
+    "kaynak_sayfa": 5,
+    "kaynak_kirpim": [
+      0.5,
+      0.7775297619047619,
+      0.973,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s040.png",
+    "id": "ders002-s040",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Kutulardan birinde top saklı. Top hangi kutudadır?",
+    "sesli_yonerge": "Kutulardan birinde top saklı. Top hangi kutudadır? Top kırmızı kutuda değil. Top, mavi kutunun hemen yanındaki kutuda.",
+    "siklar": [
+      {
+        "id": "ders002-s040-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Kırmızı",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s040-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Mavi",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s040-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Sarı",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s040-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Yeşil",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Mantıksal çıkarım",
+    "aciklama": "Mavi kutuyu gözünle bul. Onun hemen sağındaki ve solundaki adayları belirle. Diğer ipucunu kullanarak bu iki adaydan hangisinin kalabileceğini düşün.",
+    "ikinci_ipucu": "Kutular yan yana dizilmiş. Aralarında bir kutu daha varsa, o iki kutu hemen yan yana sayılır mı?",
+    "cozum": "Mavinin hemen yanında kırmızı ve sarı var. Kırmızı yasak olduğuna göre top sarıda. Cevap C.",
+    "genel_taktik": "Önce komşuları bul, sonra yasaklı olanı çıkar.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 41,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.027,
+      0.15104166666666666,
+      0.5,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s041.png",
+    "id": "ders002-s041",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Ok, saat yönünde 3 çeyrek tur döndürülürse hangi resmi gösterir?",
+    "sesli_yonerge": "Ok, saat yönünde üç çeyrek tur döndürülürse hangi resmi gösterir?",
+    "siklar": [
+      {
+        "id": "ders002-s041-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Yıldız",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s041-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Kalp",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s041-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Ay",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s041-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Güneş",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Yön bulma",
+    "aciklama": "Okun başlangıçta baktığı resmi bul. Bir çeyrek turun saat yönünde oku bir sonraki resme çevirdiğini düşün. Üç dönüşü birer birer sayarak takip et.",
+    "ikinci_ipucu": "Üstten sağa birinci dönüşü yaptın. Son iki çeyreği üstten yeniden başlatmadan, o yeni yönden sürdür.",
+    "cozum": "Ok yıldızdan kalbe, kalpten aya, aydan güneşe döner. Üçüncü dönüşte güneşe bakar. Cevap D.",
+    "genel_taktik": "Dönüşleri birer birer say.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 42,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.5,
+      0.15104166666666666,
+      0.973,
+      0.3080357142857143
+    ],
+    "gorsel": "img/s042.png",
+    "id": "ders002-s042",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "sesli_yonerge": "Örüntüde soru işareti yerine hangi şekil gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s042-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s042-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s042-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s042-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Örüntü",
+    "aciklama": "Üç şeklin kenarlarını sırayla say. Her adımda yeni bir kenar gelip gelmediğine bak. Sonra kırmızı noktanın göründüğü ve görünmediği kutuları ayrı izle.",
+    "ikinci_ipucu": "Üçgenden sonra nokta kaybolup beşgende geri geliyor. Bir sonraki kutu için kareyle aynı nokta durumunu düşün.",
+    "cozum": "Üç, dört, beş kenardan sonra altı kenar gelir. Nokta bir var bir yok olduğu için sırada noktasız altıgen var. Cevap B.",
+    "genel_taktik": "Kenar sayısı ve nokta sırasını ayrı kontrol et.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 43,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.027,
+      0.3080357142857143,
+      0.5,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s043.png",
+    "id": "ders002-s043",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Sayı dizisinde soru işareti yerine hangi sayı gelmelidir?",
+    "sesli_yonerge": "Sayı dizisinde soru işareti yerine hangi sayı gelmelidir? Yirmi, on sekiz, on beş, on üç, on, soru işareti.",
+    "siklar": [
+      {
+        "id": "ders002-s043-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "8",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s043-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "7",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s043-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "6",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s043-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "9",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Sayı dizileri",
+    "aciklama": "Sayılar her adımda küçülüyor. Yan yana duran iki sayı arasında kaç azaldığını bul ve azalma adımlarını sırayla oku. İlk iki miktarın tekrarına bak.",
+    "ikinci_ipucu": "On beşten on üçe ve on üçten ona geçişi karşılaştır. Ondan önceki adımlarda da buna benzer iki miktar var mı?",
+    "cozum": "Sayılar sırayla iki ve üç azalır. On üçten ona üç eksildiğinden şimdi ikiyi çıkarırız. Sekiz, cevap A.",
+    "genel_taktik": "Azalma miktarı değişiyorsa döngüyü bul.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 44,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.5,
+      0.3080357142857143,
+      0.973,
+      0.4642857142857143
+    ],
+    "gorsel": "img/s044.png",
+    "id": "ders002-s044",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Hangi iki parça döndürülmeden birleştirilirse mor dikdörtgen oluşur?",
+    "sesli_yonerge": "Hangi iki parça döndürülmeden birleştirilirse mor dikdörtgen oluşur?",
+    "siklar": [
+      {
+        "id": "ders002-s044-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Üç ve dört",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s044-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Bir ve üç",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s044-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Bir ve iki",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s044-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "İki ve üç",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Parça-bütün",
+    "aciklama": "Mor dikdörtgenin sıra ve sütunlarını say. İki parçanın toplam alanı aynı olmalı. Sonra parçaların kenarlarının çevrilmeden yan yana kapanıp kapanmadığını kontrol et.",
+    "ikinci_ipucu": "Birinci parça üst sırayı kaplıyor. Onun altında kalan boş kareler aynı sırada mı, farklı sıralarda mı duruyor?",
+    "cozum": "Birinci parça dört kareyi kaplar. İkinci parçanın yan yana iki karesi boşluğu tamamlar. Cevap C.",
+    "genel_taktik": "Önce kareleri say, sonra yerleşimi dene.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 45,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.027,
+      0.4642857142857143,
+      0.5,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s045.png",
+    "id": "ders002-s045",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Soldaki salyangozun gölgesi hangisidir?",
+    "sesli_yonerge": "Soldaki salyangozun gölgesi hangisidir?",
+    "siklar": [
+      {
+        "id": "ders002-s045-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s045-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s045-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s045-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Gölge",
+    "aciklama": "Salyangozun kabuğunu, uzun tabanını ve iki antenini dış çizgide bul. Seçeneklerde önce başın hangi yanda olduğuna bak, sonra üstteki antenleri tek tek say.",
+    "ikinci_ipucu": "Kabuğun yanında antenlerin ucu küçük yuvarlaklar gibi görünüyor. Gölgede iki ayrı çıkıntıyı seçebiliyor musun?",
+    "cozum": "Kabuk solda, baş sağda ve sağdaki başta iki anten var. Bu özellikler B’de bir arada.",
+    "genel_taktik": "Siluette ince ayrıntıların sayısını koru.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 46,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.5,
+      0.4642857142857143,
+      0.973,
+      0.6205357142857143
+    ],
+    "gorsel": "img/s046.png",
+    "id": "ders002-s046",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Arı ile kovan arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "sesli_yonerge": "Arı ile kovan arasındaki ilişkiye göre soru işareti yerine hangisi gelmelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s046-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Bulut",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s046-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Yumurta",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s046-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Yuva",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s046-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Çiçek",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "C",
+    "dogru": "C",
+    "tur": "Görsel benzeşim",
+    "aciklama": "Arıyla kovanın neden birlikte gösterildiğini düşün. Aynı soru kuş için sorulduğunda, şıklarda kuşun nerede barındığını anlatan şeyi aramayı dene.",
+    "ikinci_ipucu": "Yumurta kuşla ilişkili, çiçek arıyla ilişkili. İlk resimdeki nesne bir canlıya yer mi sağlıyor, yoksa başka bir şey mi yapıyor?",
+    "cozum": "Kovan arının barındığı yerdir. Kuş için buna denk gelen yer yuvadır. Cevap C.",
+    "genel_taktik": "Aynı ilişkiyi yeni canlıyla kur.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 47,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.027,
+      0.6205357142857143,
+      0.5,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s047.png",
+    "id": "ders002-s047",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Fare kayalara basmadan peynire ulaşmak için hangi yolu izlemelidir?",
+    "sesli_yonerge": "Fare kayalara basmadan peynire ulaşmak için hangi yolu izlemelidir?",
+    "siklar": [
+      {
+        "id": "ders002-s047-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s047-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s047-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s047-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Yön bulma",
+    "aciklama": "Sol üstteki fareden başla. Her okun gösterdiği bir kareye geç. Kayaya denk geldiğin bir seçeneği bırakıp diğer ok dizisini yine başlangıçtan dene.",
+    "ikinci_ipucu": "İlk sağa geçişi nerede yapabileceğine bak. Fare ikinci satırda ve üçüncü satırda sağa giderse aynı karşılığı mı görür?",
+    "cozum": "İki aşağı, iki sağ, bir aşağı, bir sağ fareyi kayalara değmeden peynire ulaştırır. Cevap A.",
+    "genel_taktik": "Her hareketten sonra ulaştığın kareyi denetle.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 48,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.5,
+      0.6205357142857143,
+      0.973,
+      0.7775297619047619
+    ],
+    "gorsel": "img/s048.png",
+    "id": "ders002-s048",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdaki dominolardan hangisi diğerlerinden farklıdır?",
+    "sesli_yonerge": "Aşağıdaki dominolardan hangisi diğerlerinden farklıdır?",
+    "siklar": [
+      {
+        "id": "ders002-s048-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s048-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s048-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s048-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "D",
+    "dogru": "D",
+    "tur": "Sınıflandırma",
+    "aciklama": "Her taşta ortadaki çizginin iki tarafındaki noktaları ayrı say. Sonra ikisini bir araya getir. Üstte çok nokta olması tek başına taşın farklı olduğunu göstermez.",
+    "ikinci_ipucu": "Üst ve altta aynı desenin göründüğü taşı da say. Eşit iki grup birleşince toplamın diğer taşlarla aynı olup olmadığına bak.",
+    "cozum": "A, B ve C’nin toplamı yedi. D’de dört üstte, dört altta ve toplam sekiz. Cevap D.",
+    "genel_taktik": "Taşın bütün noktalarını bir toplam olarak karşılaştır.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 49,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.027,
+      0.7775297619047619,
+      0.5,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s049.png",
+    "id": "ders002-s049",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Aşağıdaki parçalardan hangisi desende yoktur? (Parçalar döndürülmemiştir.)",
+    "sesli_yonerge": "Aşağıdaki parçalardan hangisi desende yoktur? (Parçalar döndürülmemiştir.)",
+    "siklar": [
+      {
+        "id": "ders002-s049-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s049-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s049-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s049-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": null,
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "A",
+    "dogru": "A",
+    "tur": "Görsel dikkat",
+    "aciklama": "Desende ikiye iki karelik bir pencere gezdir. Seçenekteki üst ikiliyi gördüğünde hemen altındaki renkleri aynı sırayla aramaya devam et. Parçaları çevirmediğini unutma.",
+    "ikinci_ipucu": "Maviyle kırmızı yan yana geldiğinde önce bunların hangi sırada olduğunu kontrol et. Sonra alt ikiliyi aynı sütunlarda incele.",
+    "cozum": "A’nın mavi, kırmızı üst ikilisi tabloda var. Altında kırmızı ve sarı var. A’nın sarı, mavi alt ikilisi aynı yerde bulunmuyor. Cevap A.",
+    "genel_taktik": "Dört rengi aynı konumlarda doğrula.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  },
+  {
+    "orijinal_soru_no": 50,
+    "kaynak_sayfa": 6,
+    "kaynak_kirpim": [
+      0.5,
+      0.7775297619047619,
+      0.973,
+      0.9337797619047619
+    ],
+    "gorsel": "img/s050.png",
+    "id": "ders002-s050",
+    "ders_id": "ders002",
+    "soru_govdesi": null,
+    "orijinal_yonerge": "Dört arkadaş koşu yarışı yaptı. Yarışı ikinci sırada kim bitirdi?",
+    "sesli_yonerge": "Dört arkadaş koşu yarışı yaptı. Yarışı ikinci sırada kim bitirdi? Ali, Ece’den önce bitirdi. Can, Ali’den önce bitirdi. Deniz en son bitirdi.",
+    "siklar": [
+      {
+        "id": "ders002-s050-a",
+        "harf": "A",
+        "gorsel": null,
+        "sesli_metin": "Can",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s050-b",
+        "harf": "B",
+        "gorsel": null,
+        "sesli_metin": "Ali",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s050-c",
+        "harf": "C",
+        "gorsel": null,
+        "sesli_metin": "Ece",
+        "koordinatlar": null
+      },
+      {
+        "id": "ders002-s050-d",
+        "harf": "D",
+        "gorsel": null,
+        "sesli_metin": "Deniz",
+        "koordinatlar": null
+      }
+    ],
+    "kaynak_cevap": "B",
+    "dogru": "B",
+    "tur": "Sıralama",
+    "aciklama": "Dört boş sıra düşün ve son sırayı belirleyen ipucuyla başla. Diğer isimleri iki kişiyi karşılaştıran ipuçlarıyla birbirine bağlayarak kalan üç yere yerleştir.",
+    "ikinci_ipucu": "Can ile Ece doğrudan karşılaştırılmıyor. İki cümlede ortak geçen kişiyi bul ve onun hangi ikisinin arasında kaldığını düşün.",
+    "cozum": "Deniz sonuncu. Can Ali’den, Ali Ece’den önce. Sıra Can, Ali, Ece, Deniz olur. İkinci Ali, cevap B.",
+    "genel_taktik": "Ortak isimle iki sıralama bilgisini bağla.",
+    "dogrulama_durumu": "kaynak_anahtar",
+    "inceleme_notu": null,
+    "icerik_surumu": 1
+  }
+]

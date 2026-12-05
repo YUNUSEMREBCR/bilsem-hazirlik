@@ -1,0 +1,29 @@
+{
+  "id": "ders001",
+  "ad": "Genel Yetenek 4",
+  "kaynak_pdf": "BİLSEM ÖĞRENCİ SEÇME SINAVI - 4.pdf",
+  "kaynak_sha256": "dbfb12682a51ad59edf7d65cbad9c6375df3b0353000837105f35ccc9cb83c8f",
+  "soru_sayisi": 50,
+  "eklenme_tarihi": "2026-12-05",
+  "icerik_surumu": 1,
+  "soru_dosyasi": "sorular.json",
+  "beceriler": [
+    "Gölge",
+    "Görsel benzeşim",
+    "Görsel dikkat",
+    "Kâğıt katlama",
+    "Mantıksal çıkarım",
+    "Matris",
+    "Parça-bütün",
+    "Sayı dizileri",
+    "Sayısal mantık",
+    "Simetri",
+    "Sınıflandırma",
+    "Sıralama",
+    "Terazi ve denge",
+    "Yön bulma",
+    "Zihinsel döndürme",
+    "Örüntü"
+  ],
+  "yayin_durumu": "hazir"
+}

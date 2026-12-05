@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": "ders001",
+    "ad": "Genel Yetenek 4",
+    "kaynak_pdf": "BİLSEM ÖĞRENCİ SEÇME SINAVI - 4.pdf",
+    "kaynak_sha256": "dbfb12682a51ad59edf7d65cbad9c6375df3b0353000837105f35ccc9cb83c8f",
+    "soru_sayisi": 50,
+    "eklenme_tarihi": "2026-12-05",
+    "icerik_surumu": 1,
+    "soru_dosyasi": "sorular.json",
+    "beceriler": [
+      "Gölge",
+      "Görsel benzeşim",
+      "Görsel dikkat",
+      "Kâğıt katlama",
+      "Mantıksal çıkarım",
+      "Matris",
+      "Parça-bütün",
+      "Sayı dizileri",
+      "Sayısal mantık",
+      "Simetri",
+      "Sınıflandırma",
+      "Sıralama",
+      "Terazi ve denge",
+      "Yön bulma",
+      "Zihinsel döndürme",
+      "Örüntü"
+    ],
+    "yayin_durumu": "hazir",
+    "ders_dosyasi": "dersler/ders001/v1/ders.json"
+  },
+  {
+    "id": "ders002",
+    "ad": "Genel Yetenek 5",
+    "kaynak_pdf": "BİLSEM ÖĞRENCİ SEÇME SINAVI - 5.pdf",
+    "kaynak_sha256": "48c14a83815c4a6debeea892b9b8044ccb0e50378b7753fe5f207a05a3edd8ef",
+    "soru_sayisi": 50,
+    "eklenme_tarihi": "2026-12-05",
+    "icerik_surumu": 1,
+    "soru_dosyasi": "sorular.json",
+    "beceriler": [
+      "Gölge",
+      "Görsel benzeşim",
+      "Görsel dikkat",
+      "Mantıksal çıkarım",
+      "Matris",
+      "Parça-bütün",
+      "Sayı dizileri",
+      "Sayısal mantık",
+      "Sınıflandırma",
+      "Sıralama",
+      "Terazi ve denge",
+      "Yön bulma",
+      "Zihinsel döndürme",
+      "Örüntü"
+    ],
+    "yayin_durumu": "hazir",
+    "ders_dosyasi": "dersler/ders002/v1/ders.json"
+  },
+  {
+    "id": "ders003",
+    "ad": "Benzeşim ve Analoji",
+    "kaynak_pdf": "BİLSEM BENZEŞİM 50 SORU 2.pdf",
+    "kaynak_sha256": "fd14fea993c638e58d94d44c550b5353847fefc023f2dcfe5851968e1156ddc5",
+    "soru_sayisi": 50,
+    "eklenme_tarihi": "2026-12-05",
+    "icerik_surumu": 1,
+    "soru_dosyasi": "sorular.json",
+    "beceriler": [
+      "Görsel benzeşim",
+      "Matris",
+      "Sayısal benzeşim",
+      "Sözel benzeşim"
+    ],
+    "yayin_durumu": "hazir",
+    "ders_dosyasi": "dersler/ders003/v1/ders.json"
+  }
+]

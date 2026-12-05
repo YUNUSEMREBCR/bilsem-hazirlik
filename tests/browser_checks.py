@@ -61,8 +61,8 @@ class PagesHandler(SimpleHTTPRequestHandler):
 def render_cases(browser, base):
     for width, height in VIEWPORTS:
         page = browser.new_page(viewport={"width": width, "height": height}, reduced_motion="reduce")
-        for name, path, heading in [("ana", "", "Merhaba!"),
-                                    ("ders", "#/ders/ders001", "Genel Yetenek 4"),
+        for name, path, heading in [("ana", "", "Örnek Sorular"),
+                                    ("ders", "#/ders/ders001", "Ders 1 — Genel Yetenek 4"),
                                     ("soru", "#/calis/ders001?set=1", "Soru 1 / 50")]:
             page.goto(base + path)
             expect(page.get_by_role("heading", name=heading, exact=True)).to_be_visible()
@@ -88,7 +88,7 @@ def first_lesson(browser, base):
       Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', {set() {}});
     })();""")
     page.goto(base)
-    page.get_by_role("link", name="Çalışmaya başla").click()
+    page.get_by_role("link", name="Ders 1 — Genel Yetenek 4").click()
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
     page.get_by_role("button", name="Soru görselini büyüt").click()
     expect(page.get_by_role("dialog")).to_be_visible()
@@ -108,6 +108,7 @@ def first_lesson(browser, base):
     assert page.evaluate("speechEvents.at(-1)") == "stop"
     row = page.evaluate("JSON.parse(localStorage.getItem('bilsem-studio')).questions['ders001-s001']")
     assert row["hint"] and [x["correct"] for x in row["attempts"]] == [False, True]
+    page.goto(base + "#/calis/ders001?question=2&set=1")
     for number in range(2, 11):
         expect(page.get_by_role("heading", name=f"Soru {number} / 50")).to_be_visible()
         page.get_by_role("button", name="Sonraki soru" if number < 10 else "Çalışmayı bitir").click()
@@ -166,7 +167,7 @@ def offline(browser, base, server):
     context = browser.new_context()
     page = context.new_page()
     page.goto(base + "#/ders/ders001")
-    expect(page.get_by_role("heading", name="Genel Yetenek 4")).to_be_visible()
+    expect(page.get_by_role("heading", name="Ders 1 — Genel Yetenek 4")).to_be_visible()
     page.get_by_role("button", name="Çevrimdışı indir").click()
     expect(page.get_by_text("Ders bu sürümle çevrimdışı kullanıma hazır.")).to_be_visible(timeout=30000)
     server.lesson_version = 2
@@ -176,7 +177,7 @@ def offline(browser, base, server):
     expect(page.get_by_text("Bir ders dosyası alınamadı. Önceki tam sürüm korunuyor.")).to_be_visible(timeout=30000)
     context.set_offline(True)
     page.reload()
-    expect(page.get_by_role("heading", name="Genel Yetenek 4")).to_be_visible()
+    expect(page.get_by_role("heading", name="Ders 1 — Genel Yetenek 4")).to_be_visible()
     page.get_by_role("link", name="Alıştırmaya başla").click()
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
     page.locator(".question-sheet img").evaluate("image => image.decode()")

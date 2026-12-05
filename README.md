@@ -65,7 +65,7 @@ Tarayıcı testi mevcut bir Chromium ile `--chrome` seçeneğini de kabul eder. 
 
 ## Oluşturulan Sınavlar
 
-Ana menüdeki **Oluşturulan Sınavlar** bölümünden Karma Deneme 1'i aç. Beş setin her biri 10 sorudur. Veli panelindeki ve inceleme ekranındaki içerik türü filtresi, denemelerle PDF derslerinin kayıtlarını ayrı gösterir. Önceki ilerleme dosyaları içe aktarılırken yeni şemaya dönüştürülür.
+Ana menüdeki **Oluşturulan Sınavlar** bölümünden Sınav 1’i aç. Beş setin her biri 10 sorudur. Veli panelindeki ve inceleme ekranındaki içerik türü filtresi, denemelerle PDF derslerinin kayıtlarını ayrı gösterir. Önceki ilerleme dosyaları içe aktarılırken yeni şemaya dönüştürülür.
 
 Araştırma kaydı `olusturulan-sinavlar/research.md`, sınav listesi `olusturulan-sinavlar/sinavlar.json` içindedir. Sorular, pasif SVG çizimleri ve doğrulama raporu `sinav001/v1/` altında saklanır. Üretim kaynakları `araclar/generators/` içindedir. Yeni bir deneme için önce yeni bağımsız soru bankasını hazırla ve sıradaki kimliği kullan. Araştırmayı yalnız açık bir güncelleme talebinde yenile.
 
@@ -76,3 +76,11 @@ python tests/generated_checks.py --chrome "C:\Program Files\Google\Chrome\Applic
 ```
 
 Üretici taslak oluşturur. Her şıkkın bağımsız doğrulaması, görsel ve öğretmen incelemesi, tarayıcı testleri ve kalite raporu tamamlandığında sürümün JSON kaydını ve manifestoyu `hazir` yap. HTML veya JavaScript değiştirmeden yeni hazır sınav listelenir. Yayınlamadan önce Git staging alanındaki dosyaları kontrol et ve yalnız yetkilendirilen sürümü push et.
+
+## Telefonda aile dersleri
+
+Bilgisayarda `python araclar/aile_paketi.py` komutu üç yerel dersi ve orijinal görsellerini `reports/local/bilsem-aile.json` içine paketler. Dosyayı kendi telefonuna aktar. GitHub Pages’te **Örnek Sorular → Ders paketini içe aktar** ile seç. Dersler tarayıcının cihazdaki depolama alanına kaydedilir. İlerleme her cihazda ayrı tutulur.
+
+**Oluşturulan Sınavlar → Sınav 1** mevcut 50 özgün karma soruyu doğrudan açar. Yeni sınavlar hazır olduklarında sırayla listelenir.
+
+Genel Yetenek 4, Genel Yetenek 5 ve Benzeşim dersleri telefonda Örnek Sorular bölümünden doğrudan açılır. Bu üç ders için paket aktarmak gerekmez.

@@ -31,10 +31,12 @@ async function send(message) {
 }
 
 export function offlineReady(lesson) {
+  if (lesson.family) return Promise.resolve(true);
   return send({type: 'ready', id: lesson.id, version: lesson.icerik_surumu});
 }
 
 export function downloadLesson(lesson) {
+  if (lesson.family) return Promise.resolve(true);
   const {questions, resources, ...entry} = lesson;
   return send({type: 'download', entry, resources});
 }

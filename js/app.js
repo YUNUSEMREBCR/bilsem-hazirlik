@@ -1,7 +1,8 @@
+import {importFamilyPackage} from './family.js';
 import {catalog, examCatalog, loadLesson, sets} from './lessons.js';
 import {node, button, link, meter} from './ui.js';
 import {route, listen, sessionUrl} from './router.js';
-import {getData, progressGroup} from './storage.js';
+import {progressGroup} from './storage.js';
 import {completion, mapStatus, reviewNeeded} from './progress.js';
 import {mountSession} from './questions.js';
 import {stopSpeech} from './speech.js';
@@ -27,47 +28,31 @@ addEventListener('bilsem-storage-error', () => {
   app.prepend(alert);
 });
 
-function dashboard(lessons) {
-  if (!lessons.length) {
-    return node('section', {class: 'stack exam-list'}, node('h1', {}, 'Örnek Sorular'),
-      node('div', {class: 'card stack'}, node('p', {}, 'Bu cihazda henüz örnek soru yok.'),
-        node('div', {}, link('Oluşturulan Sınavlara git', '#/sinavlar', true))));
-  }
-  const {settings: preferences, resume} = getData();
-  const activity = Object.entries(resume).sort((a, b) => b[1].at - a[1].at).find(([id]) => lessons.some(l => l.id === id));
-  const current = activity ? lessons.find(lesson => lesson.id === activity[0]) : lessons[0];
-  const saved = activity && current.questions.find(question => question.id === activity[1].question);
-  const grouped = current ? sets(current.questions) : [];
-  const nextSet = current ? Math.max(0, grouped.findIndex(group => completion(group) < group.length)) + 1 : 1;
-  const headline = preferences.name ? 'Merhaba, ' + preferences.name + '!' : 'Merhaba!';
-  const hero = current ? node('section', {class: 'feature card'},
-    node('p', {class: 'eyebrow'}, saved ? 'Kaldığın yer' : 'Sıradaki çalışma'),
-    node('h2', {}, current.ad),
-    node('p', {class: 'muted'}, saved ?
-      'Soru ' + saved.orijinal_soru_no + ' · ' + new Intl.DateTimeFormat('tr-TR', {dateStyle:'short'}).format(activity[1].at) :
-      'Soruları kendi hızında çözebilirsin.'),
-    link(saved ? 'Devam et' : 'Çalışmaya başla',
-      sessionUrl(current.id, saved ? {question: saved.orijinal_soru_no} : {set: nextSet}), true)) :
-    node('section', {class: 'feature card'}, node('h2', {}, 'Henüz açılabilir ders yok'),
-      node('p', {class: 'muted'}, 'Ders eklendiğinde burada çalışmaya başlayabilirsin.'));
-  const library = lessons.map(lesson => {
-    const solved = completion(lesson.questions);
-    return node('a', {class: 'lesson-row card', href: '#/ders/' + lesson.id},
-      node('span', {class: 'lesson-number'}, String(Number(lesson.id.slice(4))).padStart(2, '0')),
-      node('div', {}, node('h3', {}, lesson.ad), node('p', {class: 'muted'}, lesson.questions.length + ' soru · ' + lesson.beceriler.slice(0, 2).join(' ve '))),
-      node('div', {}, node('small', {}, solved + '/' + lesson.questions.length + ' tamamlandı'),
-        meter(solved, lesson.questions.length, lesson.ad + ' ilerlemesi')));
+function libraryPage(items, generated) {
+  const rows = items.map(item => {
+    const saved = progressGroup(item).resume[item.id]?.question;
+    const current = item.questions.find(question => question.id === saved);
+    const url = sessionUrl(item.id, {all: 1, question: current?.orijinal_soru_no ?? 1});
+    const total = item.questions.length;
+    return node('a', {class: 'card library-entry', href: url},
+      node('div', {}, node('h2', {}, item.ad),
+        node('p', {class: 'muted'}, total + (generated ? ' özgün karma soru' : ' soru'))),
+      node('span', {}, completion(item.questions) + '/' + total), node('span', {'aria-hidden': 'true'}, '→'));
   });
-  const allQuestions = lessons.flatMap(lesson => lesson.questions);
-  const totalSolved = completion(allQuestions);
-  const repeatCount = allQuestions.filter(question => getData().questions[question.id] && reviewNeeded(question)).length;
-  return node('div', {},
-    node('section', {class: 'welcome'}, node('p', {class: 'eyebrow'}, 'Örnek Sorular'), node('h1', {}, headline)),
-    hero,
-    node('section', {class: 'library'}, node('h2', {}, 'Ders kütüphanesi'),
-      allQuestions.length ? node('p', {class: 'muted'}, totalSolved + '/' + allQuestions.length +
-        ' soru tamamlandı' + (repeatCount ? ' · ' + repeatCount + ' soru tekrar listesinde' : '')) : null,
-      library.length ? node('div', {class: 'lesson-list'}, library) : node('p', {class: 'muted'}, 'Hazır dersler burada listelenir.')));
+  const status = node('p', {role: 'status', hidden: true});
+  const picker = node('input', {type: 'file', accept: '.json', hidden: true});
+  picker.onchange = async () => {
+    if (!picker.files.length) return;
+    try {
+      await importFamilyPackage(picker.files[0]);
+      haveCatalog = false;
+      await render();
+    } catch (error) { status.hidden = false; status.textContent = error.message; }
+    picker.value = '';
+  };
+  return node('section', {class: 'stack exam-list'}, node('h1', {}, generated ? 'Oluşturulan Sınavlar' : 'Örnek Sorular'),
+    rows, !generated && !items.length ? node('p', {}, 'Bu cihazda çalışmak için aile ders paketini seç.') : null,
+    generated ? null : node('div', {}, button('Ders paketini içe aktar', () => picker.click()), picker, status));
 }
 
 function detail(lesson) {
@@ -139,16 +124,6 @@ function detail(lesson) {
         node('section', {class: 'card stack'}, node('h2', {}, 'Çevrimdışı çalışma'), cache, status)]);
 }
 
-function examsPage(exams) {
-  return node('section', {class: 'stack exam-list'}, node('h1', {}, 'Oluşturulan Sınavlar'),
-    exams.length ? exams.map(exam => {
-      const solved = completion(exam.questions);
-      return node('article', {class: 'card stack exam-card'}, node('h2', {}, exam.ad),
-        node('p', {class: 'muted'}, solved ? solved + '/' + exam.soru_sayisi + ' tamamlandı' : exam.soru_sayisi + ' soru'),
-        node('div', {}, link('Denemeyi aç', '#/sinav/' + exam.id, true)));
-    }) : node('p', {}, 'Hazır denemeler burada görünecek.'));
-}
-
 function chooseSequence(lesson, query) {
   const groups = sets(lesson.questions);
   const number = Number(query.get('question'));
@@ -210,7 +185,7 @@ async function render() {
         const generatedResults = await Promise.allSettled(examEntries.map(loadLesson));
         if (current !== revision) return;
         app.replaceChildren(analytics(lessons, generatedResults.filter(item => item.status === 'fulfilled').map(item => item.value)));
-      } else app.replaceChildren(generated ? examsPage(lessons) : dashboard(lessons));
+      } else app.replaceChildren(libraryPage(lessons, generated));
       if (results.some(item => item.status === 'rejected')) app.append(node('p', {role: 'status'}, 'Bazı dersler şu anda açılamıyor.'));
     } else throw new Error('Bu sayfa bulunamadı.');
   } catch (error) {

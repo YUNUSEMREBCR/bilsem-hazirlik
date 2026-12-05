@@ -1,3 +1,4 @@
+import {familyEntries} from './family.js';
 const base = new URL('../', import.meta.url);
 const manifest = new URL('dersler/dersler.json', base);
 const local = new URL('dersler/yerel.json', base);
@@ -18,10 +19,11 @@ function contentUrl(path, directory = base) {
 }
 
 export async function catalog() {
-  const published = await json(manifest, {cache: 'no-cache'});
+  const family = await familyEntries().catch(() => []);
+  const published = await json(manifest, {cache: 'no-cache'}).catch(error => { if (family.length) return []; throw error; });
   const localEntries = await json(local, {cache: 'no-store'}).catch(() => []);
   const byId = new Map();
-  for (const entry of [...published, ...localEntries]) {
+  for (const entry of [...family, ...published, ...localEntries]) {
     if (!/^ders\d{3,}$/.test(entry.id) || !Number.isInteger(entry.icerik_surumu)) throw new Error('Ders listesi geçersiz.');
     if (entry.yayin_durumu !== 'hazirlaniyor') byId.set(entry.id, entry);
   }
@@ -41,13 +43,14 @@ export async function examCatalog() {
 
 export async function loadLesson(entry) {
   const key = entry.ders_dosyasi;
+  if (entry.family && loaded.has(key)) loaded.delete(key);
   if (!loaded.has(key)) {
     const request = (async () => {
       const metadataUrl = contentUrl(key);
       const folder = new URL('./', metadataUrl);
-      const metadata = await json(metadataUrl);
+      const metadata = entry.family?.metadata ?? await json(metadataUrl);
       const questionUrl = contentUrl(metadata.soru_dosyasi, folder);
-      const records = await json(questionUrl);
+      const records = entry.family?.records ?? await json(questionUrl);
       const generated = entry.icerik_turu === 'olusturulan_sinav';
       if (metadata.id !== entry.id || metadata.icerik_surumu !== entry.icerik_surumu ||
           !Array.isArray(records) || records.length !== entry.soru_sayisi || records.length !== metadata.soru_sayisi) {
@@ -62,12 +65,14 @@ export async function loadLesson(entry) {
             (generated && (question.icerik_turu !== entry.icerik_turu || !scorable(question)))) throw new Error('Soru içeriği geçersiz.');
         return {
           ...question,
-          image: contentUrl(question.gorsel, folder).href,
-          body: question.soru_govdesi ? contentUrl(question.soru_govdesi, folder).href : null,
-          siklar: question.siklar.map(option => ({...option, image: option.gorsel ? contentUrl(option.gorsel, folder).href : null}))
+          image: entry.family?.images[question.gorsel] ?? contentUrl(question.gorsel, folder).href,
+          body: question.soru_govdesi ? entry.family?.images[question.soru_govdesi] ?? contentUrl(question.soru_govdesi, folder).href : null,
+          siklar: question.siklar.map(option => ({...option, image: option.gorsel ? entry.family?.images[option.gorsel] ?? contentUrl(option.gorsel, folder).href : null}))
         };
       });
-      return {...entry, ...metadata, yayin_durumu: entry.yayin_durumu, questions,
+      const number = Number(entry.id.replace(/^\D+/, ''));
+      const ad = generated ? 'Sınav ' + number : 'Ders ' + number + ' — ' + (entry.id === 'ders003' ? 'Benzeşim' : metadata.ad);
+      return {...entry, ...metadata, ad, yayin_durumu: entry.yayin_durumu, questions,
         resources: [metadataUrl.href, questionUrl.href, ...questions.flatMap(q => [q.image, q.body, ...q.siklar.map(s => s.image)]).filter(Boolean)]};
     })();
     loaded.set(key, request);

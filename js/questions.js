@@ -150,8 +150,7 @@ export function mountSession(root, lesson, sequence, options) {
       teacher.hidden = true;
       teach.setAttribute('aria-expanded', 'false');
       solution?.setAttribute('aria-expanded', 'false');
-      imageButton.inert = false;
-      for (const target of targets) target.inert = false;
+      hint.setAttribute('aria-expanded', 'false');
     }
     function showTeacher(control, kind, title, text) {
       const open = control.getAttribute('aria-expanded') === 'true';
@@ -160,18 +159,18 @@ export function mountSession(root, lesson, sequence, options) {
       useHelp(question, kind);
       teacher.replaceChildren(node('h2', {}, title), node('p', {}, text));
       teacher.hidden = false;
-      imageButton.inert = true;
-      for (const target of targets) target.inert = true;
       control.setAttribute('aria-expanded', 'true');
       speak(question.id + kind, text, getData().settings.rate);
     }
     const teach = button([speakerIcon(), 'Öğret'],
-      () => showTeacher(teach, 'hint', 'Nasıl düşünmeliyim?', question.aciklama), true,
+      () => showTeacher(teach, 'hint', 'Nasıl düşünmeliyim?', [question.sesli_yonerge, question.aciklama].filter(Boolean).join(' ')), true,
+      {'aria-controls': 'teacher', 'aria-expanded': 'false'});
+    const hint = button('İpucu', () => showTeacher(hint, 'hint', 'İpucu', question.ikinci_ipucu), false,
       {'aria-controls': 'teacher', 'aria-expanded': 'false'});
     const solution = scorable(question) ? button('Çözümü öğren',
       () => showTeacher(solution, 'solution', 'Çözümü öğren', question.cozum), false,
       {'aria-controls': 'teacher', 'aria-expanded': 'false'}) : null;
-    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, solution, mark);
+    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, hint, solution, mark);
     feedback = node('p', {class: 'feedback', role: 'status', 'aria-live': 'polite'});
     confirm = button('Cevabı onayla', () => submit(), true, {disabled: true});
     const nextLabel = session.index + 1 === sequence.length ? 'Çalışmayı bitir' : 'Sonraki soru';
@@ -191,8 +190,8 @@ export function mountSession(root, lesson, sequence, options) {
         node('div', {class: 'question-title'}, position, node('span', {class: 'muted'}, lesson.ad)), timer),
         meter(session.index + 1, sequence.length, 'Çalışma ilerlemesi')),
       generated ? node('p', {class: 'question-instruction'}, question.orijinal_yonerge) : null,
-      node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets), teacher),
-      tools, choiceGroup, feedback, node('div', {class: 'question-actions'},
+      node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets)),
+      tools, teacher, choiceGroup, feedback, node('div', {class: 'question-actions'},
         exam ? null : button('←', () => { session.index--; render(true); }, false,
           {disabled: session.index === 0, 'aria-label': 'Önceki soru', title: 'Önceki soru'}),
         confirm, exam ? button('Boş bırak', () => { session.choice = null; submit(true); }) : next)));

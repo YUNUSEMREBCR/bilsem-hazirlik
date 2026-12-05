@@ -1,0 +1,17 @@
+{
+  "id": "ders003",
+  "ad": "Benzeşim ve Analoji",
+  "kaynak_pdf": "BİLSEM BENZEŞİM 50 SORU 2.pdf",
+  "kaynak_sha256": "fd14fea993c638e58d94d44c550b5353847fefc023f2dcfe5851968e1156ddc5",
+  "soru_sayisi": 50,
+  "eklenme_tarihi": "2026-12-05",
+  "icerik_surumu": 1,
+  "soru_dosyasi": "sorular.json",
+  "beceriler": [
+    "Görsel benzeşim",
+    "Matris",
+    "Sayısal benzeşim",
+    "Sözel benzeşim"
+  ],
+  "yayin_durumu": "hazir"
+}

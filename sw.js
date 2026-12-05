@@ -1,13 +1,13 @@
 const scope = self.registration.scope;
 const prefix = 'bilsem:' + scope + ':';
-const shellName = prefix + 'shell-v8';
+const shellName = prefix + 'shell-v9';
 const indexName = prefix + 'lesson-index-v1';
 const at = path => new URL(path, scope).href;
 const shell = [
   './index.html','./review.html','./manifest.json','./assets/icons/studio.svg',
   './assets/icons/studio-192.png','./assets/icons/studio-512.png',
   ...['base','tokens','components','dashboard','lesson','question','responsive'].map(name => './css/' + name + '.css'),
-  ...['app','router','lessons','questions','speech','exam','progress','storage','review','analytics','settings','pwa','ui'].map(name => './js/' + name + '.js')
+  ...['app','router','family','lessons','questions','speech','exam','progress','storage','review','analytics','settings','pwa','ui'].map(name => './js/' + name + '.js')
 ].map(at);
 const publishedManifest = at('dersler/dersler.json');
 const privateManifest = at('dersler/yerel.json');

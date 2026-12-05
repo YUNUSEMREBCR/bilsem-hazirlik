@@ -1,0 +1,27 @@
+{
+  "id": "ders002",
+  "ad": "Genel Yetenek 5",
+  "kaynak_pdf": "BİLSEM ÖĞRENCİ SEÇME SINAVI - 5.pdf",
+  "kaynak_sha256": "48c14a83815c4a6debeea892b9b8044ccb0e50378b7753fe5f207a05a3edd8ef",
+  "soru_sayisi": 50,
+  "eklenme_tarihi": "2026-12-05",
+  "icerik_surumu": 1,
+  "soru_dosyasi": "sorular.json",
+  "beceriler": [
+    "Gölge",
+    "Görsel benzeşim",
+    "Görsel dikkat",
+    "Mantıksal çıkarım",
+    "Matris",
+    "Parça-bütün",
+    "Sayı dizileri",
+    "Sayısal mantık",
+    "Sınıflandırma",
+    "Sıralama",
+    "Terazi ve denge",
+    "Yön bulma",
+    "Zihinsel döndürme",
+    "Örüntü"
+  ],
+  "yayin_durumu": "hazir"
+}

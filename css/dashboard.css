@@ -23,3 +23,11 @@
 .metrics strong { color: var(--heading); display: block; font-size: 1.5rem; }
 .exam-card { padding: 16px; gap: 8px; }
 .exam-card p { margin: 0; }
+
+.library-entry { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.library-entry:hover, .library-entry:focus-visible { border-color: var(--primary); }
+.library-entry h2 { font-size: clamp(1.1rem, 3vw, 1.55rem); }
+.library-entry p { margin: 4px 0 0; }
+
+.utility-links { display: flex; gap: 20px; margin-bottom: 8px; }
+.utility-links a { display: inline-flex; align-items: center; min-height: 44px; }
