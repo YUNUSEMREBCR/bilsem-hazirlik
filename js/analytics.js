@@ -64,7 +64,7 @@ export function analytics(lessons, generated) {
   const scope = node('select', {onchange: event => {
     const exams = event.target.value === 'exams';
     body.replaceChildren(contentReport(exams ? generated : lessons, exams));
-  }}, node('option', {value: 'lessons'}, 'PDF dersleri'), node('option', {value: 'exams'}, 'Oluşturulan Sınavlar'));
+  }}, node('option', {value: 'lessons'}, 'Örnek Sorular'), node('option', {value: 'exams'}, 'Oluşturulan Sınavlar'));
   return node('section', {class: 'stack'}, node('h1', {}, 'Veli paneli'),
     link('Soru içeriklerini incele', './review.html'), node('label', {}, 'İçerik türü', scope), body);
 }

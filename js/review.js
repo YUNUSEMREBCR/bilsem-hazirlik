@@ -18,7 +18,7 @@ async function main() {
   const status = node('p', {role: 'status'});
   const select = (values, attributes = {}) => node('select', attributes,
     values.map(([value, label]) => node('option', {value}, label)));
-  const type = select([['lessons','PDF dersleri'], ['exams','Oluşturulan Sınavlar']], {'aria-label': 'İçerik türü', onchange: populate});
+  const type = select([['lessons','Örnek Sorular'], ['exams','Oluşturulan Sınavlar']], {'aria-label': 'İçerik türü', onchange: populate});
   const lesson = select([], {'aria-label': 'Ders', onchange: render});
   const number = node('input', {type: 'number', min: 1, oninput: render});
   const state = select([['','Tüm durumlar'], ['onayla','Onaylandı'], ['duzeltilmeli','Düzeltilmeli'], ['bos','İşaretsiz']], {onchange: render});

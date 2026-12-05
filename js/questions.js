@@ -95,7 +95,7 @@ export function mountSession(root, lesson, sequence, options) {
       node('p', {}, sequence.length + ' sorudan ' + answered.length + ' tanesine cevap verdin.' +
         (exam && scored ? ' Puanlanabilir ' + scored + ' sorudan ' + correct + ' doğru.' : '')),
       review, node('div', {class: 'actions'}, link('Ara ver', lessonUrl),
-        nextSet && nextSet <= Math.ceil(lesson.questions.length / 10) ? link('Sonraki set', sessionUrl(lesson.id, {set: nextSet}), true) : null)));
+        nextSet && nextSet <= Math.ceil(lesson.questions.length / 10) ? link('Sonraki sorular', sessionUrl(lesson.id, {set: nextSet}), true) : null)));
     root.querySelector('h1').setAttribute('tabindex', '-1');
     root.querySelector('h1').focus();
   }

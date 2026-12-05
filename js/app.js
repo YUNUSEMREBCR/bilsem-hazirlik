@@ -29,8 +29,8 @@ addEventListener('bilsem-storage-error', () => {
 
 function dashboard(lessons) {
   if (!lessons.length) {
-    return node('section', {class: 'stack exam-list'}, node('h1', {}, 'PDF Dersleri'),
-      node('div', {class: 'card stack'}, node('p', {}, 'Bu cihazda açılabilir PDF dersi yok.'),
+    return node('section', {class: 'stack exam-list'}, node('h1', {}, 'Örnek Sorular'),
+      node('div', {class: 'card stack'}, node('p', {}, 'Bu cihazda henüz örnek soru yok.'),
         node('div', {}, link('Oluşturulan Sınavlara git', '#/sinavlar', true))));
   }
   const {settings: preferences, resume} = getData();
@@ -45,7 +45,7 @@ function dashboard(lessons) {
     node('h2', {}, current.ad),
     node('p', {class: 'muted'}, saved ?
       'Soru ' + saved.orijinal_soru_no + ' · ' + new Intl.DateTimeFormat('tr-TR', {dateStyle:'short'}).format(activity[1].at) :
-      'Her seti kendi hızında çözebilirsin.'),
+      'Soruları kendi hızında çözebilirsin.'),
     link(saved ? 'Devam et' : 'Çalışmaya başla',
       sessionUrl(current.id, saved ? {question: saved.orijinal_soru_no} : {set: nextSet}), true)) :
     node('section', {class: 'feature card'}, node('h2', {}, 'Henüz açılabilir ders yok'),
@@ -62,7 +62,7 @@ function dashboard(lessons) {
   const totalSolved = completion(allQuestions);
   const repeatCount = allQuestions.filter(question => getData().questions[question.id] && reviewNeeded(question)).length;
   return node('div', {},
-    node('section', {class: 'welcome'}, node('p', {class: 'eyebrow'}, 'PDF Dersleri'), node('h1', {}, headline)),
+    node('section', {class: 'welcome'}, node('p', {class: 'eyebrow'}, 'Örnek Sorular'), node('h1', {}, headline)),
     hero,
     node('section', {class: 'library'}, node('h2', {}, 'Ders kütüphanesi'),
       allQuestions.length ? node('p', {class: 'muted'}, totalSolved + '/' + allQuestions.length +
@@ -77,11 +77,12 @@ function detail(lesson) {
   const groups = sets(lesson.questions);
   const resume = lesson.questions.find(question => question.id === progressGroup(lesson).resume[lesson.id]?.question);
   const firstSet = Math.max(0, groups.findIndex(group => completion(group) < group.length)) + 1;
+  const range = group => 'Sorular ' + group[0].orijinal_soru_no + '–' + group.at(-1).orijinal_soru_no;
   const repeat = lesson.questions.filter(reviewNeeded).length;
   const timer = node('select', {}, [0,30,45,60,90,120].map(seconds =>
     node('option', {value: seconds}, seconds ? seconds + ' saniye' : 'Süresiz')));
   const examScope = node('select', {}, [
-    node('option', {value: firstSet}, 'Set ' + firstSet),
+    node('option', {value: firstSet}, range(groups[firstSet - 1])),
     node('option', {value: 'all'}, generated ? 'Tüm deneme' : 'Tüm ders')
   ]);
   const status = node('p', {role: 'status', hidden: true});
@@ -118,14 +119,14 @@ function detail(lesson) {
   return node('article', {class: generated ? 'stack exam-detail' : 'stack'},
     node('div', {class: 'actions'}, link(generated ? 'Oluşturulan Sınavlar' : 'Tüm dersler', generated ? '#/sinavlar' : '#/')),
     node('section', {class: 'card lesson-intro'}, generated ? null : node('p', {class: 'eyebrow'}, 'Ders ' + Number(lesson.id.slice(4))),
-      node('h1', {}, lesson.ad), generated ? null : node('p', {class: 'muted'}, lesson.kaynak_pdf),
+      node('h1', {}, lesson.ad),
       node('p', {}, done + ' / ' + total + ' soru tamamlandı'), meter(done, total, 'Ders ilerlemesi'),
       node('div', {class: 'actions'}, resume ? link('Kaldığım yerden devam et', sessionUrl(lesson.id, {question: resume.orijinal_soru_no}), true) :
         link('Alıştırmaya başla', sessionUrl(lesson.id, {set: firstSet}), true),
         generated ? null : moreActions)),
-    node('section', {class: 'card stack'}, node('h2', {}, 'Çalışma setleri'), node('div', {class: 'sets'},
+    node('section', {class: 'card stack'}, node('h2', {}, 'Soru seç'), node('div', {class: 'sets'},
       groups.map((group, index) => node('a', {class: 'button', href: sessionUrl(lesson.id, {set: index + 1})},
-        'Set ' + (index + 1) + ' · ' + group[0].orijinal_soru_no + '–' + group.at(-1).orijinal_soru_no,
+        range(group),
         node('small', {}, completion(group) + '/' + group.length + ' tamamlandı'))))),
     generated ? node('details', {class: 'card exam-options'}, node('summary', {}, 'Diğer seçenekler'),
       node('div', {class: 'stack'},

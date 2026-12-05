@@ -112,7 +112,7 @@ def first_lesson(browser, base):
         expect(page.get_by_role("heading", name=f"Soru {number} / 50")).to_be_visible()
         page.get_by_role("button", name="Sonraki soru" if number < 10 else "Çalışmayı bitir").click()
     expect(page.get_by_role("heading", name="Çalışma tamamlandı")).to_be_visible()
-    page.get_by_role("link", name="Sonraki set").click()
+    page.get_by_role("link", name="Sonraki sorular").click()
     expect(page.get_by_role("heading", name="Soru 11 / 50")).to_be_visible()
     page.goto(base + "#/calis/ders001?mode=exam&set=1&sec=30")
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
