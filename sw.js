@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'bilsem:' + scope + ':';
-const shellName = prefix + 'shell-v4';
+const shellName = prefix + 'shell-v5';
 const indexName = prefix + 'lesson-index-v1';
 const at = path => new URL(path, scope).href;
 const shell = [

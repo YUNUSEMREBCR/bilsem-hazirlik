@@ -55,7 +55,7 @@ def generated(browser, base, records):
     expect(page.locator(".sets a")).to_have_count(5)
     expect(page.locator(".map a")).to_have_count(50)
     page.get_by_role("link", name="Alıştırmaya başla").click()
-    page.get_by_role("button", name="Nasıl düşünmeliyim?").tap()
+    page.get_by_role("button", name="Öğret").tap()
     expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
     assert page.evaluate("voiceActions.at(-1)") == "play"
     page.locator('.choice[value="'+records[0]["dogru"]+'"]').tap()
@@ -68,7 +68,7 @@ def generated(browser, base, records):
     assert "sinav001-s001" in saved["generated"]["questions"] and not saved["questions"]
     page.goto(base+"#/calis/sinav001?mode=exam&set=1")
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
-    expect(page.get_by_role("button", name="Nasıl düşünmeliyim?")).to_have_count(0)
+    expect(page.get_by_role("button", name="Öğret")).to_have_count(0)
     page.goto(base+"review.html")
     page.get_by_label("İçerik türü",exact=True).select_option("exams")
     expect(page.get_by_text("50 soru gösteriliyor.",exact=False)).to_be_visible()

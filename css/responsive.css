@@ -8,7 +8,5 @@
   .review-row { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 540px) {
-  .choice-grid { grid-template-columns: repeat(calc(var(--columns) / 2), minmax(0, 1fr)); }
-  .question-actions .primary { flex: 1 1 100%; order: -1; }
   .card { padding: 16px; }
 }

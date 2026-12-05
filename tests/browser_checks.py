@@ -94,7 +94,7 @@ def first_lesson(browser, base):
     expect(page.get_by_role("dialog")).to_be_visible()
     page.keyboard.press("Escape")
     expect(page.get_by_role("dialog")).to_have_count(0)
-    page.get_by_role("button", name="Nasıl düşünmeliyim?").click()
+    page.get_by_role("button", name="Öğret").click()
     expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
     assert page.evaluate("speechEvents.at(-1)") == "play"
     page.get_by_role("button", name="A seçeneği").click()
@@ -116,7 +116,7 @@ def first_lesson(browser, base):
     expect(page.get_by_role("heading", name="Soru 11 / 50")).to_be_visible()
     page.goto(base + "#/calis/ders001?mode=exam&set=1&sec=30")
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
-    expect(page.get_by_role("button", name="Nasıl düşünmeliyim?")).to_have_count(0)
+    expect(page.get_by_role("button", name="Öğret")).to_have_count(0)
     expect(page.get_by_role("button", name="Önceki soru")).to_have_count(0)
     page.get_by_role("button", name="D seçeneği").click()
     page.get_by_role("button", name="Cevabı onayla").click()

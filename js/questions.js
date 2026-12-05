@@ -7,6 +7,17 @@ import {speak, stopSpeech} from './speech.js';
 import {sessionUrl} from './router.js';
 
 const rates = [0, 30, 45, 60, 90, 120];
+function speakerIcon() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const icon = document.createElementNS(ns, 'svg');
+  icon.setAttribute('viewBox', '0 0 24 24');
+  icon.setAttribute('aria-hidden', 'true');
+  icon.classList.add('speaker');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', 'M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12');
+  icon.append(path);
+  return icon;
+}
 
 export function mountSession(root, lesson, sequence, options) {
   const exam = options.mode === 'exam';
@@ -61,35 +72,6 @@ export function mountSession(root, lesson, sequence, options) {
     feedback.className = 'feedback ' + (result.correct === true ? 'good' : result.correct === false ? 'retry' : '');
     feedback.textContent = result.correct === true ? 'Doğru! Güzel düşündün.' :
       result.correct === false ? 'Bir daha bakıp başka bir seçenek deneyebilirsin.' : 'Seçimini kaydettik. Bu soru inceleme bekliyor.';
-  }
-
-  function showTeacher(kind, label, text) {
-    if (kind === 'explain' || kind === 'hint') useHelp(question, 'hint');
-    if (kind === 'solution') useHelp(question, 'solution');
-    const key = question.id + kind + label;
-    if (!teacher.hidden && teacher.dataset.key === key) {
-      teacher.querySelector('[data-play]').click();
-      return;
-    }
-    const status = node('small', {role: 'status', class: 'muted'});
-    const play = button('Seslendir', toggle, false, {'data-play': ''});
-    function toggle() {
-      speak(key, text, getData().settings.rate, state => {
-        play.textContent = state === 'playing' ? 'Sesi durdur' : 'Seslendir';
-        status.textContent = state === 'unavailable' ? 'Türkçe cihaz sesi kullanılamıyor.' : '';
-      });
-    }
-    teacher.replaceChildren(...[node('h2', {}, label), node('p', {}, text),
-      node('div', {class: 'actions'}, play, button('Paneli kapat', () => {
-        stopSpeech();
-        teacher.hidden = true;
-        root.querySelector('#think').focus();
-      })),
-      kind === 'explain' ? button('Bir ipucu daha', () => showTeacher('hint', 'Bir ipucu daha', question.ikinci_ipucu)) : null,
-      status].filter(Boolean));
-    teacher.hidden = false;
-    teacher.dataset.key = key;
-    toggle();
   }
 
   function summary() {
@@ -149,7 +131,7 @@ export function mountSession(root, lesson, sequence, options) {
       return [node('button', {type: 'button', class: 'image-target', tabindex: -1,
         style: padding, 'aria-label': option.harf + ' görsel seçeneği', onclick: () => select(option.harf)})];
     });
-    teacher = node('aside', {class: 'teacher card stack', hidden: true, 'aria-label': 'Öğretmen anlatımı'});
+    teacher = node('aside', {id: 'teacher', class: 'teacher', hidden: true, 'aria-live': 'polite'});
     choices = question.siklar.map(option => node('button', {type: 'button', value: option.harf,
       class: option.image ? 'choice choice-with-image' : 'choice',
       'aria-label': option.harf + ' seçeneği' + (option.sesli_metin ? ', ' + option.sesli_metin : ''),
@@ -163,34 +145,56 @@ export function mountSession(root, lesson, sequence, options) {
       mark.textContent = flagged ? 'İşareti kaldır' : 'İşaretle';
       mark.setAttribute('aria-pressed', String(flagged));
     }, false, {'aria-pressed': String(recordFor(question).flagged)});
-    const readableChoices = question.siklar.filter(option => option.sesli_metin);
-    const tools = exam ? null : node('div', {class: 'actions', 'aria-label': 'Öğretmen araçları'},
-      button('Nasıl düşünmeliyim?', () => showTeacher('explain', 'Nasıl düşünmeliyim?', question.aciklama), true, {id: 'think'}),
-      button('Soruyu oku', () => showTeacher('read', 'Soruyu oku', question.sesli_yonerge)),
-      readableChoices.length ? button('Seçenekleri oku', () => showTeacher('options', 'Seçenekler',
-        readableChoices.map(option => option.harf + '. ' + option.sesli_metin).join('. '))) : null,
-      button('Bir ipucu daha', () => showTeacher('hint', 'Bir ipucu daha', question.ikinci_ipucu)),
-      scorable(question) ? button('Çözümü öğren', () => showTeacher('solution', 'Çözümü öğren', question.cozum)) : null,
-      mark);
+    function closeTeacher() {
+      stopSpeech();
+      teacher.hidden = true;
+      teach.setAttribute('aria-expanded', 'false');
+      solution?.setAttribute('aria-expanded', 'false');
+      imageButton.inert = false;
+      for (const target of targets) target.inert = false;
+    }
+    function showTeacher(control, kind, title, text) {
+      const open = control.getAttribute('aria-expanded') === 'true';
+      closeTeacher();
+      if (open) return;
+      useHelp(question, kind);
+      teacher.replaceChildren(node('h2', {}, title), node('p', {}, text));
+      teacher.hidden = false;
+      imageButton.inert = true;
+      for (const target of targets) target.inert = true;
+      control.setAttribute('aria-expanded', 'true');
+      speak(question.id + kind, text, getData().settings.rate);
+    }
+    const teach = button([speakerIcon(), 'Öğret'],
+      () => showTeacher(teach, 'hint', 'Nasıl düşünmeliyim?', question.aciklama), true,
+      {'aria-controls': 'teacher', 'aria-expanded': 'false'});
+    const solution = scorable(question) ? button('Çözümü öğren',
+      () => showTeacher(solution, 'solution', 'Çözümü öğren', question.cozum), false,
+      {'aria-controls': 'teacher', 'aria-expanded': 'false'}) : null;
+    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, solution, mark);
     feedback = node('p', {class: 'feedback', role: 'status', 'aria-live': 'polite'});
     confirm = button('Cevabı onayla', () => submit(), true, {disabled: true});
-    next = button(session.index + 1 === sequence.length ? 'Çalışmayı bitir' : 'Sonraki soru', () => {
+    const nextLabel = session.index + 1 === sequence.length ? 'Çalışmayı bitir' : 'Sonraki soru';
+    next = button('→', () => {
       if (!session.submitted) {
         results.set(question.id, attempt(question, null, 'practice', clock.lap()));
       }
       advance();
-    });
-    exit = button('Çalışmadan çık', () => {
+    }, false, {'aria-label': nextLabel, title: nextLabel});
+    exit = button('×', () => {
       if (!exam || window.confirm('Sınav alıştırmasından çıkmak istiyor musun?')) location.hash = lessonUrl;
-    });
-    root.replaceChildren(node('article', {class: 'stack'},
-      node('header', {class: 'question-head'}, node('div', {class: 'question-line'}, exit, node('span', {class: 'muted'}, lesson.ad), position, timer),
+    }, false, {'aria-label': 'Çalışmadan çık', title: 'Çalışmadan çık'});
+    root.replaceChildren(node('article', {class: 'question-player', onkeydown: event => {
+      if (event.key === 'Escape' && !teacher.hidden) closeTeacher();
+    }},
+      node('header', {class: 'question-head'}, node('div', {class: 'question-line'}, exit,
+        node('div', {class: 'question-title'}, position, node('span', {class: 'muted'}, lesson.ad)), timer),
         meter(session.index + 1, sequence.length, 'Çalışma ilerlemesi')),
-      node('div', {class: 'question-layout'}, node('div', {class: 'stack'},
-        generated ? node('p', {class: 'question-instruction'}, question.orijinal_yonerge) : null,
-        node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets)), choiceGroup, tools), teacher),
-      feedback, node('div', {class: 'actions question-actions'},
-        exam ? null : button('Önceki soru', () => { session.index--; render(true); }, false, {disabled: session.index === 0}),
+      generated ? node('p', {class: 'question-instruction'}, question.orijinal_yonerge) : null,
+      node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets), teacher),
+      tools, choiceGroup, feedback, node('div', {class: 'question-actions'},
+        exam ? null : button('←', () => { session.index--; render(true); }, false,
+          {disabled: session.index === 0, 'aria-label': 'Önceki soru', title: 'Önceki soru'}),
         confirm, exam ? button('Boş bırak', () => { session.choice = null; submit(true); }) : next)));
     if (focusHeading) {
       window.scrollTo(0, 0);
