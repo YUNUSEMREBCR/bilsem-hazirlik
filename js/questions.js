@@ -149,7 +149,6 @@ export function mountSession(root, lesson, sequence, options) {
       stopSpeech();
       teacher.hidden = true;
       teach.setAttribute('aria-expanded', 'false');
-      solution?.setAttribute('aria-expanded', 'false');
       hint.setAttribute('aria-expanded', 'false');
     }
     function showTeacher(control, kind, title, text) {
@@ -167,10 +166,7 @@ export function mountSession(root, lesson, sequence, options) {
       {'aria-controls': 'teacher', 'aria-expanded': 'false'});
     const hint = button('İpucu', () => showTeacher(hint, 'hint', 'İpucu', question.ikinci_ipucu), false,
       {'aria-controls': 'teacher', 'aria-expanded': 'false'});
-    const solution = scorable(question) ? button('Çözümü öğren',
-      () => showTeacher(solution, 'solution', 'Çözümü öğren', question.cozum), false,
-      {'aria-controls': 'teacher', 'aria-expanded': 'false'}) : null;
-    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, hint, solution, mark);
+    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, hint, mark);
     feedback = node('p', {class: 'feedback', role: 'status', 'aria-live': 'polite'});
     confirm = button('Cevabı onayla', () => submit(), true, {disabled: true});
     const nextLabel = session.index + 1 === sequence.length ? 'Çalışmayı bitir' : 'Sonraki soru';

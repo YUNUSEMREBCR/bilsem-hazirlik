@@ -53,10 +53,10 @@ def generated(browser, base, records):
     expect(page.get_by_role("heading", name="Sınav 1")).to_be_visible()
     page.get_by_role("link", name="Sınav 1").click()
     expect(page.get_by_role("heading", name="Soru 1 / 50")).to_be_visible()
-    for label in ["İpucu", "Çözümü öğren"]:
-        page.get_by_role("button", name=label).tap()
-        expect(page.locator("#teacher h2")).to_have_text(label)
-        assert page.locator("#teacher").bounding_box()["y"] >= page.locator(".question-sheet").evaluate("el => el.getBoundingClientRect().bottom")
+    expect(page.get_by_role("button", name="Çözümü öğren")).to_have_count(0)
+    page.get_by_role("button", name="İpucu").tap()
+    expect(page.locator("#teacher h2")).to_have_text("İpucu")
+    assert page.locator("#teacher").bounding_box()["y"] >= page.locator(".question-sheet").evaluate("el => el.getBoundingClientRect().bottom")
     page.get_by_role("button", name="Öğret").tap()
     expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
     assert page.evaluate("voiceActions.at(-1)") == "play"

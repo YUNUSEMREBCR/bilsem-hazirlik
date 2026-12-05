@@ -94,6 +94,7 @@ def first_lesson(browser, base):
     expect(page.get_by_role("dialog")).to_be_visible()
     page.keyboard.press("Escape")
     expect(page.get_by_role("dialog")).to_have_count(0)
+    expect(page.get_by_role("button", name="Çözümü öğren")).to_have_count(0)
     page.get_by_role("button", name="Öğret").click()
     expect(page.get_by_role("heading", name="Nasıl düşünmeliyim?")).to_be_visible()
     assert page.evaluate("speechEvents.at(-1)") == "play"

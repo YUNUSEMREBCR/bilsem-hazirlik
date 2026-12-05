@@ -24,6 +24,6 @@
 
 - Örnek Sorular bölümünde her kaynak ayrı bir derstir. İlk üç ders Genel Yetenek 4, Genel Yetenek 5 ve Benzeşim’dir. Her biri 50 orijinal soru içerir. Aile ders paketleri yalnız cihazda içe aktarılır, Git dışında tutulur.
 - Oluşturulan Sınavlar bölümünde yalnız hazır özgün sınavları manifestodan kimlik sırasıyla göster. İlk sınavın görünen adı Sınav 1’dir. “Sınav 2 oluştur” talebinde 50 yeni bağımsız karma soru hazırlayıp yeni kimlikle ekle. Önceki sınavları, soru dosyalarını, görselleri ve kayıt anahtarlarını koru.
-- Menü seçimi kayıtlı soruyu, ilk girişte birinci soruyu doğrudan açar. Türkçe Öğret, İpucu ve doğrulanmış Çözüm metinleri görselin dışında kalır.
+- Menü seçimi kayıtlı soruyu, ilk girişte birinci soruyu doğrudan açar. Çocuk soru ekranında yalnız Öğret ve İpucu öğretmen desteği sunar. Metinler görselin dışında kalır. Çözüm açıklaması veli incelemesinde yer alır.
 
 Kullanıcı ders001, ders002 ve ders003 için yayın hakkını açıkça doğruladı. Bu üç dersin kırpılmış görselleri ve JSON dosyaları yayımlanabilir. Gelecek kaynakları ayrı değerlendir.
