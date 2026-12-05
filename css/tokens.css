@@ -1,0 +1,20 @@
+:root {
+  color-scheme: light;
+  --background: #f5f6fa;
+  --surface: #fff;
+  --primary: #5365cf;
+  --primary-strong: #414fae;
+  --heading: #19243c;
+  --text: #334155;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --success: #16a394;
+  --warning: #d97706;
+  --success-text: #087468;
+  --warning-text: #92400e;
+  --tint: #eef0ff;
+  --focus: #3447b0;
+  --radius: 24px;
+  --shadow: 0 8px 24px #19243c08;
+  --space: 8px;
+}

@@ -1,0 +1,14 @@
+.lesson-intro { display: grid; gap: 16px; }
+.lesson-intro p { margin: 0; overflow-wrap: anywhere; }
+.sets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 8px; }
+.sets a { min-height: 64px; flex-direction: column; gap: 0; }
+.map { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
+.map a { padding: 4px; border-radius: 10px; }
+.map a[data-status="good"] { background: #ddf5ef; color: var(--success-text); }
+.map a[data-status="retry"], .map a[data-status="pending"] { background: #fef1d8; color: var(--warning-text); }
+.map a[data-status="flag"] { background: var(--tint); color: var(--primary-strong); }
+.filters { display: flex; align-items: end; flex-wrap: wrap; gap: 8px; }
+.review-row { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(0, 1.3fr) minmax(160px, .8fr); gap: 16px; }
+.review-row img { background: var(--surface); }
+.review-row details p { margin: 4px 0 12px; }
+.review-row summary { cursor: pointer; min-height: 44px; align-content: center; }

@@ -1,0 +1,11 @@
+/kaynak-pdf/
+*.pdf
+/dersler/yerel.json
+/dersler/*/yerel/
+/reports/local/
+/.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+/bilsem-ilerleme*.json
+/bilsem-inceleme*.json

@@ -1,0 +1,131 @@
+{
+  "surum": 1,
+  "altyapi": "statik uygulama, veli ekranı, analitik, veri aktarımı ve çevrimdışı kullanım doğrulandı",
+  "ders001": {
+    "durum": "ilk ders kalite kapısı geçti",
+    "partiler": [
+      {
+        "ilk": 1,
+        "son": 10,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 11,
+        "son": 20,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 21,
+        "son": 30,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 31,
+        "son": 40,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 41,
+        "son": 50,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      }
+    ],
+    "yayinlanabilir": false,
+    "kaynak_anahtar": 50
+  },
+  "ders002": {
+    "durum": "50 soru yerelde ve görsel kontrolden geçti",
+    "partiler": [
+      {
+        "ilk": 1,
+        "son": 10,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 11,
+        "son": 20,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 21,
+        "son": 30,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 31,
+        "son": 40,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 41,
+        "son": 50,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      }
+    ],
+    "yayinlanabilir": false,
+    "inceleme_bekliyor": 1,
+    "kaynak_anahtar": 49
+  },
+  "ders003": {
+    "durum": "50 soru yerelde ve görsel kontrolden geçti",
+    "partiler": [
+      {
+        "ilk": 1,
+        "son": 10,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 11,
+        "son": 20,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 21,
+        "son": 30,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 31,
+        "son": 40,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      },
+      {
+        "ilk": 41,
+        "son": 50,
+        "kirpim": "görsel kontrol",
+        "anlatim": "hazır"
+      }
+    ],
+    "yayinlanabilir": false,
+    "kaynak_anahtar": 50
+  },
+  "testler": {
+    "icerik": "150 soru doğrulandı",
+    "tarayici": "6 ekran boyutu ve 18 ekran görüntüsü",
+    "senaryolar": [
+      "soru, set ve yakınlaştırma",
+      "süreli sınav akışı",
+      "4 ve 6 seçenek",
+      "puanlanmayan soru",
+      "yerel ses akışı simülasyonu",
+      "ilerleme ve inceleme dışa aktarımı",
+      "sayfa alt dizini",
+      "bozuk indirme sonrası önceki sürüm",
+      "yeni sürüm çevrimdışı"
+    ]
+  }
+}

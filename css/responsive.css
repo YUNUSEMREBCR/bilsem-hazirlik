@@ -1,0 +1,14 @@
+@media (max-width: 799px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .navigation { position: fixed; z-index: 2; inset: auto 0 0; background: var(--surface); border: 0; border-top: 1px solid var(--border); flex-direction: row; justify-content: space-around; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  .navigation a { justify-content: center; text-align: center; flex: 1; padding-inline: 4px; font-size: .875rem; }
+  .shell footer { grid-column: 1; padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .lesson-row { grid-template-columns: 48px minmax(0, 1fr); padding: 16px; }
+  .lesson-row > :last-child { grid-column: 2; }
+  .review-row { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .choice-grid { grid-template-columns: repeat(calc(var(--columns) / 2), minmax(0, 1fr)); }
+  .question-actions .primary { flex: 1 1 100%; order: -1; }
+  .card { padding: 16px; }
+}

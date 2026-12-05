@@ -1,0 +1,27 @@
+@import url('./tokens.css');
+@import url('./components.css');
+@import url('./dashboard.css');
+@import url('./lesson.css');
+@import url('./question.css');
+@import url('./responsive.css');
+
+* { box-sizing: border-box; }
+html { min-height: 100%; scroll-padding-block: 80px; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.55 system-ui, sans-serif; }
+h1, h2, h3 { color: var(--heading); margin: 0; line-height: 1.14; letter-spacing: -.035em; }
+h1 { font-size: clamp(2rem, 4vw, 3.25rem); }
+h2 { font-size: clamp(1.375rem, 2.5vw, 1.85rem); }
+h3 { font-size: 1.125rem; }
+p { margin-block: 0 1rem; }
+a { color: var(--primary-strong); text-underline-offset: .2em; }
+img { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+button, select { cursor: pointer; }
+button:disabled { cursor: default; opacity: .5; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+[hidden] { display: none !important; }
+footer { padding: 24px; color: var(--muted); font-size: .875rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+h1[tabindex="-1"]:focus { outline: none; }

@@ -1,0 +1,31 @@
+.button, .brand, .navigation a, .choice, .map a {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  text-decoration: none; font-weight: 650; min-height: 48px;
+}
+.button, .choice {
+  border: 1px solid var(--border); border-radius: 14px; background: var(--surface);
+  color: var(--heading); padding: 10px 16px; transition: background .16s, border-color .16s, color .16s;
+}
+.button:hover:not(:disabled), .choice:hover:not(:disabled) { border-color: var(--primary); }
+.button:active:not(:disabled), .choice:active:not(:disabled) { background: var(--tint); color: var(--heading); }
+.primary { background: var(--primary-strong); color: white; border-color: var(--primary-strong); }
+.primary:hover:not(:disabled) { background: var(--focus); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; }
+.stack { display: grid; gap: 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.muted { color: var(--muted); }
+.eyebrow { color: var(--primary-strong); font-size: .875rem; font-weight: 720; margin: 0; }
+.pill { display: inline-flex; border-radius: 999px; padding: 4px 12px; background: var(--tint); color: var(--primary-strong); font-size: .875rem; width: fit-content; }
+progress { appearance: none; inline-size: 100%; block-size: 8px; border: 0; border-radius: 999px; background: var(--border); }
+progress::-webkit-progress-bar { background: var(--border); border-radius: 999px; }
+progress::-webkit-progress-value { background: var(--primary); border-radius: 999px; }
+progress::-moz-progress-bar { background: var(--primary); border-radius: 999px; }
+label { display: grid; gap: 4px; font-weight: 580; }
+input, select, textarea { min-width: 0; min-height: 48px; padding: 8px 12px; background: var(--surface); color: var(--heading); border: 1px solid var(--muted); border-radius: 12px; }
+dialog { max-inline-size: min(96vw, 1100px); max-block-size: 94dvh; border: 1px solid var(--border); border-radius: 16px; }
+dialog::backdrop { background: #19243cbb; }
+dialog img { max-inline-size: 100%; margin-block-start: 8px; }
+.feedback { min-height: 1.5em; margin: 0; }
+.feedback.good { color: var(--success-text); animation: confirm .2s ease-out; }
+.feedback.retry { color: var(--warning-text); }
+@keyframes confirm { from { opacity: .35; transform: translateY(4px); } }
