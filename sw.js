@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'bilsem:' + scope + ':';
-const shellName = prefix + 'shell-v7';
+const shellName = prefix + 'shell-v8';
 const indexName = prefix + 'lesson-index-v1';
 const at = path => new URL(path, scope).href;
 const shell = [
@@ -15,7 +15,11 @@ const generatedManifest = at('olusturulan-sinavlar/sinavlar.json');
 const pending = new Map();
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(shellName).then(cache => cache.addAll(shell.map(url => new Request(url, {cache: 'reload'})))));
+  event.waitUntil((async () => {
+    const cache = await caches.open(shellName);
+    await cache.addAll(shell.map(url => new Request(url, {cache: 'reload'})));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', event => {
