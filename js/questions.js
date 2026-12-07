@@ -1,24 +1,11 @@
 import {node, button, link, meter, displayImage} from './ui.js';
 import {activeClock, countdown} from './exam.js';
-import {attempt, flag, recordFor, remember, useHelp} from './progress.js';
-import {getData, change, progressGroup} from './storage.js';
+import {attempt, remember} from './progress.js';
+import {change, progressGroup} from './storage.js';
 import {scorable} from './lessons.js';
-import {speak, stopSpeech, playTeacher} from './speech.js';
 import {sessionUrl} from './router.js';
 
 const rates = [0, 30, 45, 60, 90, 120];
-function speakerIcon() {
-  const ns = 'http://www.w3.org/2000/svg';
-  const icon = document.createElementNS(ns, 'svg');
-  icon.setAttribute('viewBox', '0 0 24 24');
-  icon.setAttribute('aria-hidden', 'true');
-  icon.classList.add('speaker');
-  const path = document.createElementNS(ns, 'path');
-  path.setAttribute('d', 'M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12');
-  icon.append(path);
-  return icon;
-}
-
 export function mountSession(root, lesson, sequence, options) {
   const exam = options.mode === 'exam';
   const generated = lesson.icerik_turu === 'olusturulan_sinav';
@@ -35,13 +22,10 @@ export function mountSession(root, lesson, sequence, options) {
   let choices;
   let confirm;
   let next;
-  let mark;
-  let teacher;
 
   function halt() {
     clearTimer();
     clock?.stop();
-    stopSpeech();
   }
 
   function select(letter) {
@@ -53,8 +37,8 @@ export function mountSession(root, lesson, sequence, options) {
     feedback.className = 'feedback';
   }
 
-  function submit(expired = false) {
-    if (disposed || session.locked || (!expired && session.choice === null)) return;
+  function submit() {
+    if (disposed || session.locked || session.choice === null) return;
     clearTimer();
     const result = attempt(question, session.choice, exam ? 'exam' : 'practice', clock.lap());
     results.set(question.id, result);
@@ -131,7 +115,6 @@ export function mountSession(root, lesson, sequence, options) {
       return [node('button', {type: 'button', class: 'image-target', tabindex: -1,
         style: padding, 'aria-label': option.harf + ' görsel seçeneği', onclick: () => select(option.harf)})];
     });
-    teacher = node('aside', {id: 'teacher', class: 'teacher', hidden: true, 'aria-live': 'polite'});
     choices = question.siklar.map(option => node('button', {type: 'button', value: option.harf,
       class: option.image ? 'choice choice-with-image' : 'choice',
       'aria-label': option.harf + ' seçeneği' + (option.sesli_metin ? ', ' + option.sesli_metin : ''),
@@ -139,64 +122,29 @@ export function mountSession(root, lesson, sequence, options) {
       option.image ? node('img', {src: option.image, alt: ''}) : null));
     const columns = question.siklar.length === 6 ? 6 : 4;
     const choiceGroup = node('div', {class: 'choice-grid', style: '--columns:' + columns, role: 'group', 'aria-label': 'Cevap seçenekleri'}, choices);
-    mark = button(recordFor(question).flagged ? 'İşareti kaldır' : 'İşaretle', () => {
-      flag(question);
-      const flagged = recordFor(question).flagged;
-      mark.textContent = flagged ? 'İşareti kaldır' : 'İşaretle';
-      mark.setAttribute('aria-pressed', String(flagged));
-    }, false, {'aria-pressed': String(recordFor(question).flagged)});
-    function closeTeacher() {
-      stopSpeech();
-      teacher.hidden = true;
-      hint.setAttribute('aria-expanded', 'false');
-    }
-    function showTeacher(control, kind, title, text) {
-      const open = control.getAttribute('aria-expanded') === 'true';
-      closeTeacher();
-      if (open) return;
-      useHelp(question, kind);
-      teacher.replaceChildren(node('h2', {}, title), node('p', {}, text));
-      teacher.hidden = false;
-      control.setAttribute('aria-expanded', 'true');
-      speak(question.id + kind, text, getData().settings.rate);
-    }
-    const teach = button([speakerIcon(), 'Öğret'], () => {
-      teacher.hidden = true;
-      hint.setAttribute('aria-expanded', 'false');
-      useHelp(question, 'hint');
-      const text = [question.sesli_yonerge, question.aciklama].filter(Boolean).join(' ');
-      playTeacher(question.id + '-teach', question.teacherAudio, text, getData().settings.rate, state => {
-        teach.setAttribute('aria-pressed', String(state === 'playing'));
-        if (state === 'unavailable') feedback.textContent = 'Ses çalınamadı. Tekrar dokunabilirsin.';
-      });
-    }, true, {'aria-pressed': 'false'});
-    const hint = button('İpucu', () => showTeacher(hint, 'hint', 'İpucu', question.ikinci_ipucu), false,
-      {'aria-controls': 'teacher', 'aria-expanded': 'false'});
-    const tools = exam ? null : node('div', {class: 'question-tools', 'aria-label': 'Öğretmen araçları'}, teach, hint, mark);
     feedback = node('p', {class: 'feedback', role: 'status', 'aria-live': 'polite'});
     confirm = button('Cevabı onayla', () => submit(), true, {disabled: true});
-    const nextLabel = session.index + 1 === sequence.length ? 'Çalışmayı bitir' : 'Sonraki soru';
-    next = button('→', () => {
-      if (!session.submitted) {
-        results.set(question.id, attempt(question, null, 'practice', clock.lap()));
-      }
+    const lastQuestion = session.index + 1 === sequence.length;
+    const nextLabel = lastQuestion ? 'Çalışmayı bitir' : 'İleri · Sonraki soru';
+    next = button(lastQuestion ? 'Bitir ✓' : 'İleri →', () => {
+      if (!session.submitted) return;
       advance();
-    }, false, {'aria-label': nextLabel, title: nextLabel});
+    }, false, {disabled: true, class: 'button step-button', 'aria-label': nextLabel, title: nextLabel});
     exit = button('×', () => {
       if (!exam || window.confirm('Sınav alıştırmasından çıkmak istiyor musun?')) location.hash = lessonUrl;
     }, false, {'aria-label': 'Çalışmadan çık', title: 'Çalışmadan çık'});
-    root.replaceChildren(node('article', {class: 'question-player', onkeydown: event => {
-      if (event.key === 'Escape' && !teacher.hidden) closeTeacher();
-    }},
+    root.replaceChildren(node('article', {class: 'question-player'},
       node('header', {class: 'question-head'}, node('div', {class: 'question-line'}, exit,
         node('div', {class: 'question-title'}, position, node('span', {class: 'muted'}, lesson.ad)), timer),
         meter(session.index + 1, sequence.length, 'Çalışma ilerlemesi')),
-      generated ? node('p', {class: 'question-instruction'}, question.orijinal_yonerge) : null,
-      node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets)),
-      tools, teacher, choiceGroup, feedback, node('div', {class: 'question-actions'},
-        exam ? null : button('←', () => { session.index--; render(true); }, false,
-          {disabled: session.index === 0, 'aria-label': 'Önceki soru', title: 'Önceki soru'}),
-        confirm, exam ? button('Boş bırak', () => { session.choice = null; submit(true); }) : next)));
+      node('section', {class: 'prompt-box'}, node('h2', {}, 'Soru'),
+        node('p', {class: 'question-instruction'}, question.orijinal_yonerge || 'Görseli incele ve doğru seçeneği bul.'),
+        node('figure', {class: 'question-sheet'}, node('div', {class: 'image-figure'}, imageButton, targets))),
+      node('section', {class: 'answers-box'}, node('h2', {}, 'Seçenekler'), choiceGroup),
+      node('div', {class: 'controls-box'}, feedback, node('div', {class: 'question-actions'},
+        exam ? null : button('← Geri', () => { session.index--; render(true); }, false,
+          {class: 'button step-button', disabled: session.index === 0, 'aria-label': 'Geri · Önceki soru', title: 'Önceki soru'}),
+        confirm, exam ? null : next))));
     if (focusHeading) {
       window.scrollTo(0, 0);
       position.focus({preventScroll: true});
@@ -204,7 +152,7 @@ export function mountSession(root, lesson, sequence, options) {
     if (seconds) clearTimer = countdown(seconds, remaining => {
       timer.textContent = remaining + ' sn';
       timer.dataset.urgent = String(remaining <= 10);
-    }, () => submit(true));
+    }, () => { feedback.textContent = 'Süre doldu. Devam etmek için cevabını seçip onayla.'; });
   }
 
   render(false);

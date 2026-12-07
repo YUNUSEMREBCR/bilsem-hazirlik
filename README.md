@@ -10,7 +10,7 @@ Proje kökünde aşağıdaki komutu çalıştır ve tarayıcıda [yerel çalış
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Çalışma alanı alıştırma, 10 soruluk set, tekrar ve isteğe bağlı zamanlayıcılı sınav alıştırması sunar. Soru görseline dokunarak büyütebilirsin. Öğret düğmesi kayıtlı Türkçe anlatımı çalar. Yeniden dokununca ses durur. İpucu ayrı açılır. Sınav alıştırmasında arka planda geçen süre de geri sayıma dahildir. Puanlanabilir boş sorular sınav puanı paydasına girer. Statik JSON cevapları tarayıcıdan erişilebilir olduğundan sınav modu kişisel alıştırma içindir.
+Çalışma alanı alıştırma, 10 soruluk set, tekrar ve isteğe bağlı zamanlayıcılı sınav alıştırması sunar. Soru görseline dokunarak büyütebilirsin. Soru, seçenekler ve cevap düğmeleri üç ayrı kutudadır. İleri gitmek için bir seçeneği işaretleyip cevabını onayla. Sınav alıştırmasında arka planda geçen süre de geri sayıma dahildir. Süre dolduğunda soru açık kalır. Statik JSON cevapları tarayıcıdan erişilebilir olduğundan sınav modu kişisel alıştırma içindir.
 
 Veli paneli ders ilerlemesini ve deneme sonuçlarını gösterir. `review.html` adresindeki filtreli veli incelemesinde görsel, kaynak cevap ve öğretmen metni bulunur. Bu statik sayfanın erişim denetimi yoktur. Notları JSON olarak dışa aktarabilir, yeni bir oturumda soru kimliği ve sürümüyle birlikte iletebilirsin. Eski bir içerik sürümünün yerel onayı yeni sürüme otomatik taşınmaz.
 
@@ -86,3 +86,5 @@ Bilgisayarda `python araclar/aile_paketi.py` komutu üç yerel dersi ve orijinal
 **Oluşturulan Sınavlar → Sınav 1** mevcut 50 özgün karma soruyu doğrudan açar. Yeni sınavlar hazır olduklarında sırayla listelenir.
 
 Genel Yetenek 4, Genel Yetenek 5 ve Benzeşim dersleri telefonda Örnek Sorular bölümünden doğrudan açılır. Bu üç ders için paket aktarmak gerekmez.
+
+Sınav 2, on beceri alanında 50 özgün karma soru içerir.

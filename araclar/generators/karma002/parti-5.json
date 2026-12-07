@@ -1,0 +1,396 @@
+[
+  {
+    "aile": "sayi",
+    "model": {
+      "op": "remain",
+      "numbers": [
+        40,
+        9,
+        13
+      ],
+      "labels": [
+        "Başta",
+        "Sabah",
+        "Akşam"
+      ],
+      "wrong": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "yonerge": "Kırk fideden sabah dokuz, akşam on üç fide dikiliyor. Kaçı dikilmeyi bekliyor?",
+    "dusun": "Dikilen iki grubu toplamdan çıkar. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Dikilen iki grubu toplamdan çıkar. Ortadaki bölümü de kontrol et.",
+    "cozum": "Dikilen iki grubu toplamdan çıkar. Aranan sayı 18.",
+    "kural": "Dikilen iki grubu toplamdan çıkar.",
+    "taktik": "Dikilen iki grubu toplamdan çıkar.",
+    "zorluk": "baslangic"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "middle",
+      "examples": [
+        "TCTTD",
+        "ESDXX"
+      ],
+      "target": "SCXTA",
+      "wrong": [
+        "SSSLS",
+        "HLSSP",
+        "TPPPS",
+        "TDDHS",
+        "LXPXP",
+        "EDPPH",
+        "SPCXL"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce kare şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce kare şeklinin yerini izle. Son iki konumu incele.",
+    "cozum": "İlk iki şeklin yerini değiştir. Sonuç: daire, kare, artı, üçgen, yıldız.",
+    "kural": "İlk iki şeklin yerini değiştir.",
+    "taktik": "Önce kare şeklinin yerini izle.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "donusum",
+    "model": {
+      "op": "half",
+      "size": 3,
+      "tile": "0000TS00A"
+    },
+    "yonerge": "Kartı yarım tur çevir. Hangi kart oluşur?",
+    "dusun": "Kartı yarım tur çevir. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Kartı yarım tur çevir. Bir seçeneği örnek üzerinde dene.",
+    "cozum": "Kartı yarım tur çevir. Ortadaki hücre yerinde kalır.",
+    "kural": "Kartı yarım tur çevir.",
+    "taktik": "Kartı yarım tur çevir.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "donusum",
+    "model": {
+      "op": "vertical",
+      "size": 3,
+      "tile": "0000A00ST"
+    },
+    "yonerge": "Kartın sağ ve sol yanlarını aynada değiştir. Hangi kart oluşur?",
+    "dusun": "Kartın sağ ve sol yanlarını aynada değiştir. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Kartın sağ ve sol yanlarını aynada değiştir. İşaretlediğin yerleri yeniden say.",
+    "cozum": "Kartın sağ ve sol yanlarını aynada değiştir. Ortadaki hücre yerinde kalır.",
+    "kural": "Kartın sağ ve sol yanlarını aynada değiştir.",
+    "taktik": "Kartın sağ ve sol yanlarını aynada değiştir.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "oruntu",
+    "model": {
+      "op": "ramp",
+      "start": 11,
+      "step": 4,
+      "steps": [
+        7,
+        -2
+      ],
+      "length": 7,
+      "missing": 4,
+      "wrong": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    "yonerge": "Sayı yolunda bir taşın üzeri kapanmış. Hangi sayı eksik?",
+    "dusun": "11 ile başlayan yolun iki komşu taşı arasındaki farkı say. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "11 ile başlayan yolun iki komşu taşı arasındaki farkı say. Bir seçeneği örnek üzerinde dene.",
+    "cozum": "Her yeni adım bir öncekinden bir fazla. Aranan sayı 33.",
+    "kural": "Her yeni adım bir öncekinden bir fazla.",
+    "taktik": "11 ile başlayan yolun iki komşu taşı arasındaki farkı say.",
+    "zorluk": "baslangic"
+  },
+  {
+    "aile": "sayi",
+    "model": {
+      "op": "difference",
+      "numbers": [
+        31,
+        17
+      ],
+      "labels": [
+        "Zeynep",
+        "Ege"
+      ],
+      "wrong": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "yonerge": "Zeynep’in bilyeleri Ege’ninkinden kaç fazla?",
+    "dusun": "İki miktar arasındaki farkı bul. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "İki miktar arasındaki farkı bul. Son adımdan geriye doğru bak.",
+    "cozum": "İki miktar arasındaki farkı bul. Aranan sayı 14.",
+    "kural": "İki miktar arasındaki farkı bul.",
+    "taktik": "İki miktar arasındaki farkı bul.",
+    "zorluk": "baslangic"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "left",
+      "examples": [
+        "SSCXXD",
+        "XDEPDH"
+      ],
+      "target": "PSDXTA",
+      "wrong": [
+        "LSECCP",
+        "LHPPLP",
+        "SDTHTT",
+        "EXTHDD",
+        "ATLATE",
+        "LADEDD",
+        "LAATLE"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce beşgen şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce beşgen şeklinin yerini izle. Bir seçeneği örnek üzerinde dene.",
+    "cozum": "İlk şekli sona taşı. Sonuç: kare, baklava, artı, üçgen, yıldız, beşgen.",
+    "kural": "İlk şekli sona taşı.",
+    "taktik": "Önce beşgen şeklinin yerini izle.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "yon",
+    "model": {
+      "op": "code",
+      "code": {
+        "1": "A",
+        "2": "C",
+        "3": "T",
+        "4": "L"
+      },
+      "digits": [
+        2,
+        2,
+        4,
+        1
+      ],
+      "wrong": [
+        "CEHS",
+        "LCEC",
+        "LECP",
+        "DHSD",
+        "TDCE",
+        "TACD"
+      ]
+    },
+    "yonerge": "Şifre anahtarına göre alttaki sayı dizisinin şekillerle yazılışı hangisi?",
+    "dusun": "İlk sayı 2. Önce onun şekline bak. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "İlk sayı 2. Önce onun şekline bak. İlk iki konumu karşılaştır.",
+    "cozum": "daire, daire, hilal, yıldız.",
+    "kural": "Sayıları anahtardaki şekillerle sırayla değiştir.",
+    "taktik": "İlk sayı 2. Önce onun şekline bak.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "oruntu",
+    "model": {
+      "op": "alternating",
+      "start": 9,
+      "step": 3,
+      "steps": [
+        6,
+        -2
+      ],
+      "length": 7,
+      "missing": 3,
+      "wrong": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    "yonerge": "Sayı yolunda bir taşın üzeri kapanmış. Hangi sayı eksik?",
+    "dusun": "9 ile başlayan yolun iki komşu taşı arasındaki farkı say. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "9 ile başlayan yolun iki komşu taşı arasındaki farkı say. Son adımdan geriye doğru bak.",
+    "cozum": "Bir ileri sıçrama ile bir geri adım sırayla tekrarlanıyor. Aranan sayı 19.",
+    "kural": "Bir ileri sıçrama ile bir geri adım sırayla tekrarlanıyor.",
+    "taktik": "9 ile başlayan yolun iki komşu taşı arasındaki farkı say.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "reverse",
+      "examples": [
+        "LPLS",
+        "EDTT"
+      ],
+      "target": "XDES",
+      "wrong": [
+        "XETC",
+        "HCCA",
+        "EAEH",
+        "HLEP",
+        "CCCT",
+        "ATPL",
+        "XSCS"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce artı şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce artı şeklinin yerini izle. İlk iki konumu karşılaştır.",
+    "cozum": "Diziyi sondan başa oku. Sonuç: kare, halka, baklava, artı.",
+    "kural": "Diziyi sondan başa oku.",
+    "taktik": "Önce artı şeklinin yerini izle.",
+    "zorluk": "orta"
+  }
+]

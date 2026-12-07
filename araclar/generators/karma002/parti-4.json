@@ -1,0 +1,322 @@
+[
+  {
+    "aile": "sayi",
+    "model": {
+      "op": "share",
+      "numbers": [
+        32,
+        4
+      ],
+      "labels": [
+        "Boncuk",
+        "Bileklik"
+      ],
+      "wrong": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "yonerge": "Boncuklar dört bilekliğe eşit paylaştırılırsa birine kaç boncuk düşer?",
+    "dusun": "Her gruba aynı sayıda pay ver. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Her gruba aynı sayıda pay ver. İşaretlediğin yerleri yeniden say.",
+    "cozum": "Her gruba aynı sayıda pay ver. Aranan sayı 8.",
+    "kural": "Her gruba aynı sayıda pay ver.",
+    "taktik": "Her gruba aynı sayıda pay ver.",
+    "zorluk": "baslangic"
+  },
+  {
+    "aile": "donusum",
+    "model": {
+      "op": "horizontal",
+      "size": 3,
+      "tile": "S00A00T00"
+    },
+    "yonerge": "Kartın üst ve alt yanlarını aynada değiştir. Hangi kart oluşur?",
+    "dusun": "Kartın üst ve alt yanlarını aynada değiştir. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Kartın üst ve alt yanlarını aynada değiştir. Ortadaki bölümü de kontrol et.",
+    "cozum": "Kartın üst ve alt yanlarını aynada değiştir. Ortadaki hücre yerinde kalır.",
+    "kural": "Kartın üst ve alt yanlarını aynada değiştir.",
+    "taktik": "Kartın üst ve alt yanlarını aynada değiştir.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "matris",
+    "model": {
+      "op": "both",
+      "examples": [
+        [
+          "010100",
+          "010001"
+        ],
+        [
+          "010111",
+          "101011"
+        ]
+      ],
+      "target": [
+        "010001",
+        "110100"
+      ]
+    },
+    "yonerge": "Her sırada iki karttan bir sonuç kartı yapılmış. Eksik kart hangisi?",
+    "dusun": "Yalnız ikisinde de boyalı yerleri tut. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Yalnız ikisinde de boyalı yerleri tut. Son adımdan geriye doğru bak.",
+    "cozum": "Yalnız ikisinde de boyalı yerleri tut. Son sıraya aynı işlemi uygula.",
+    "kural": "Yalnız ikisinde de boyalı yerleri tut.",
+    "taktik": "Yalnız ikisinde de boyalı yerleri tut.",
+    "zorluk": "ileri"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "echo",
+      "examples": [
+        "XDHS",
+        "ELCC"
+      ],
+      "target": "DSTC",
+      "wrong": [
+        "CTSTP",
+        "LXAAX",
+        "DAEHS",
+        "EEDPS",
+        "LSDHC",
+        "PECLX",
+        "ACEDL"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce baklava şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce baklava şeklinin yerini izle. Her satırı ayrı düşün.",
+    "cozum": "Son şekli bir kez daha ekle. Sonuç: baklava, kare, üçgen, daire, daire.",
+    "kural": "Son şekli bir kez daha ekle.",
+    "taktik": "Önce baklava şeklinin yerini izle.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "pairs",
+      "examples": [
+        "PEXLE",
+        "LHCAP"
+      ],
+      "target": "HLPDH",
+      "wrong": [
+        "DLCTS",
+        "APDPL",
+        "SHTLP",
+        "SPESC",
+        "TLTAA",
+        "PTXEE",
+        "EEHSA"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce altıgen şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce altıgen şeklinin yerini izle. Ortadaki bölümü de kontrol et.",
+    "cozum": "Yan yana gelen ikililerin yerlerini değiştir. Sonuç: hilal, altıgen, baklava, beşgen, altıgen.",
+    "kural": "Yan yana gelen ikililerin yerlerini değiştir.",
+    "taktik": "Önce altıgen şeklinin yerini izle.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "butun",
+    "model": {
+      "op": "cube_support",
+      "heights": [
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "wrong": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "yonerge": "Tam üstünde başka bir küp bulunan kaç küp var?",
+    "dusun": "Planın ilk satırındaki yükseklikler 0, 0, 0. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Planın ilk satırındaki yükseklikler 0, 0, 0. Son adımdan geriye doğru bak.",
+    "cozum": "Her dolu sütunda en üstteki küpü saymadan alttakileri topla. Aranan sayı 4.",
+    "kural": "Her dolu sütunda en üstteki küpü saymadan alttakileri topla.",
+    "taktik": "Planın ilk satırındaki yükseklikler 0, 0, 0.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "katlama",
+    "model": {
+      "size": 4,
+      "axes": [
+        "y"
+      ],
+      "holes": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "wrong": [
+        "0000010001101000",
+        "0000010000110001",
+        "0010010000010010",
+        "0000010001011000",
+        "1100000001000001",
+        "1010100000010000",
+        "0101000001000100"
+      ]
+    },
+    "yonerge": "Alt yarıyı üste katla. Delinen kâğıt açılınca delikler nerede görünür?",
+    "dusun": "Alt yarıyı üste katla. Kat çizgisine uzaklığı koru. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Alt yarıyı üste katla. Kat çizgisine uzaklığı koru. Son adımdan geriye doğru bak.",
+    "cozum": "Her delik açılan katın öteki yanında aynı uzaklıkta yeniden görünür.",
+    "kural": "Alt yarıyı üste katla.",
+    "taktik": "Alt yarıyı üste katla. Kat çizgisine uzaklığı koru.",
+    "zorluk": "ileri"
+  },
+  {
+    "aile": "matris",
+    "model": {
+      "op": "join",
+      "examples": [
+        [
+          "101000",
+          "111110"
+        ],
+        [
+          "010011",
+          "001010"
+        ]
+      ],
+      "target": [
+        "011101",
+        "010100"
+      ]
+    },
+    "yonerge": "Her sırada iki karttan bir sonuç kartı yapılmış. Eksik kart hangisi?",
+    "dusun": "Üst satırı soldan, alt satırı sağdan al. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Üst satırı soldan, alt satırı sağdan al. En son kalan olasılığı denetle.",
+    "cozum": "Üst satırı soldan, alt satırı sağdan al. Son sıraya aynı işlemi uygula.",
+    "kural": "Üst satırı soldan, alt satırı sağdan al.",
+    "taktik": "Üst satırı soldan, alt satırı sağdan al.",
+    "zorluk": "ileri"
+  },
+  {
+    "aile": "analoji",
+    "model": {
+      "op": "right",
+      "examples": [
+        "THSH",
+        "PXHD"
+      ],
+      "target": "LLAP",
+      "wrong": [
+        "LESS",
+        "DLTD",
+        "EECT",
+        "EHTC",
+        "PXTA",
+        "LCSC",
+        "HXXA"
+      ]
+    },
+    "yonerge": "İlk iki şekil dizisi aynı kuralla değişiyor. Son dizinin yeni sırası hangisi?",
+    "dusun": "Önce hilal şeklinin yerini izle. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Önce hilal şeklinin yerini izle. İşaretlediğin yerleri yeniden say.",
+    "cozum": "Son şekli başa taşı. Sonuç: beşgen, hilal, hilal, yıldız.",
+    "kural": "Son şekli başa taşı.",
+    "taktik": "Önce hilal şeklinin yerini izle.",
+    "zorluk": "orta"
+  },
+  {
+    "aile": "matris",
+    "model": {
+      "op": "one",
+      "examples": [
+        [
+          "100110",
+          "010110"
+        ],
+        [
+          "100101",
+          "110001"
+        ]
+      ],
+      "target": [
+        "001100",
+        "010100"
+      ]
+    },
+    "yonerge": "Her sırada iki karttan bir sonuç kartı yapılmış. Eksik kart hangisi?",
+    "dusun": "Yalnız bir kez boyanan yerleri tut. Önce verilen bilgiyi görsel üzerinde kontrol et. Sonra bulduğun ilişkiyi bütün seçeneklere uygula ve her adımı yeniden gözden geçir.",
+    "ipucu": "Yalnız bir kez boyanan yerleri tut. Bir seçeneği örnek üzerinde dene.",
+    "cozum": "Yalnız bir kez boyanan yerleri tut. Son sıraya aynı işlemi uygula.",
+    "kural": "Yalnız bir kez boyanan yerleri tut.",
+    "taktik": "Yalnız bir kez boyanan yerleri tut.",
+    "zorluk": "ileri"
+  }
+]

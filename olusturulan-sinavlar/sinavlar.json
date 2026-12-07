@@ -30,5 +30,36 @@
     "yayin_durumu": "hazir",
     "sinav_dosyasi": "olusturulan-sinavlar/sinav001/v1/sinav.json",
     "ses_dizini": "olusturulan-sinavlar/sinav001/v1/ses/"
+  },
+  {
+    "id": "sinav002",
+    "ad": "Sınav 2",
+    "soru_sayisi": 50,
+    "eklenme_tarihi": "2026-12-07",
+    "icerik_surumu": 1,
+    "soru_dosyasi": "sorular.json",
+    "arastirma_surumu": 1,
+    "arastirma_tarihi": "2026-12-06",
+    "icerik_turu": "olusturulan_sinav",
+    "zorluk": {
+      "baslangic": 15,
+      "ileri": 10,
+      "orta": 25
+    },
+    "beceriler": [
+      "Dikkat ve görsel algı",
+      "Görsel benzeşim ve analoji",
+      "Görsel matrisler",
+      "Kâğıt katlama",
+      "Mantıksal çıkarım ve sınıflandırma",
+      "Parça-bütün ve küp ilişkileri",
+      "Sayısal akıl yürütme",
+      "Yön bulma ve şifre çözme",
+      "Zihinsel döndürme ve simetri",
+      "Örüntü ve desen tamamlama"
+    ],
+    "seed": 20261207,
+    "yayin_durumu": "hazir",
+    "sinav_dosyasi": "olusturulan-sinavlar/sinav002/v1/sinav.json"
   }
 ]
