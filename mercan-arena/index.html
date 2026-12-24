@@ -44,7 +44,7 @@ h1,h2,p{margin:0}[hidden]{display:none!important}
 <div id="heroes"></div>
 <div id="grades"></div>
 <div class="two"><button class="go" id="play">Arenaya gir</button><button class="alt" id="learn">Nasıl oynanır?</button></div>
-<p id="how">Soldaki oklarla yürü, sağdaki ateş düğmesine bas. Atış, halkalı robota gider. Robota dokunarak da vurabilirsin.<br>Bilgisayarda ok tuşlarıyla yürü, boşlukla ateş et, E ile süper gücünü kullan.</p>
+<p id="how">Soldaki oklarla yürü, sağdaki ateş düğmesine bas. Atış gittiğin yöne gider. Robota dokunarak da vurabilirsin.<br>Bilgisayarda ok tuşlarıyla yürü, boşlukla ateş et, E ile süper gücünü kullan.</p>
 <p id="total"></p>
 </div></div>
 
@@ -287,9 +287,9 @@ function spawn(){let o,k=0;const lim=(v,a,b)=>Math.round(Math.max(a,Math.min(b,v
 const HRT=c=>`<svg viewBox="0 0 100 100"><g fill="${c}" stroke="#07323c" stroke-width="7">${SH.kalp}</g></svg>`;
 function hud(){$('hearts').innerHTML=[...Array(G.max)].map((_,i)=>HRT(i<G.hp?'#ff5d6c':'#0b6f7c')).join('');$('info').innerHTML=`${G.round}. tur<br>${G.stars} yıldız`;$('bar').firstChild.style.width=G.got/G.need*100+'%';$('sup').className=G.sup>=1?'on':''}
 /* alıştırma: 1 yürü, 2 ateş et, 3 doğru robotu vur */
-function tut(n){G.tut=n;G.walk=0;$('tip').hidden=!n;$('tip').style.top=$('q').getBoundingClientRect().bottom+14+'px';$('tip').textContent=['','Soldaki oklara basılı tut ve yürü!','Şimdi ateş düğmesine bas!','Halka hangi robottaysa ona atarsın. Yürüyüp halkayı doğru cevaba getir!'][n];$('fire').classList.toggle('tip',n==2);if(!n){save.tut=1;store()}}
-/* düğmenin vuracağı robot: yakın, baktığın yönde ve önü açık olan */
-function target(){let best=0,bs=1e9;const m=G.me;for(const b of G.bots){if(b.boss)continue;const x=b.x-G.cam.x,y=b.y-G.cam.y;if(x<0||x>VW||y<top0-10||y>VH)continue;const dx=b.x-m.x,dy=b.y-m.y,d=Math.hypot(dx,dy)||1;let v=d*(1.6-(dx*m.lx+dy*m.ly)/d);if(!G.h.ghost&&!G.h.bounce)for(let k=.1;k<1;k+=.1)if(G.w.some(w=>m.x+dx*k>w.x-8&&m.x+dx*k<w.x+w.w+8&&m.y+dy*k>w.y-8&&m.y+dy*k<w.y+w.h+8)){v+=400;break}if(v<bs){bs=v;best=b}}return best}
+function tut(n){G.tut=n;G.walk=0;$('tip').hidden=!n;$('tip').style.top=$('q').getBoundingClientRect().bottom+14+'px';$('tip').textContent=['','Soldaki oklara basılı tut ve yürü!','Şimdi ateş düğmesine bas!','Atış gittiğin yöne gider. Doğru robota doğru yürü ve ateş et!'][n];$('fire').classList.toggle('tip',n==2);if(!n){save.tut=1;store()}}
+/* atış bakılan yöne gider; o yönün 24 derece yakınındaki robota hafifçe kayar */
+function target(){let best=0,bs=1e9;const m=G.me,ml=Math.hypot(m.lx,m.ly)||1;for(const b of G.bots){if(b.boss)continue;const x=b.x-G.cam.x,y=b.y-G.cam.y;if(x<0||x>VW||y<top0-10||y>VH)continue;const dx=b.x-m.x,dy=b.y-m.y,d=Math.hypot(dx,dy)||1;const cs=(dx*m.lx+dy*m.ly)/d/ml;if(cs<.913)continue;let v=d*(1+(1-cs)*12);if(!G.h.ghost&&!G.h.bounce)for(let k=.1;k<1;k+=.1)if(G.w.some(w=>m.x+dx*k>w.x-8&&m.x+dx*k<w.x+w.w+8&&m.y+dy*k>w.y-8&&m.y+dy*k<w.y+w.h+8)){v+=400;break}if(v<bs){bs=v;best=b}}return best}
 function shoot(){if(G.mode!='play')return;const b=target();b?fire(b.x-G.me.x,b.y-G.me.y):fire(G.me.lx,G.me.ly)}
 let mT;function say(t,ms=900){$('msg').textContent=t;clearTimeout(mT);mT=setTimeout(()=>$('msg').textContent='',ms)}
 const log=(q,ok)=>{const r=G.rep[q.topic]=G.rep[q.topic]||[0,0];r[1]++;if(ok)r[0]++};
@@ -361,7 +361,9 @@ function draw(){const c=cx,d=cv.width/innerWidth*S,t=G.t||0,T=G.th||TH[0];c.setT
   for(const w of G.w){blob(c,()=>c.roundRect(w.x+4,w.y+12,w.w,w.h,16),'#0002',0);blob(c,()=>c.roundRect(w.x,w.y+4,w.w,w.h,16),T[2]);for(let i=0;i<4;i++){const q=calm?0:Math.sin(t*2+i+w.x)*2;blob(c,()=>c.arc(w.x+13+i*17,w.y+8+(i%2)*4+q,14,0,7),i%2?T[4]:T[3],3);blob(c,()=>c.arc(w.x+10+i*17,w.y+4+(i%2)*4+q,4,0,7),T[5],0)}}
   for(const q of G.gems){const y=q.y+(calm?0:Math.sin(t*3)*5);blob(c,()=>c.ellipse(q.x,q.y+28,16,5,0,0,7),'#0003',0);blob(c,()=>c.arc(q.x,y,32+Math.sin(t*5)*3,0,7),'#a63df044',0);blob(c,()=>{c.moveTo(q.x,y-24);c.lineTo(q.x+17,y-6);c.lineTo(q.x,y+24);c.lineTo(q.x-17,y-6);c.closePath()},'#a63df0');blob(c,()=>{c.moveTo(q.x,y-20);c.lineTo(q.x+5,y-6);c.lineTo(q.x,y+16);c.lineTo(q.x-12,y-6)},'#d9a0ff',0)}
   if(aim&&aim.on){c.save();c.translate(G.me.x,G.me.y);c.rotate(Math.atan2(aim.dy,aim.dx));c.fillStyle='#fff8';c.beginPath();c.roundRect(24,-G.br,G.h.bs*.75,G.br*2,G.br);c.fill();c.restore()}
-  const tg=G.mode=='play'&&target();if(tg){c.save();c.translate(tg.x,tg.y);if(!calm)c.rotate(t*1.6);c.setLineDash([19,10]);c.beginPath();c.arc(0,0,43,0,7);c.lineWidth=11;c.strokeStyle=INK;c.stroke();c.lineWidth=6;c.strokeStyle='#fff';c.stroke();c.restore()}
+  const tg=G.mode=='play'&&target();
+  if(G.mode=='play'&&!(aim&&aim.on)){const m=G.me,a=tg?Math.atan2(tg.y-m.y,tg.x-m.x):Math.atan2(m.ly,m.lx),n=tg?Math.hypot(tg.x-m.x,tg.y-m.y)-46:150;c.save();c.translate(m.x,m.y);c.rotate(a);for(let x=38;x<n;x+=22)blob(c,()=>c.arc(x,0,5,0,7),tg?'#fff':'#ffffffb0',2);if(!tg)blob(c,()=>{c.moveTo(n,-12);c.lineTo(n+18,0);c.lineTo(n,12);c.closePath()},'#fff',3);c.restore()}
+  if(tg){c.save();c.translate(tg.x,tg.y);if(!calm)c.rotate(t*1.6);c.setLineDash([19,10]);c.beginPath();c.arc(0,0,43,0,7);c.lineWidth=11;c.strokeStyle=INK;c.stroke();c.lineWidth=6;c.strokeStyle='#fff';c.stroke();c.restore()}
   [...G.bots].sort((a,b)=>a.y-b.y).forEach(b=>bot(c,b,G.freeze>0?0:t));
   const m=G.me;if(!(G.inv>0&&Math.floor(t*10)%2)){c.save();c.translate(m.x,m.y);blob(c,()=>c.ellipse(0,32,24,7,0,0,7),'#0003',0);if(m.go&&!calm)c.translate(0,-Math.abs(Math.sin(t*11))*4);{const h=G.hop>0?Math.sin(G.hop/.42*Math.PI):0,q=calm?0:m.go?Math.sin(t*22)*.05:Math.sin(t*4)*.03,k=G.kick*1.2;c.translate(0,-h*40);c.scale(.82*(1+h*.35+q+k),.82*(1+h*.35-q-k));if(G.mode=='wait'&&!calm)c.rotate(t*9%6.283)}if(G.hid)c.globalAlpha=.6;G.h.draw(c,m.go?t:t*.3,m.lx,m.ly);c.restore()}
   for(const p of G.grass){c.globalAlpha=Math.hypot(p.x-m.x,p.y-m.y)<56?.5:1;c.lineCap='round';for(let k=0;k<2;k++)for(let i=0;i<13;i++){const a=i*2.4,q=Math.sqrt(i/13)*42,x=p.x+Math.cos(a)*q,y=p.y+Math.sin(a)*q*.75+16,w=calm?4:Math.sin(t*2.4+i+p.x)*8;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x-w*.6,y-20,x+w,y-38);c.lineWidth=k?8:14;c.strokeStyle=k?(i%2?'#2fb56a':'#1f9455'):INK;c.stroke()}c.globalAlpha=1}
