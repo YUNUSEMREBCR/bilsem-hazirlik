@@ -79,7 +79,7 @@ h1,h2,p{margin:0}[hidden]{display:none!important}
 #ov{display:grid;place-items:center;background:#053c48d9;padding:14px;z-index:8}
 #card{background:var(--foam);border-radius:26px;padding:18px;width:100%;max-width:500px;text-align:center;box-shadow:0 8px 0 #0005}
 #card h2{font-size:25px;line-height:1.15;font-weight:800;margin-bottom:10px}
-.fig{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:8px 0 14px;font-weight:800;font-size:27px}
+#card h2.long{font-size:21px;line-height:1.3}.fig:empty{margin:0}.fig{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:8px 0 14px;font-weight:800;font-size:27px}
 .fig>svg,.fig .m{background:#fff;border-radius:12px}
 .fig svg{width:58px;height:58px}.seq{display:flex;gap:4px}.seq svg,.seq .what{width:clamp(34px,9.6vw,52px);height:clamp(34px,9.6vw,52px);background:#fff;border-radius:10px}.seq .what{background:var(--sun)}.fig svg.big{width:220px;height:180px}
 .fig svg.mid{width:120px;height:120px}.fig svg.line{width:100%;height:auto;padding:4px}.line text{font:800 17px 'Baloo 2',sans-serif;text-anchor:middle;stroke:none;fill:#12303a}.num{width:58px;height:58px;display:grid;place-items:center}.opt.txt{grid-template-columns:1fr 1fr}.opt.txt button{font-size:18px;line-height:1.1;min-height:60px}.mat{display:grid;gap:6px}.what{width:58px;height:58px;border-radius:12px;background:var(--sun);display:grid;place-items:center;font-size:32px}
@@ -137,7 +137,11 @@ const EN=[
  ()=>{const a=R(2,9),b=R(1,9);return{topic:'Sayılarda çözümleme',t:`${a} onluk ${b} birlik`,a:a*10+b,w:[...new Set([b*10+a,a+b,a*10+b+10,a*10+b+1,a*10,a*10+b+2])].filter(x=>x!=a*10+b),why:`${a} onluk ${a*10}, ${b} birlik ${b}. Toplam ${a*10+b}`}},
  ()=>{const k=pick([2,3,4,5,10]),m=R(1,k==10?6:7);return{topic:'Ritmik sayma',t:`${k*m}, ${k*m+k}, ${k*m+2*k}, ?`,a:k*m+3*k,why:`${RIT[k]} sayıyoruz`}},
  ()=>{const o=R(2,8)*10,x=pick([-4,-3,-2,-1,1,2,3,4]);return{topic:'Tahmin etme',t:`${o+x} hangi onluğa yakın?`,a:o,w:tens(o),why:`${o+x} ile ${o} arasında sadece ${Math.abs(x)} var`}},
- ()=>{const a=R(6,18),b=R(2,a-3);return{topic:'Sıvı ölçme',t:`${a} litreden ${b} litre döküldü`,a:a-b,why:`${a} − ${b} = ${a-b} litre kaldı`}}];
+ ()=>{const a=R(6,18),b=R(2,a-3);return{topic:'Sıvı ölçme',t:`${a} litreden ${b} litre döküldü`,a:a-b,why:`${a} − ${b} = ${a-b} litre kaldı`}},
+ ()=>{const a=R(2,9),b=R(1,9),n=a*10+b;return{topic:'Sayılarda çözümleme',t:`${n} = ? + ${b}`,a:a*10,w:tens(a*10),why:`${a} onluk ${a*10} eder`}},
+ ()=>{const n=R(12,98);return{topic:'Sayılar',t:`${n-1}, ?, ${n+1}`,a:n,w:[n+2,n-2,n+10,n-10,n+3].filter(x=>x>0),why:`${n-1}, ${n}, ${n+1}`}},
+ ()=>{const k=pick([2,3,4,5,10]),m=R(5,9);return{topic:'Ritmik sayma',t:`${k*m}, ${k*m-k}, ${k*m-2*k}, ?`,a:k*m-3*k,why:`Geriye doğru ${RIT[k].toLocaleLowerCase('tr')} sayıyoruz`}},
+ ()=>{const k=R(2,6),t=R(1,9);return{topic:'Sayılar',t:`${k} deste ve ${t} kalem`,a:k*10+t,why:`Bir deste 10 tanedir`}}];
 const wr=(q,n)=>q.w?shuf(q.w.slice(0,Math.max(n,4))).slice(0,n):wrongs(q.a,n);
 function wrongs(a,n){const s=new Set,c=shuf([a+1,a-1,a+2,a-2,a+10,a-10,a+3,a-3,a+5]);for(const x of c)if(x>0&&x!==a&&s.size<n)s.add(x);let k=4;while(s.size<n){if(a+k!==a)s.add(a+k);k++}return[...s]}
 
@@ -183,8 +187,8 @@ const LQ={
 /* sınav konuları: resimli kristal soruları */
 const CIS={küp:'<path d="M20 38 44 22h38v38L58 78H20z" fill="#ffc928"/><path d="M20 38h38v40M58 38l24-16" fill="none"/>',küre:'<circle cx="50" cy="50" r="33" fill="#ff5d6c"/><ellipse cx="50" cy="50" rx="33" ry="10" fill="none" stroke-dasharray="5 4"/>',silindir:'<path d="M26 26v48c0 14 48 14 48 0V26" fill="#1787e0"/><ellipse cx="50" cy="26" rx="24" ry="10" fill="#8cc8f5"/>','dikdörtgen prizma':'<path d="M8 44 26 30h66v26L74 72H8z" fill="#1fa35b"/><path d="M8 44h66v28M74 44l18-14" fill="none"/>','üçgen prizma':'<path d="M8 74 28 34 72 24 92 62 46 74z" fill="#b478e8"/><path d="M28 34 46 74" fill="none"/>'};
 const cis=(k,c)=>wrap(`<g stroke="#12303a" stroke-width="4" stroke-linejoin="round">${CIS[k]}</g>`,c);
-const ESYA={küp:['zar','küp şeker'],küre:['futbol topu','bilye'],silindir:['konserve kutusu','pil'],'dikdörtgen prizma':['kibrit kutusu','buzdolabı'],'üçgen prizma':['kamp çadırı']};
-const SEK={daire:['madenî paranın yüzü','duvar saati'],üçgen:['pizza dilimi','elbise askısı'],kare:['satranç tahtası','zarın bir yüzü'],dikdörtgen:['kapı','defter sayfası']};
+const ESYA={küp:['zar','küp şeker','zekâ küpü'],küre:['futbol topu','bilye','portakal','misket'],silindir:['konserve kutusu','pil','davul','tuvalet kâğıdı rulosu'],'dikdörtgen prizma':['kibrit kutusu','buzdolabı','tuğla','ayakkabı kutusu'],'üçgen prizma':['kamp çadırı','evin üçgen çatısı']};
+const SEK={daire:['madenî paranın yüzü','tekerlek','tabak','düğme'],üçgen:['pizza dilimi','elbise askısı','yol ver levhası'],kare:['satranç tahtası','zarın bir yüzü','küpün bir yüzü'],dikdörtgen:['kapı','defter sayfası','kâğıt para','futbol sahası']};
 const sek=k=>wrap(`<g fill="#1787e0" stroke="#12303a" stroke-width="4" stroke-linejoin="round">${k=='dikdörtgen'?'<rect x="10" y="28" width="80" height="44" rx="3"/>':SH[k]}</g>`);
 const kap=(n,c)=>wrap(`<path d="M24 ${84-n*7}h52V78q0 8-8 8H32q-8 0-8-8z" fill="#1787e0"/><path d="M24 12v66q0 8 8 8h36q8 0 8-8V12" fill="none" stroke="#12303a" stroke-width="5" stroke-linecap="round"/>`,c);
 const E=(topic,t,f,right,bad,why,draw)=>{const o=shuf([right,...bad.slice(0,3)]);return{topic,t,fig:f,o:o.map(draw||String),a:o.indexOf(right),why,txt:!draw&&o.some(x=>String(x).length>4)}};
@@ -210,7 +214,44 @@ const EQ=[
    const n=st+q*k;return E('Sayı doğrusu','Kırmızı nokta hangi sayı?',`<svg class="line" viewBox="0 0 300 80" stroke="#12303a" stroke-width="3">${g}</svg>`,n,shuf([n+k,n-k,n+2*k,n+3*k].filter(x=>x>=0)),`Her çizgide ${k} artıyor.`)},
  ()=>{const k=pick([2,3,4,5,10]),m=R(1,6),a=k*(m+2),L=[0,1,2,3].map(i=>k*(m+i));return E('Ritmik sayma',`${RIT[k]} sayıyoruz. Eksik sayı hangisi?`,L.map((x,i)=>i==2?Q:`<div class="m num">${x}</div>`).join(''),a,shuf([a+1,a-1,a+k]),`${L[1]} + ${k} = ${a}`)},
  ()=>{const f=()=>R(1,4)*10+pick([-2,-1,1,2]),a=f()+10,b=f(),q=x=>Math.round(x/10)*10,n=q(a)+q(b);return E('Tahmin etme',`${a} + ${b} yaklaşık kaç eder?`,'',n,tens(n).slice(0,3),`${a} yaklaşık ${q(a)}, ${b} yaklaşık ${q(b)}. Toplam ${n}.`)}];
-let eb=[];const examQ=()=>{if(!eb.length)eb=shuf([...EQ.keys()]);return EQ[eb.pop()]()};
+/* ek soru biçimleri, konu konu */
+const uniq=(r,L)=>shuf([...new Set(L)].filter(x=>x!==r&&!(x<0)));
+const MOD=()=>{const ks=shuf(Object.keys(CIS)),e=pick(ESYA[ks[0]]);return E('Geometrik cisim modelleri',`Hangi cisim buna benzer: ${e}?`,'',ks[0],ks.slice(1),`Cevap ${ks[0]}.`,cis)};
+const SEKSAY=()=>{const ks=Object.keys(SEK),k=pick(ks),n=R(2,5),L=shuf([...Array(n).fill(k),...[...Array(10-n)].map(()=>pick(ks.filter(x=>x!=k&&!(k=='dikdörtgen'&&x=='kare'))))]);return E('Geometrik şekil modelleri',`Resimde kaç ${k} var?`,L.map(sek).join(''),n,uniq(n,[n-1,n+1,n+2]),`Tek tek işaretleyerek say: ${n} tane.`)};
+const OZ=[()=>E('Biçimsel özellikler','Hangi şeklin köşesi yok?','','daire',['üçgen','kare','dikdörtgen'],'Daire yuvarlaktır, köşesi yoktur.',k=>sek(k)),
+ ()=>E('Biçimsel özellikler','Hangi şeklin 3 kenarı var?','','üçgen',['daire','kare','dikdörtgen'],'Üçgenin 3 kenarı ve 3 köşesi var.',k=>sek(k)),
+ ()=>E('Biçimsel özellikler','Hangi şeklin bütün kenarları eşit ve 4 tane?','','kare',['daire','üçgen','dikdörtgen'],'Karenin 4 kenarı birbirine eşittir.',k=>sek(k)),
+ ()=>{const N={üçgen:3,kare:4,dikdörtgen:4,daire:0},[a,b]=shuf(Object.keys(N)),n=N[a]+N[b];return E('Biçimsel özellikler','İki şeklin toplam kaç köşesi var?',sek(a)+sek(b),n,uniq(n,[n+1,n-1,n+2,n+3]),`${N[a]} + ${N[b]} = ${n}`)},
+ ()=>E('Biçimsel özellikler','Hangisi hem yuvarlanır hem dik durur?','','silindir',['küre','küp','üçgen prizma'],'Silindirin düz tabanı var, yanı ise yuvarlak.',cis)];
+const SIV=[()=>{const m=Math.random()<.5,x=m?'kova':'çay kaşığı';return E('Sıvı ölçme',`Hangisi en ${m?'çok':'az'} su alır?`,'',x,['kova','çay kaşığı','su bardağı','sürahi'].filter(y=>y!=x),`En ${m?'büyük':'küçük'} kap ${x}.`)},
+ ()=>{const [a,b]=pick([['süt',['elma','kumaş','ip']],['zeytinyağı',['ekmek','kurdele','patates']],['ayran',['peynir','tahta','un']]]);return E('Sıvı ölçme','Hangisini litre ile ölçeriz?','',a,b,`${a[0].toLocaleUpperCase('tr')+a.slice(1)} bir sıvı. Sıvıları litre ile ölçeriz.`)},
+ ()=>{const a=R(7,15),b=R(2,5);return E('Sıvı ölçme',`Sürahide ${a} bardak su vardı. ${b} bardağını içtik. Kaç bardak kaldı?`,kap(8,'mid'),a-b,uniq(a-b,[a-b+1,a-b-1,a+b]),`${a} − ${b} = ${a-b} bardak`)},
+ ()=>{const a=R(5,12),b=R(2,a-2);return E('Sıvı ölçme',`Mavi kova ${a} litre, kırmızı kova ${b} litre su alıyor. Aradaki fark kaç litre?`,'',a-b,uniq(a-b,[a+b,a-b+1,a-b+2,a-b-1]),`${a} − ${b} = ${a-b} litre`)}];
+const SAY=[()=>{const L=[];while(L.length<3){const x=R(11,99);if(!L.includes(x))L.push(x)}L.sort((a,b)=>a-b);const [a,b,c]=L,f=x=>x.join(', ');return E('Sayılar','Hangisi küçükten büyüğe sıralı?','',f(L),shuf([f([c,b,a]),f([b,a,c]),f([a,c,b])]),`En küçük ${a}, sonra ${b}, en büyük ${c}.`)},
+ ()=>{const n=pick([R(2,8)*10,R(12,98)]);return E('Sayılar',`${n-1} ile ${n+1} arasında hangi sayı var?`,'',n,uniq(n,[n+2,n-2,n+10,n-10]),`${n-1}, ${n}, ${n+1}`)},
+ ()=>{const d=Math.random()<.5,k=d?R(2,5):R(1,2),t=R(1,6),n=k*(d?10:12)+t;return E('Sayılar',`${k} ${d?'deste':'düzine'} ve ${t} kalem, kaç kalem eder?`,'',n,uniq(n,[n+2,k+t,n-1,k*(d?12:10)+t]),`Bir ${d?'deste 10':'düzine 12'} tanedir.`)}];
+const COZ=[()=>{let a=R(2,9),b=R(1,9);if(a==b)b=b%9+1;const n=a*10+b;return E('Sayılarda çözümleme',`Hangisi ${n} eder?`,'',`${a} onluk ${b} birlik`,shuf([`${b} onluk ${a} birlik`,`${a} onluk ${b%9+1} birlik`,`${a%9+1} onluk ${b} birlik`]),`${a} onluk ${a*10}, ${b} birlik ${b}.`)},
+ ()=>{let a=R(2,9),b=R(1,9);if(a==b)b=b%9+1;const n=a*10+b;return E('Sayılarda çözümleme',`${n} = ? + ${b}`,'',a*10,uniq(a*10,[a,b,n,a*10+10]),`${a*10} + ${b} = ${n}`)},
+ ()=>{let a=R(2,9),b=R(1,9);if(a==b)b=b%9+1;const on=Math.random()<.5,n=a*10+b,x=on?a:b;return E('Sayılarda çözümleme',`${n} sayısının ${on?'onlar':'birler'} basamağında hangi rakam var?`,'',x,uniq(x,[a,b,(x+3)%10,(x+5)%10,(x+7)%10]).sort((p,q)=>(q==a||q==b)-(p==a||p==b)),`Soldaki rakam onlar, sağdaki birler basamağıdır.`)}];
+const DOG=()=>{const k=pick([2,3,4,5,10]),z=R(2,5),st=k==10?R(0,3)*10:R(1,9),n=st+k*z;let g='<path d="M6 60H294M286 53l9 7-9 7" fill="none"/>';for(let i=0;i<=z;i++){const x=26+i*48;g+=`<path d="M${x} 52v16"/>`;if(i<z)g+=`<path d="M${x} 48q24-38 48 0" fill="none" stroke="#ff5d6c"/><text x="${x+24}" y="20">+${k}</text>`}g+=`<text x="26" y="88">${st}</text><text x="${26+z*48}" y="88">?</text>`;
+ return E('Sayı doğrusu',`Kurbağa ${z} kez zıpladı. Hangi sayıya geldi?`,`<svg class="line" viewBox="0 0 300 94" stroke="#12303a" stroke-width="3">${g}</svg>`,n,uniq(n,[n+k,n-k,n+1,n-1]),`${[...Array(z+1)].map((_,i)=>st+i*k).join(', ')}`)};
+const RT=[()=>{const k=pick([2,3,4,5,10]),m=R(5,8),L=[0,1,2,3].map(i=>k*(m-i)),x=L[2];return E('Ritmik sayma',`Geriye doğru ${RIT[k].toLocaleLowerCase('tr')} sayıyoruz. Eksik sayı?`,L.map((v,i)=>i==2?Q:`<div class="m num">${v}</div>`).join(''),x,uniq(x,[x+1,x-1,x+k]),`${L[1]} − ${k} = ${x}`)},
+ ()=>{const k=pick([3,4,5,10]),ms=shuf([2,3,4,5,6,7]).slice(0,4),x=k*ms[0]+R(1,k-1);return E('Ritmik sayma',`Sıfırdan ${RIT[k].toLocaleLowerCase('tr')} sayarken hangisini söylemeyiz?`,'',x,ms.slice(1).map(m=>m*k),`${[1,2,3,4].map(i=>i*k).join(', ')}... diye gider, ${x} arada kalır.`)}];
+const TAH=[()=>{const o=pick([1,2,3,4])*10,n=o+pick([-2,-1,1,2]);let g='';for(let i=0;i<n;i++)g+=`<circle cx="${16+(i%10)*14.2+R(-2,2)}" cy="${20+Math.floor(i/10)*24+R(-4,4)}" r="6" fill="${COL[i*7%4]}"/>`;return E('Tahmin etme','Saymadan tahmin et: yaklaşık kaç top var?',`<svg class="big" viewBox="0 0 160 126" stroke="#12303a" stroke-width="1.5">${g}</svg>`,o,shuf([10,20,30,40,60].filter(x=>x!=o)),`Bir sırada 10 top var. Tam sayısı ${n}, yani ${o} civarında.`)},
+ ()=>{const f=t=>t*10+pick([-2,-1,1,2]),p=R(5,9),q=R(1,p-2),a=f(p),b=f(q),n=(p-q)*10;return E('Tahmin etme',`${a} − ${b} yaklaşık kaç eder?`,'',n,tens(n).slice(0,3),`${a} yaklaşık ${p*10}, ${b} yaklaşık ${q*10}. Fark ${n}.`)}];
+const ORU=[()=>LQ.oruntu(2),()=>{const st=R(1,3),k=R(1,3),L=[0,1,2,3].map(i=>st+k*i),n=L[3],sq=c=>{let g='';for(let i=0;i<c;i++)g+=`<rect x="${20+(i%3)*21}" y="${74-Math.floor(i/3)*21}" width="18" height="18" rx="3" fill="#ffc928" stroke="#12303a" stroke-width="3"/>`;return wrap(g)};return E('Örüntü','Sıradakinde kaç kare olur?',L.slice(0,3).map(sq).join('')+Q,n,uniq(n,[n+1,n-1,n+2,n+3]),`Her adımda ${k} kare ekleniyor.`)},
+ ()=>{const up=Math.random()<.5,k=R(2,6),st=up?R(2,20):R(45,70),L=[0,1,2,3,4].map(i=>st+(up?k:-k)*i),x=L[2];return E('Örüntü','Örüntüde eksik sayı hangisi?',L.map((v,i)=>i==2?Q:`<div class="m num">${v}</div>`).join(''),x,uniq(x,[x+1,x-1,x+k,x+2]),`Her adımda ${k} ${up?'artıyor':'azalıyor'}.`)}];
+const P=(t,n,b,why)=>E('Toplama çıkarma problemleri',t,'',n,uniq(n,[...b,n+1,n-1,n+10]).slice(0,3),why);
+const PRB=[()=>{const a=R(12,45),b=R(6,38);return P(`Ali'nin ${a} bilyesi var. ${b} bilye daha aldı. Kaç bilyesi oldu?`,a+b,[a-b],`Aldı, yani topla: ${a} + ${b} = ${a+b}`)},
+ ()=>{const a=R(25,80),b=R(6,a-12);return P(`Ağaçta ${a} elma vardı. ${b} tanesi düştü. Ağaçta kaç elma kaldı?`,a-b,[a+b],`Düştü, yani çıkar: ${a} − ${b} = ${a-b}`)},
+ ()=>{const a=R(25,70),b=R(8,a-8);return P(`Zeynep'in ${a}, Can'ın ${b} çıkartması var. Zeynep'in kaç fazla çıkartması var?`,a-b,[a+b],`Kaç fazla, yani fark: ${a} − ${b} = ${a-b}`)},
+ ()=>{const a=R(12,40),b=R(5,20);return P(`Deniz'in ${a} kalemi var. Ece'nin ondan ${b} fazla kalemi var. Ece'nin kaç kalemi var?`,a+b,[a-b],`${b} fazla, yani topla: ${a} + ${b} = ${a+b}`)},
+ ()=>{const a=R(15,40),b=R(5,20),c=R(3,14);return P(`Otobüste ${a} yolcu vardı. ${b} kişi bindi, ${c} kişi indi. Kaç yolcu oldu?`,a+b-c,[a+b,a-b+c,a+b+c],`${a} + ${b} = ${a+b}, sonra ${a+b} − ${c} = ${a+b-c}`)},
+ ()=>{const b=R(6,30),n=R(10,40);return P(`Mert ${b} sayfa daha okursa ${n+b} sayfalık kitabı bitecek. Şimdiye kadar kaç sayfa okudu?`,n,[n+2*b,b],`${n+b} − ${b} = ${n}`)}];
+/* her konudan sırayla; konu içinde de biçimler dönüşümlü */
+const TOP=[[EQ[0]],[EQ[1],MOD],[EQ[2],SEKSAY],[EQ[3],EQ[3],...OZ],[EQ[4],EQ[4],...SIV],[EQ[5],EQ[6],EQ[7],...SAY],[EQ[8],...COZ],[EQ[9],DOG],[EQ[10],...RT],[EQ[11],...TAH],ORU,PRB];
+let eb=[],recent=[];const fb2={};
+const examQ=()=>{if(!eb.length)eb=shuf([...TOP.keys()]);const t=eb.pop();let q,k=0,key;do{if(!(fb2[t]||[]).length)fb2[t]=shuf(TOP[t]);q=fb2[t].pop()();key=q.t+q.fig+q.o[q.a]}while(recent.includes(key)&&k++<8);recent=[key,...recent].slice(0,60);return q};
 let lastL='';
 function logicQ(d){const ks=Object.keys(LQ).filter(k=>k!=lastL&&!(d==1&&k=='ayna')&&!(d==3&&k=='farkli'));lastL=pick(ks);return LQ[lastL](d)}
 
@@ -388,7 +429,7 @@ let last=0;function loop(n){const dt=Math.min(.04,(n-last)/1000);last=n;if(G.sto
 
 /* ---------- pencereler ---------- */
 function card(h){$('card').innerHTML=h;$('ov').hidden=false;$('ov').scrollTop=0}
-function quiz(title,done){const q=save.grade==2&&(G.alt=!G.alt)?examQ():logicQ(save.grade);const show=()=>{card(`<h2>${q.t}</h2><div class="fig">${q.fig}</div><div class="opt${q.txt?' txt':''}">${q.o.map((o,i)=>`<button data-i="${i}" aria-label="${i+1}. seçenek">${o}</button>`).join('')}</div><p id="why">${title}</p><button class="go" id="ok" hidden>Devam</button>`);
+function quiz(title,done){const q=save.grade==2&&(G.alt=!G.alt)?examQ():logicQ(save.grade);const show=()=>{card(`<h2${q.t.length>48?' class="long"':''}>${q.t}</h2><div class="fig">${q.fig}</div><div class="opt${q.txt?' txt':''}">${q.o.map((o,i)=>`<button data-i="${i}" aria-label="${i+1}. seçenek">${o}</button>`).join('')}</div><p id="why">${title}</p><button class="go" id="ok" hidden>Devam</button>`);
     const B=[...document.querySelectorAll('.opt button')];let end=0;B.forEach((b,i)=>b.onclick=()=>{if(end)return;end=1;const ok=i==q.a;log(q,ok);B[q.a].classList.add('ok');if(!ok){b.classList.add('no');snd(200,.3,'sawtooth',.06,100)}else jing();$('why').textContent=(ok?'Doğru! ':'Bu sefer olmadı. ')+q.why;$('ok').hidden=false;$('ok').onclick=()=>done(ok);$('ok').scrollIntoView({block:'nearest'})})};
   if(q.mem){card(`<h2>Şekilleri aklında tut</h2><div class="fig">${q.mem}</div><p id="why">${title}</p><button class="go" id="ok">Hazırım</button>`);$('ok').onclick=show}else show()}
 function carry(done){const mx={1:5,2:10,3:14}[save.grade];let a,b,A,B;do{a=R(2,9);b=R(2,9);A=R(1,8);B=R(1,8)}while(a+b<11||A+B+1>mx||A+B+1<Math.min(4,mx-1));const u=a+b,k=u%10,T=A+B+1,n=(A*10+a)+(B*10+b);let st=1,err=0,sel=null;
